@@ -2362,7 +2362,7 @@ export const QUIZZES: QuizInterface[] = [
       "intasamento del filtro dell'olio, carburatore intasato, malfunzionamento della turbina di sovralimentazione.",
     ],
     description:
-      "Il fumo blu indica olio lubrificante che brucia in camera di combustione, per esempio per perdite dalle tenute della turbina di sovralimentazione o per problemi di lubrificazione come un filtro dell'olio intasato; il fumo bianco indica combustibile incombusto o vapore. La prima scelta elenca cause di difficoltà di avviamento o arresto, la terza cita il carburatore, che nei motori diesel non esiste.",
+      'Il fumo di scarico blu indica olio lubrificante che brucia in camera di combustione, per esempio per perdite dalle tenute della turbina di sovralimentazione; il fumo bianco indica combustibile incombusto o presenza di acqua. Per questo le cause vanno cercate nel circuito di lubrificazione e nella turbina. La prima scelta elenca cause di difficoltà di avviamento o di arresto, la terza cita il carburatore, che nei motori diesel non esiste.',
   },
   {
     id: 200,
@@ -5651,7 +5651,7 @@ export const QUIZZES: QuizInterface[] = [
       "mediante il posizionamento di gavitelli di colore giallo posti ad una distanza di 100 metri l'uno dall'altro parallelamente alla linea di costa.",
     ],
     description:
-      "Durante la stagione balneare il limite della fascia di mare riservata alla balneazione, entro i 200 metri dalla battigia, è segnalato con gavitelli di colore rosso posti a 50 metri l'uno dall'altro, parallelamente alla costa. Le alternative con gavitelli bianchi e rossi o gialli distanziati di 100 metri non corrispondono a quanto previsto per l'esame.",
+      "Durante la stagione balneare il limite della fascia riservata ai bagnanti, di norma entro i 200 metri dalla battigia, è segnalato con gavitelli di colore rosso posti a 50 metri l'uno dall'altro, parallelamente alla costa. Le ordinanze balneari locali delle Capitanerie possono prevedere distanze o colori diversi, per cui in navigazione conviene sempre consultare quella della zona.",
   },
   {
     id: 471,
@@ -5967,7 +5967,7 @@ export const QUIZZES: QuizInterface[] = [
       "500 metri dalle navi all'ancora in rada.",
     ],
     description:
-      "La pesca subacquea sportiva è vietata a meno di 100 metri dagli impianti fissi di pesca e dalle reti da posta segnalate, per evitare danni agli attrezzi e pericoli per il subacqueo. La distanza dalle spiagge frequentate da bagnanti è di 500 metri, non di 200. Anche il limite di 500 metri dalle navi all'ancora non è corretto.",
+      'La pesca subacquea è vietata a meno di 100 metri dagli impianti fissi di pesca e dalle reti da posta. Dalle spiagge frequentate da bagnanti la distanza minima è di 500 metri, non di 200, e dalle navi ancorate fuori dai porti è di 100 metri, non di 500.',
   },
   {
     id: 496,
@@ -6624,7 +6624,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_552.png',
     description:
-      "In figura le unità alla fonda non hanno la prua rivolta esattamente al vento, che soffia da Ovest: la loro posizione è il risultato dell'azione combinata del vento e di un'altra forza, come la corrente. Per l'esame, se il vento cessasse le unità ruoterebbero verso Ovest; le rotazioni verso Est o verso Sud non sono quelle attese. Nella pratica, lo stesso disegno potrebbe essere letto anche in modo diverso, secondo come si interpreta la direzione della corrente.",
+      "In figura il vento soffia da Ovest verso la spiaggia, ma le unità alla fonda non sono allineate esattamente al vento: la loro posizione dipende anche da un'altra forza, come la corrente. Se il vento cessasse, le unità ruoterebbero verso Ovest; le rotazioni verso Est o verso Sud non sono quelle previste.",
   },
   {
     id: 552,
@@ -7268,7 +7268,7 @@ export const QUIZZES: QuizInterface[] = [
       "fuochi a mano a luce rossa, da usare all'occorrenza.",
     ],
     description:
-      "Di notte, un'imbarcazione da diporto che naviga entro 3 miglia dalla costa può sostituire i fanali regolamentari con una torcia di sicurezza a luce bianca, da mostrare in tempo utile per evitare collisioni. Il fanale rosso in testa d'albero non è un segnale ammesso a questo scopo e i fuochi a mano a luce rossa sono segnali di soccorso, non di posizione.",
+      "Secondo il quesito d'esame, un'imbarcazione da diporto in navigazione notturna entro 3 miglia dalla costa può segnalare la propria posizione con una torcia di sicurezza a luce bianca, da mostrare in tempo utile per evitare collisioni. Il fanale rosso in testa d'albero non è un segnale di posizione e i fuochi a mano a luce rossa sono segnali di soccorso. Nella pratica, la tabella delle dotazioni di sicurezza rende obbligatori i fanali regolamentari oltre 1 miglio dalla costa, quindi anche entro 3 miglia di notte vanno accesi i fanali, mentre la torcia a luce bianca basta solo per la navigazione diurna.",
   },
   {
     id: 606,
@@ -7528,7 +7528,7 @@ export const QUIZZES: QuizInterface[] = [
       'si, per le unità da diporto in navigazione oltre 1 miglio dalla costa.',
     ],
     description:
-      'Secondo la tabella delle dotazioni di sicurezza, i fanali regolamentari sono prescritti per le unità da diporto che navigano oltre 1 miglio dalla costa; entro tale distanza non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque mostrare i fanali previsti dal COLREG (i natanti più piccoli possono usare una torcia a luce bianca).',
+      'Secondo la tabella delle dotazioni di sicurezza, i fanali regolamentari sono obbligatori per le unità da diporto che navigano oltre 1 miglio dalla costa; entro 1 miglio non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque farsi vedere: il COLREG consente alle unità a vela di lunghezza inferiore a 7 metri e alle unità a remi di usare una torcia a luce bianca al posto dei fanali.',
   },
   {
     id: 627,
@@ -7986,7 +7986,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_663.png',
     description:
-      "La figura mostra due fanali bianchi di testa d'albero, con quello poppiero più alto del prodiero, e il fanale laterale rosso. Due fanali di testa d'albero indicano un'unità a motore di lunghezza pari o superiore a 50 metri (Regola 23 COLREG). Il fanale rosso e il fanale prodiero (più basso) sulla sinistra della figura mostrano che l'unità presenta il lato sinistro all'osservatore, quindi dirige verso la sua sinistra. Una nave da pesca mostrerebbe invece i fanali di attività in verticale (verde su bianco per lo strascico, rosso su bianco per le altre pesche).",
+      "La figura mostra due fanali bianchi di testa d'albero, con il prodiero più basso a sinistra e il poppiero più alto a destra, e il fanale laterale rosso. Due fanali di testa d'albero indicano un'unità a motore di lunghezza pari o superiore a 50 metri (Regola 23 COLREG). Il rosso visibile e il fanale prodiero a sinistra mostrano che l'unità presenta il fianco sinistro all'osservatore e quindi dirige verso la sua sinistra. Una nave da pesca mostrerebbe invece i fanali di attività in verticale: verde su bianco per lo strascico, rosso su bianco per le altre pesche.",
   },
   {
     id: 663,
@@ -8430,7 +8430,7 @@ export const QUIZZES: QuizInterface[] = [
       'si, per le unità da diporto in navigazione oltre 1 miglio dalla costa.',
     ],
     description:
-      'Secondo la tabella delle dotazioni di sicurezza, i fanali regolamentari sono prescritti per le unità da diporto che navigano oltre 1 miglio dalla costa; entro tale distanza non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque mostrare i fanali previsti dal COLREG (i natanti più piccoli possono usare una torcia a luce bianca).',
+      'Secondo la tabella delle dotazioni di sicurezza del regolamento della nautica da diporto, i fanali regolamentari sono obbligatori per le unità da diporto che navigano oltre 1 miglio dalla costa; entro 1 miglio non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque mostrare i fanali previsti dal COLREG: le unità a vela di lunghezza inferiore a 7 metri e quelle a remi possono limitarsi a tenere pronta una torcia a luce bianca.',
   },
   {
     id: 697,
@@ -8461,7 +8461,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: ['7 metri.', '12 metri.', '10 metri.'],
     description:
-      "All'esame la risposta attesa è 12 metri: è la soglia da cui un'unità deve avere a bordo i mezzi per i segnali sonori in caso di visibilità ridotta. Nella pratica la Regola 33 COLREG vigente prescrive il fischio per le unità di lunghezza pari o superiore a 12 metri e la campana, in aggiunta al fischio, per quelle di 20 metri o più.",
+      "All'esame la campana è considerata obbligatoria per le unità di lunghezza pari o superiore a 12 metri: così prevedeva il testo originario della Regola 33 del COLREG, che imponeva fischio e campana a partire da 12 metri. Nella pratica la Regola 33 vigente prescrive il fischio per le unità di 12 metri o più e la campana, in aggiunta al fischio, solo per quelle di 20 metri o più (oltre i 100 metri serve anche il gong).",
   },
   {
     id: 700,
@@ -8888,7 +8888,7 @@ export const QUIZZES: QuizInterface[] = [
       'scintillante, a gruppi di 3.',
     ],
     description:
-      'Nelle caratteristiche dei fari, "Sc." indica una luce scintillante, cioè lampi molto brevi e ravvicinati (50-80 al minuto), e il numero tra parentesi indica che i lampi sono raggruppati: "Sc.(3)" significa scintillante a gruppi di 3, seguiti da un\'eclisse più lunga. Non si tratta di una luce alternata né di un\'indicazione di scogli affioranti.',
+      "Nelle caratteristiche dei fari, «Sc.» indica una luce scintillante, cioè con lampi brevi e molto ravvicinati, e il numero tra parentesi indica che i lampi sono raggruppati: «Sc.(3)» significa scintillante a gruppi di 3, seguiti da un'eclisse più lunga. Non si tratta di una luce alternata né di un'indicazione di scogli affioranti.",
   },
   {
     id: 734,
@@ -10321,7 +10321,7 @@ export const QUIZZES: QuizInterface[] = [
       'la cassetta di pronto soccorso.',
     ],
     description:
-      'Per la navigazione fluviale tra le dotazioni di bordo è richiesto un faro anabbagliante orientabile, utile per illuminare argini, ostacoli e altre unità durante la navigazione notturna senza abbagliare chi si incrocia. Lo specchietto retrovisore convesso non è una dotazione prevista, e la cassetta di pronto soccorso non è la dotazione specifica richiesta per la navigazione fluviale in questo quesito.',
+      'Per la navigazione fluviale tra le dotazioni di bordo è previsto un faro anabbagliante orientabile, che permette di individuare di notte argini, ostacoli e altre unità senza abbagliare chi si incrocia. Lo specchietto retrovisore convesso non è una dotazione di bordo prevista. La cassetta di pronto soccorso, secondo la tabella delle dotazioni di sicurezza, è obbligatoria solo per la navigazione oltre le 12 miglia dalla costa, non nelle acque interne.',
   },
   {
     id: 847,
@@ -12310,7 +12310,7 @@ export const QUIZZES: QuizInterface[] = [
       '1:300.000 e inferiore.',
     ],
     description:
-      "Le carte nautiche generali sono quelle a scala 1:3.000.000 e inferiore: rappresentano zone molto vaste, come interi oceani, con pochi dettagli e servono alla pianificazione delle grandi traversate. Le scale 1:300.000 e 1:100.000 sono più grandi e appartengono a carte più dettagliate, usate per la navigazione costiera e per l'atterraggio, non alle carte generali.",
+      "Le carte nautiche generali sono carte a piccola scala che rappresentano zone molto vaste con pochi dettagli e servono a pianificare la navigazione d'altura; secondo l'Istituto Idrografico della Marina la loro scala è pari o inferiore a 1:1.000.000. Tra le opzioni, solo 1:3.000.000 rientra in questa categoria. Le scale 1:300.000 e 1:100.000 sono più grandi e appartengono alle carte costiere, usate per l'atterraggio e la navigazione lungo costa.",
   },
   {
     id: 1018,
@@ -12732,7 +12732,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1053.png',
     description:
-      "Il simbolo a croce con quattro punti negli angoli indica sulla carta nautica uno scoglio affiorante, cioè una roccia che emerge o si trova a pelo d'acqua e costituisce un pericolo per la navigazione. Un punto cospicuo è indicato con la sigla della sua natura o con un simbolo di riferimento, mentre il campanile ha un simbolo proprio a forma di croce su un cerchio.",
+      "Il simbolo a croce con quattro punti negli angoli indica sulla carta nautica uno scoglio affiorante, cioè una roccia che si trova a fior d'acqua al livello di riferimento delle profondità e costituisce un pericolo per la navigazione. Non rappresenta né un punto cospicuo né un campanile, che sulla carta hanno simboli e indicazioni diversi.",
   },
   {
     id: 1053,
@@ -12786,7 +12786,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1057.png',
     description:
-      "Il simbolo dell'ancora con una sola marra indica sulle carte nautiche un'area in cui è possibile l'ancoraggio di piccole navi o imbarcazioni. Il simbolo non riguarda il tipo di ancora da usare. Le zone in cui l'ancora rischia di incastrarsi sul fondo (fondale sporco) si indicano con un simbolo diverso, ad esempio la sigla «Foul» o un'ancora barrata.",
+      "Il simbolo dell'ancora con una sola marra indica sulle carte nautiche un'area in cui è possibile l'ancoraggio di piccole navi o imbarcazioni. Il simbolo non riguarda il tipo di ancora da usare. Le zone di fondale sporco, dove l'ancora rischia di incastrarsi, si indicano con un simbolo diverso; l'ancora barrata indica invece una zona in cui l'ancoraggio è vietato.",
   },
   {
     id: 1057,
@@ -13000,7 +13000,7 @@ export const QUIZZES: QuizInterface[] = [
       'nella navigazione oltre le 12 miglia.',
     ],
     description:
-      'Secondo la tabella delle dotazioni di sicurezza, il GPS (o un altro sistema di posizionamento satellitare) è obbligatorio per la navigazione oltre le 12 miglia dalla costa. Entro tale distanza è consigliato ma non obbligatorio.',
+      'Secondo la tabella delle dotazioni di sicurezza per le unità da diporto in uso privato, il GPS (strumento di radioposizionamento) è obbligatorio quando si naviga oltre le 12 miglia dalla costa. Entro le 12 miglia non è richiesto dalla normativa, anche se resta uno strumento molto utile per la navigazione.',
   },
   {
     id: 1075,
@@ -15478,7 +15478,7 @@ export const QUIZZES: QuizInterface[] = [
       "entro 24 ore dall'arrivo in porto.",
     ],
     description:
-      "Il comandante che durante la navigazione ha avuto un evento straordinario (sinistro, avaria grave, persone cadute in mare) deve presentare la denuncia all'Autorità marittima entro tre giorni dall'arrivo in porto.",
+      "Il comandante di un'unità da diporto che durante la navigazione o la sosta in porto ha avuto un evento straordinario, come un sinistro o un'avaria grave, deve farne denuncia all'Autorità marittima entro tre giorni dall'arrivo in porto. Il termine si riduce a 24 ore quando l'evento ha riguardato l'incolumità delle persone o l'integrità dell'ambiente.",
   },
   {
     id: 1290,
@@ -16251,7 +16251,7 @@ export const QUIZZES: QuizInterface[] = [
       'soltanto dalle navi e dalle imbarcazioni da diporto se abilitate alla navigazione oltre le 12 miglia di distanza dalla costa.',
     ],
     description:
-      "L'obbligo di esporre la bandiera nazionale riguarda le navi e le imbarcazioni da diporto, cioè le unità iscritte nei registri. I natanti non sono immatricolati, quindi non sono tenuti a esporla nella normale navigazione: per questo non è corretto dire «tutte le unità da diporto». L'obbligo non dipende dall'abilitazione alla navigazione oltre le 12 miglia. Nella pratica la bandiera va esposta anche dai natanti che navigano in acque straniere.",
+      "L'obbligo di esporre la bandiera nazionale riguarda le navi e le imbarcazioni da diporto, cioè le unità iscritte nei registri. I natanti non sono immatricolati e la norma non li include: per questo non è corretto dire «tutte le unità da diporto». L'obbligo non dipende dall'abilitazione alla navigazione oltre le 12 miglia.",
   },
   {
     id: 1352,
@@ -16315,7 +16315,7 @@ export const QUIZZES: QuizInterface[] = [
       'sì, solo se minorenne.',
     ],
     description:
-      "Entro 6 miglia dalla costa la patente nautica è obbligatoria solo se il motore supera i limiti di legge, cioè una potenza superiore a 30 kW (40,8 CV) oppure una cilindrata superiore a 750 cc per i motori a carburazione a due tempi (o i limiti più alti previsti per gli altri tipi di motore). Un motore di 29 kW e 750 cc non supera alcuno di questi limiti, quindi la patente non serve ed è sufficiente aver compiuto 18 anni. Sono quindi errate sia l'opzione che impone la patente sia quella che la lega alla minore età: il requisito per condurre senza patente è proprio la maggiore età.",
+      "Entro 6 miglia dalla costa la patente nautica serve solo se il motore supera i limiti dell'art. 39 del Codice della nautica: per i motori a carburazione a due tempi una cilindrata superiore a 750 cc, e comunque una potenza superiore a 30 kW (40,8 CV). Un motore di 29 kW e 750 cc non supera nessuno dei due valori, quindi la patente non è richiesta. Per condurre un'imbarcazione da diporto senza patente basta aver compiuto 18 anni.",
   },
   {
     id: 1357,
@@ -16787,7 +16787,7 @@ export const QUIZZES: QuizInterface[] = [
       "sì, in questo caso sussiste l'obbligo di patente nautica.",
     ],
     description:
-      'Senza patente nautica si possono condurre unità con motori fino a 30 kW (40,8 CV) e cilindrata entro precisi limiti: 750 cc per i due tempi a carburazione, 1.000 cc per i due tempi a iniezione diretta, 1.300 cc per i quattro tempi. Un fuoribordo a iniezione diretta da 1.299 cc supera il limite di 1.000 cc, quindi la patente è obbligatoria.',
+      "Entro 6 miglia dalla costa la patente nautica è obbligatoria se il motore supera 30 kW (40,8 CV) di potenza oppure i limiti di cilindrata dell'art. 39 del Codice della nautica da diporto, che variano secondo il tipo di motore. Per i motori a iniezione diretta il limite è 1.000 cc: un fuoribordo a iniezione diretta da 1.299 cc lo supera, quindi la patente è obbligatoria anche se la potenza è di soli 29 kW.",
   },
   {
     id: 1395,
@@ -17231,7 +17231,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: ['100 metri.', '200 metri.', '400 metri.'],
     description:
-      'In linea generale lo sci nautico è vietato a meno di 100 metri dalle coste a picco sul mare, dove non ci sono bagnanti. Dalle spiagge frequentate la distanza minima è invece maggiore, di regola 200 metri, quindi questo valore non vale per le coste a picco. 400 metri non corrisponde a nessun limite generale. Nella pratica le ordinanze delle singole Capitanerie possono stabilire distanze diverse.',
+      'In linea generale lo sci nautico non può essere praticato a meno di 100 metri dalle coste a picco sul mare. Per le spiagge la fascia di rispetto è più ampia, di regola 200 metri, quindi questo valore non riguarda le coste a picco; 400 metri non corrisponde a un limite generale. Nella pratica le ordinanze delle singole Capitanerie possono stabilire distanze diverse e spesso più ampie.',
   },
   {
     id: 1431,
@@ -17244,7 +17244,7 @@ export const QUIZZES: QuizInterface[] = [
       'la Capitaneria di porto.',
     ],
     description:
-      "L'idoneità del gancio di traino e dello specchietto retrovisore dell'unità che traina lo sciatore è riconosciuta dalla Capitaneria di porto, l'autorità marittima competente per la sicurezza della navigazione e per la disciplina dello sci nautico nelle acque di sua giurisdizione. La Motorizzazione civile si occupa dei veicoli stradali e non delle dotazioni delle unità da diporto per lo sci nautico, e la risposta «ente tecnico autorizzato» non è quella prevista per questo riconoscimento.",
+      "L'unità che traina lo sciatore deve avere un sistema di aggancio e traino e un ampio specchio retrovisore convesso, riconosciuti idonei dalla Capitaneria di porto territorialmente competente. È infatti l'autorità marittima a disciplinare lo sci nautico e la sicurezza della navigazione nelle acque di sua giurisdizione; né la Motorizzazione civile né un ente tecnico autorizzato hanno questo compito.",
   },
   {
     id: 1432,
