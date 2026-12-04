@@ -1,154 +1,93 @@
 <template>
-  <q-card class="leaderboard-card">
-    <q-card-section class="row items-start justify-between q-pb-none">
-      <div>
-        <div class="text-h6">Classifica</div>
-        <div class="text-caption leaderboard-muted">
-          <template v-if="tab === 'weekly'">
-            Settimana in corso (reset ogni lunedì). Conta i quiz completati in questa settimana.
-          </template>
-          <template v-else>
-            Tutti i tempi: numero di quiz completati (ogni sessione conta 1).
-          </template>
+  <div class="leaderboard" :class="{ 'leaderboard--dialog': showCloseHeader }">
+    <div v-if="showCloseHeader" class="row items-center no-wrap">
+      <div class="nq-title">Classifica</div>
+      <q-space />
+      <q-btn flat round dense icon="close" @click="emit('close')" />
+    </div>
+
+    <div class="leaderboard__stats">
+      <div v-if="session" class="nq-card">
+        <div class="leaderboard__label">Questa sessione</div>
+        <div class="leaderboard__big">
+          {{ session.correct
+          }}<span class="nq-muted">/{{ session.answered }}</span>
+        </div>
+        <div class="leaderboard__label">
+          corrette · punteggio {{ session.score }}
         </div>
       </div>
-      <q-btn
-        v-if="showCloseHeader"
-        flat
-        round
-        dense
-        icon="close"
-        @click="emit('close')"
-      />
-    </q-card-section>
-
-    <q-card-section v-if="session" class="q-pb-none">
-      <div class="row q-col-gutter-sm">
-        <div class="col-6">
-          <q-card flat bordered class="leaderboard-inset">
-            <q-card-section class="q-py-sm">
-              <div class="text-caption leaderboard-muted">Sessione</div>
-              <div class="text-subtitle1">
-                {{ session.correct }} corrette su {{ session.answered }}
-              </div>
-              <div class="text-caption leaderboard-muted">Score: {{ session.score }}</div>
-            </q-card-section>
-          </q-card>
-        </div>
-        <div class="col-6">
-          <q-card flat bordered class="leaderboard-inset">
-            <q-card-section class="q-py-sm">
-              <div class="text-caption leaderboard-muted">Posizione attuale</div>
-              <div class="text-subtitle1">#{{ currentRank ?? '...' }}</div>
-              <div class="text-caption leaderboard-muted">
-                {{ positionSummary }}
-              </div>
-            </q-card-section>
-          </q-card>
-        </div>
+      <div class="nq-card">
+        <div class="leaderboard__label">La tua posizione</div>
+        <div class="leaderboard__big">#{{ currentRank ?? '–' }}</div>
+        <div class="leaderboard__label">{{ positionSummary }}</div>
       </div>
-    </q-card-section>
+    </div>
 
-    <q-card-section v-else class="q-pb-none">
-      <q-card flat bordered class="leaderboard-inset">
-        <q-card-section class="q-py-sm">
-          <div class="text-caption leaderboard-muted">Posizione attuale</div>
-          <div class="text-subtitle1">#{{ currentRank ?? '...' }}</div>
-          <div class="text-caption leaderboard-muted">{{ positionSummary }}</div>
-        </q-card-section>
-      </q-card>
-    </q-card-section>
+    <div v-if="notice" class="nq-notice nq-notice--warning">
+      <q-icon name="info" size="20px" />
+      {{ notice }}
+    </div>
 
-    <q-card-section v-if="notice" class="q-pb-none">
-      <q-banner rounded dense color="warning">
-        {{ notice }}
-      </q-banner>
-    </q-card-section>
+    <div class="nq-segmented">
+      <button
+        type="button"
+        :class="{ 'is-active': tab === 'weekly' }"
+        @click="tab = 'weekly'"
+      >
+        Settimanale
+      </button>
+      <button
+        type="button"
+        :class="{ 'is-active': tab === 'global' }"
+        @click="tab = 'global'"
+      >
+        Di sempre
+      </button>
+    </div>
+    <div class="nq-subtitle leaderboard__hint">
+      <template v-if="tab === 'weekly'">
+        Quiz completati questa settimana (si azzera ogni lunedì).
+      </template>
+      <template v-else
+        >Quiz completati da sempre: ogni sessione conta 1.</template
+      >
+    </div>
 
-    <q-card-section class="q-pb-none">
-      <q-tabs v-model="tab" dense active-color="primary" indicator-color="primary">
-        <q-tab name="weekly" label="Settimanale" />
-        <q-tab name="global" label="Globale" />
-      </q-tabs>
-    </q-card-section>
+    <div v-if="rows.length" class="nq-card nq-card--list leaderboard__list">
+      <div
+        v-for="row in rows"
+        :key="`${tab}-${row.rank}-${row.username}-${row.quizCount}`"
+        class="nq-rank"
+        :class="{ 'is-self': row.isCurrentUser }"
+      >
+        <span class="nq-rank__rank" :class="`is-${row.rank}`">{{
+          row.rank
+        }}</span>
+        <span class="nq-rank__user ellipsis">{{ row.username ?? '—' }}</span>
+        <span class="nq-rank__meta">{{ row.quizCount }} quiz</span>
+        <span
+          class="nq-rank__pct"
+          :class="leaderboardCorrectPercentClass(row.accuracy)"
+          title="Percentuale di risposte corrette"
+        >
+          {{ leaderboardCorrectPercent(row.accuracy) }}%
+        </span>
+      </div>
+    </div>
+    <div v-else class="nq-notice">
+      <q-icon name="emoji_events" size="20px" />
+      Nessun risultato ancora.
+    </div>
 
-    <q-separator />
-
-    <q-tab-panels v-model="tab" animated>
-      <q-tab-panel name="weekly" class="q-pa-none">
-        <q-markup-table flat bordered>
-          <thead>
-            <tr>
-              <th class="text-left">#</th>
-              <th class="text-left">Utente</th>
-              <th class="text-right">Quiz</th>
-              <th
-                class="text-right"
-                title="Percentuale di risposte corrette (risposte giuste ÷ risposte totali)"
-              >
-                % corr.
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr
-              v-for="row in leaderboards.weekly.rows"
-              :key="`w-${row.rank}-${row.username}-${row.quizCount}`"
-              :class="{ 'leaderboard-row-self': row.isCurrentUser }"
-            >
-              <td>{{ row.rank }}</td>
-              <td>{{ row.username ?? '—' }}</td>
-              <td class="text-right">{{ row.quizCount }}</td>
-              <td
-                class="text-right text-weight-medium"
-                :class="leaderboardCorrectPercentClass(row.accuracy)"
-              >
-                {{ leaderboardCorrectPercent(row.accuracy) }}%
-              </td>
-            </tr>
-          </tbody>
-        </q-markup-table>
-      </q-tab-panel>
-      <q-tab-panel name="global" class="q-pa-none">
-        <q-markup-table flat bordered>
-          <thead>
-            <tr>
-              <th class="text-left">#</th>
-              <th class="text-left">Utente</th>
-              <th class="text-right">Quiz</th>
-              <th
-                class="text-right"
-                title="Percentuale di risposte corrette (risposte giuste ÷ risposte totali)"
-              >
-                % corr.
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr
-              v-for="row in leaderboards.global.rows"
-              :key="`g-${row.rank}-${row.username}-${row.quizCount}`"
-              :class="{ 'leaderboard-row-self': row.isCurrentUser }"
-            >
-              <td>{{ row.rank }}</td>
-              <td>{{ row.username ?? '—' }}</td>
-              <td class="text-right">{{ row.quizCount }}</td>
-              <td
-                class="text-right text-weight-medium"
-                :class="leaderboardCorrectPercentClass(row.accuracy)"
-              >
-                {{ leaderboardCorrectPercent(row.accuracy) }}%
-              </td>
-            </tr>
-          </tbody>
-        </q-markup-table>
-      </q-tab-panel>
-    </q-tab-panels>
-
-    <q-card-actions v-if="showFooterDismiss" align="center">
-      <q-btn flat color="primary" label="Tocca per continuare" @click="emit('close')" />
-    </q-card-actions>
-  </q-card>
+    <q-btn
+      v-if="showFooterDismiss"
+      unelevated
+      color="primary"
+      label="Continua"
+      @click="emit('close')"
+    />
+  </div>
 </template>
 
 <script setup lang="ts">
@@ -181,6 +120,12 @@ const emit = defineEmits<{
 
 const tab = ref<'weekly' | 'global'>('weekly');
 
+const rows = computed(() =>
+  tab.value === 'weekly'
+    ? props.leaderboards.weekly.rows
+    : props.leaderboards.global.rows,
+);
+
 const currentRank = computed(() => {
   const rows =
     tab.value === 'weekly'
@@ -207,28 +152,44 @@ const positionSummary = computed(() => {
 </script>
 
 <style scoped lang="scss">
-.leaderboard-card {
-  width: min(92vw, 520px);
-  max-height: 85vh;
+.leaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.leaderboard--dialog {
+  width: min(92vw, 440px);
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: var(--nq-radius);
+  background: #fff;
+  box-shadow: var(--nq-shadow);
+}
+.body--dark .leaderboard--dialog {
+  background: #1d1d1d;
+}
+.leaderboard__stats {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 8px;
+}
+.leaderboard__label {
+  font-size: 12px;
+  color: var(--nq-muted);
+}
+.leaderboard__big {
+  margin: 2px 0;
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.leaderboard__hint {
+  margin: -6px 2px 0;
+  font-size: 12px;
+}
+.leaderboard__list {
   overflow: hidden;
-}
-
-/* Secondary captions: inherit theme text, reduce emphasis (works light + dark) */
-.leaderboard-muted {
-  opacity: 0.75;
-}
-
-/* Subtle inset surface without fixed grey palette */
-.leaderboard-inset {
-  background: rgba(0, 0, 0, 0.045);
-}
-
-.body--dark .leaderboard-inset {
-  background: rgba(255, 255, 255, 0.06);
-}
-
-/* Highlight row using primary tint (theme token) */
-.leaderboard-row-self {
-  background: color-mix(in srgb, var(--q-primary) 18%, transparent);
 }
 </style>

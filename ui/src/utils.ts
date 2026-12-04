@@ -91,12 +91,17 @@ export class Quiz<T extends QuizBase, Y> {
   setQuizHistory(history: QuizHistory<Y>) {
     return Storage.set(this.prefix + 'history', history);
   }
-  getQuizStats(history?: QuizHistory<Y>) {
+  /** Counts over the questions accepted by `include` (all questions by default). */
+  getQuizStats(history?: QuizHistory<Y>, include: (q: T) => boolean = () => true) {
     const h = history ?? this.getQuizHistory();
+    const pool = this.quizzes.filter(include);
+    const answered = pool.filter((q) => q.id in h);
     return {
-      total: this.quizzes.length,
-      completed: Object.values(h).length,
-      correct: this.quizzes.filter((q) => this.isCorrect(q, h[q.id])).length,
+      total: pool.length,
+      completed: answered.length,
+      correct: answered.filter((q) => this.isCorrect(q, h[q.id] as Y)).length,
+      favs: pool.filter((q) => this.favs.includes(q.id)).length,
+      issues: pool.filter((q) => this.issues.includes(q.id)).length,
     };
   }
   getQuizzes(mode: QuizMode, history?: QuizHistory<Y>) {

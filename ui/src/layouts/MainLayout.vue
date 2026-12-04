@@ -2,8 +2,15 @@
   <q-layout view="lHh Lpr lFf">
     <q-header reveal :class="headerClass">
       <q-toolbar>
-        <q-btn flat :to="{ name: 'home' }" round dense size="sm" icon="show_chart" />
-        <q-toolbar-title>Nautiquiz</q-toolbar-title>
+        <q-btn
+          flat
+          :to="{ name: 'home' }"
+          round
+          dense
+          size="sm"
+          icon="show_chart"
+        />
+        <q-toolbar-title class="nq-header__title">Nautiquiz</q-toolbar-title>
         <q-btn
           v-if="!isLoggedIn"
           flat
@@ -19,8 +26,7 @@
           flat
           dense
           no-caps
-          size="sm"
-          class="ellipsis"
+          class="ellipsis nq-header__user"
           style="max-width: 140px"
           :label="userDisplayName"
         >
@@ -77,8 +83,6 @@ const userDisplayName = computed(() => {
 });
 
 const headerClass = computed(() =>
-  isDark.value
-    ? 'bg-grey-9 text-white'
-    : 'bg-grey-2 text-grey-9 shadow-1',
+  isDark.value ? 'nq-header text-white' : 'nq-header text-grey-10',
 );
 </script>

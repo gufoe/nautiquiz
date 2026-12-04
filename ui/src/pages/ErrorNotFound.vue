@@ -1,22 +1,18 @@
 <template>
-  <div class="fullscreen bg-blue text-white text-center q-pa-md flex flex-center">
-    <div>
-      <div style="font-size: 30vh">
-        404
+  <div class="fullscreen flex flex-center q-pa-md text-center">
+    <div class="column items-center" style="gap: 12px; max-width: 320px">
+      <q-icon name="explore_off" size="48px" class="nq-muted" />
+      <div class="nq-title">Pagina non trovata</div>
+      <div class="nq-subtitle">
+        Il link che hai seguito non esiste. Torna alla home per scegliere un
+        quiz.
       </div>
-
-      <div class="text-h2" style="opacity:.4">
-        Oops. Nothing here...
-      </div>
-
       <q-btn
-        class="q-mt-xl"
-        color="white"
-        text-color="blue"
+        class="q-mt-sm"
         unelevated
+        color="primary"
         to="/"
-        label="Go Home"
-        no-caps
+        label="Torna alla home"
       />
     </div>
   </div>
@@ -24,6 +20,6 @@
 
 <script setup lang="ts">
 defineOptions({
-  name: 'ErrorNotFound'
+  name: 'ErrorNotFound',
 });
 </script>

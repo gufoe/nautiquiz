@@ -1,11 +1,11 @@
 <template>
   <q-dialog :model-value="true" persistent>
-    <q-card style="min-width: 320px; max-width: 420px">
+    <q-card class="nq-dialog">
       <q-card-section>
-        <div class="text-h6">Scegli il tuo nome utente</div>
-        <p class="text-body2 text-grey-8 q-mb-md">
-          È il nome mostrato in classifica. Solo lettere minuscole, numeri e underscore, tra 3 e 24 caratteri
-          (viene salvato in minuscolo).
+        <div class="nq-title">Scegli il tuo nome utente</div>
+        <p class="nq-subtitle q-mb-md">
+          È il nome mostrato in classifica. Solo lettere minuscole, numeri e
+          underscore, tra 3 e 24 caratteri (viene salvato in minuscolo).
         </p>
         <q-input
           v-model="username"

@@ -1,16 +1,32 @@
 <template>
   <q-dialog v-model="open" @hide="reset">
-    <q-card style="min-width: 320px">
+    <q-card class="nq-dialog">
       <q-card-section class="row items-center q-pb-none">
-        <div class="text-h6">{{ isRegister ? 'Registrati' : 'Accedi' }}</div>
+        <div class="nq-title">
+          {{ isRegister ? 'Crea un account' : 'Accedi' }}
+        </div>
         <q-space />
         <q-btn icon="close" flat round dense v-close-popup />
       </q-card-section>
 
-      <q-tabs v-model="tab" dense class="text-grey" active-color="primary" indicator-color="primary">
-        <q-tab name="login" label="Accedi" />
-        <q-tab name="register" label="Registrati" />
-      </q-tabs>
+      <q-card-section class="q-pb-none">
+        <div class="nq-segmented">
+          <button
+            type="button"
+            :class="{ 'is-active': tab === 'login' }"
+            @click="tab = 'login'"
+          >
+            Accedi
+          </button>
+          <button
+            type="button"
+            :class="{ 'is-active': tab === 'register' }"
+            @click="tab = 'register'"
+          >
+            Registrati
+          </button>
+        </div>
+      </q-card-section>
 
       <q-card-section>
         <q-input
@@ -46,7 +62,7 @@
       </q-card-section>
 
       <q-card-actions align="right" class="q-pa-md">
-        <q-btn flat label="Annulla" color="grey" v-close-popup />
+        <q-btn flat label="Annulla" class="nq-muted" v-close-popup />
         <q-btn
           unelevated
           :label="isRegister ? 'Crea account' : 'Entra'"
@@ -113,7 +129,10 @@ async function submit() {
   if (!em || !pw) return;
   if (isRegister.value) {
     if (pw.length < 8) {
-      $q.notify({ type: 'warning', message: 'La password deve avere almeno 8 caratteri' });
+      $q.notify({
+        type: 'warning',
+        message: 'La password deve avere almeno 8 caratteri',
+      });
       return;
     }
     if (!USERNAME_RE.test(un)) {

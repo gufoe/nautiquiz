@@ -1,5 +1,432 @@
-// app global css in SCSS form
+// Nautiquiz design system: a white, monochrome base with hairline borders and one
+// corner radius everywhere; colour only on icons and topic accents. Quasar
+// components are restyled globally so dialogs and forms match the pages.
 html,
 body {
   font-size: 20px;
+}
+
+:root {
+  --nq-radius: 12px;
+  --nq-border: rgba(0, 0, 0, 0.12);
+  --nq-border-strong: rgba(0, 0, 0, 0.45);
+  --nq-hover: rgba(0, 0, 0, 0.04);
+  --nq-text: rgba(0, 0, 0, 0.87);
+  --nq-muted: rgba(0, 0, 0, 0.56);
+  --nq-faint: rgba(0, 0, 0, 0.32);
+  --nq-ink: #18181b;
+  --nq-on-ink: #ffffff;
+  --nq-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+  // Quasar "primary" becomes the monochrome ink (buttons, tabs, spinners, links).
+  --q-primary: #18181b;
+}
+.body--dark {
+  --nq-border: rgba(255, 255, 255, 0.14);
+  --nq-border-strong: rgba(255, 255, 255, 0.55);
+  --nq-hover: rgba(255, 255, 255, 0.06);
+  --nq-text: rgba(255, 255, 255, 0.9);
+  --nq-muted: rgba(255, 255, 255, 0.6);
+  --nq-faint: rgba(255, 255, 255, 0.35);
+  --nq-ink: #f4f4f5;
+  --nq-on-ink: #18181b;
+  --nq-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  --q-primary: #f4f4f5;
+}
+
+// ---------------------------------------------------------------- layout blocks
+
+/** Centered page column; put it inside a `q-page` with `q-pa-md`. */
+.nq-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+.nq-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--nq-text);
+}
+.nq-subtitle {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--nq-muted);
+}
+/** Caption + content stacked tightly. */
+.nq-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nq-caption {
+  display: flex;
+  align-items: baseline;
+  margin: 0 2px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--nq-muted);
+  a {
+    margin-left: auto;
+    color: var(--nq-muted);
+    text-decoration: none;
+    &:hover {
+      color: var(--nq-text);
+    }
+  }
+}
+.nq-card {
+  padding: 12px;
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+}
+.nq-back {
+  align-self: flex-start;
+  margin: -4px 0 -6px -6px;
+  color: var(--nq-muted) !important;
+  font-size: 13px;
+}
+.nq-muted {
+  color: var(--nq-muted);
+}
+
+/** Tappable list row: icon, label + hint, value, chevron. */
+.nq-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 8px 9px 12px;
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+  background: transparent;
+  color: var(--nq-text);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+a.nq-row,
+button.nq-row {
+  cursor: pointer;
+}
+a.nq-row:hover,
+button.nq-row:hover:not(:disabled) {
+  background-color: var(--nq-hover);
+}
+.nq-row.is-disabled,
+.nq-row:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.nq-row__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.nq-row__label {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.nq-row__hint {
+  font-size: 12px;
+  line-height: 1.25;
+  color: var(--nq-muted);
+}
+.nq-row__value {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--nq-muted);
+}
+.nq-row__chevron {
+  color: var(--nq-faint);
+}
+
+/** Message card with an icon and an optional action button. */
+.nq-notice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+  font-size: 14px;
+  color: var(--nq-text);
+  .q-icon {
+    color: var(--nq-muted);
+  }
+  &--warning {
+    border-color: rgba(180, 83, 9, 0.35);
+    background: rgba(245, 158, 11, 0.08);
+    .q-icon {
+      color: #b45309;
+    }
+  }
+  &--error {
+    border-color: rgba(185, 28, 28, 0.35);
+    background: rgba(239, 68, 68, 0.08);
+    .q-icon {
+      color: #b91c1c;
+    }
+  }
+}
+
+/** Two or more equal buttons acting as tabs (same look as the topic tiles). */
+.nq-segmented {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+  button {
+    padding: 6px 8px;
+    border: 0;
+    border-radius: calc(var(--nq-radius) - 3px);
+    background: transparent;
+    color: var(--nq-muted);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    &.is-active {
+      background: var(--nq-ink);
+      color: var(--nq-on-ink);
+    }
+  }
+}
+
+/** Ranking list: compact rows separated by hairlines inside a card. */
+.nq-card--list {
+  padding: 4px 12px;
+}
+.nq-rank {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+.nq-rank + .nq-rank {
+  border-top: 1px solid var(--nq-border);
+}
+.nq-rank__rank {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--nq-hover);
+  font-size: 12px;
+  font-weight: 700;
+  &.is-1 {
+    background: #fcd34d55;
+    color: #92400e;
+  }
+  &.is-2 {
+    background: #cbd5e166;
+    color: #334155;
+  }
+  &.is-3 {
+    background: #fdba7455;
+    color: #9a3412;
+  }
+}
+.body--dark .nq-rank__rank {
+  &.is-1 {
+    color: #fcd34d;
+  }
+  &.is-2 {
+    color: #e2e8f0;
+  }
+  &.is-3 {
+    color: #fdba74;
+  }
+}
+.nq-rank__user {
+  flex: 1;
+  font-weight: 600;
+}
+.nq-rank__meta {
+  font-size: 12px;
+  color: var(--nq-muted);
+}
+.nq-rank__pct {
+  width: 40px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.nq-rank.is-self {
+  margin: 0 -12px;
+  padding: 8px 12px;
+  background: var(--nq-hover);
+}
+
+// ---------------------------------------------------------- Quasar components
+
+.q-header {
+  border-bottom: 1px solid var(--nq-border);
+}
+.q-btn {
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+.q-btn:not(.q-btn--round) {
+  border-radius: var(--nq-radius);
+}
+.q-btn--unelevated:not(.q-btn--dense) {
+  min-height: 40px;
+  padding: 0 18px;
+}
+// Filled primary buttons are ink on light and paper on dark.
+.q-btn.bg-primary {
+  color: var(--nq-on-ink) !important;
+}
+.q-card {
+  border-radius: var(--nq-radius);
+  box-shadow: none;
+  border: 1px solid var(--nq-border);
+}
+.q-dialog .q-card,
+.q-dialog__inner > .q-card {
+  border: 0;
+  box-shadow: var(--nq-shadow);
+}
+.q-menu {
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+  box-shadow: var(--nq-shadow);
+  .q-item {
+    min-height: 38px;
+    font-size: 14px;
+  }
+}
+.q-notification {
+  border-radius: var(--nq-radius);
+}
+.q-tab {
+  text-transform: none;
+}
+.q-tab__label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.q-banner {
+  border: 1px solid var(--nq-border);
+  border-radius: var(--nq-radius);
+  font-size: 14px;
+}
+.q-markup-table {
+  border-radius: var(--nq-radius);
+  box-shadow: none;
+}
+
+// Outlined fields: same radius and hairline as the cards.
+.q-field--outlined {
+  .q-field__control {
+    border-radius: var(--nq-radius);
+    font-size: 14px;
+    padding: 0 10px 0 12px;
+  }
+  .q-field__control:before {
+    border-color: var(--nq-border);
+  }
+  &:hover .q-field__control:before {
+    border-color: var(--nq-border-strong);
+  }
+  &.q-field--focused .q-field__control:after {
+    border-width: 1px;
+    border-color: var(--nq-border-strong);
+    color: inherit;
+  }
+  .q-field__native {
+    font-weight: 500;
+  }
+  .q-field__label {
+    font-size: 14px;
+  }
+  .q-field__bottom {
+    font-size: 11px;
+    padding-left: 12px;
+  }
+}
+
+// Select pop-up (q-select with popup-content-class="nq-popup").
+.nq-popup {
+  border-radius: var(--nq-radius);
+  border: 1px solid var(--nq-border);
+  box-shadow: var(--nq-shadow);
+  .q-item {
+    min-height: 38px;
+    font-size: 14px;
+  }
+  .q-item__section--side {
+    font-size: 12px;
+  }
+  .q-item--active {
+    color: inherit;
+    font-weight: 600;
+  }
+  // Quasar's keyboard-focus overlay is too heavy next to the hairline cards.
+  .q-manual-focusable--focused > .q-focus-helper,
+  .q-item:hover > .q-focus-helper {
+    opacity: 0.06 !important;
+    background: currentColor;
+  }
+}
+
+// App header: paper background with a hairline instead of a shadow.
+.nq-header__title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.nq-header {
+  background: #fff;
+}
+.body--dark .nq-header {
+  background: #121212;
+}
+.nq-dialog {
+  width: min(92vw, 400px);
+  .q-card__section {
+    padding: 16px;
+  }
+}
+
+// Status colours from the topic palette (Quasar's defaults are low-contrast on
+// white for warning and on dark for negative).
+.text-positive {
+  color: #047857 !important;
+}
+.text-warning {
+  color: #b45309 !important;
+}
+.text-negative {
+  color: #b91c1c !important;
+}
+.body--dark {
+  .text-positive {
+    color: #6ee7b7 !important;
+  }
+  .text-warning {
+    color: #fcd34d !important;
+  }
+  .text-negative {
+    color: #fca5a5 !important;
+  }
+}
+.nq-header__user {
+  font-size: 13px;
 }

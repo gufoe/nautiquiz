@@ -1,100 +1,105 @@
 <template>
-  <q-page class="column q-pa-md" style="max-width: 520px; margin: 0 auto">
-    <div class="text-caption text-grey-7 q-mb-sm">
-      <q-btn flat dense no-caps icon="arrow_back" label="Home" :to="{ name: 'home' }" />
-    </div>
+  <q-page class="q-pa-md">
+    <div class="nq-page">
+      <q-btn
+        flat
+        dense
+        no-caps
+        class="nq-back"
+        icon="arrow_back"
+        label="Home"
+        :to="{ name: 'home' }"
+      />
+      <div class="nq-title">Profilo</div>
 
-    <div v-if="!sessionReady" class="flex flex-center q-pa-xl">
-      <q-spinner color="primary" size="40px" />
-    </div>
+      <div v-if="!sessionReady" class="nq-card flex flex-center">
+        <q-spinner color="primary" size="22px" />
+      </div>
 
-    <template v-else-if="!isLoggedIn">
-      <q-banner rounded class="bg-grey-3 text-grey-9">
-        Accedi per gestire il profilo.
-        <template #action>
-          <q-btn flat color="primary" label="Accedi" no-caps @click="openAuthDialog" />
-        </template>
-      </q-banner>
-    </template>
+      <div v-else-if="!isLoggedIn" class="nq-notice">
+        <q-icon name="lock" size="20px" />
+        <span class="col">Accedi per gestire il profilo.</span>
+        <q-btn
+          unelevated
+          color="primary"
+          label="Accedi"
+          @click="openAuthDialog"
+        />
+      </div>
 
-    <template v-else>
-      <div class="text-h6 q-mb-md">Profilo</div>
-
-      <q-card flat bordered class="q-mb-md">
-        <q-card-section>
-          <div class="text-caption text-grey-7">Email</div>
-          <div class="text-body1">{{ user?.email }}</div>
-          <div class="text-caption text-grey-7 q-mt-sm">
-            L’email non è visibile agli altri utenti.
+      <template v-else>
+        <div class="nq-section">
+          <div class="nq-caption">Email</div>
+          <div class="nq-card">
+            <div class="account__value">{{ user?.email }}</div>
+            <div class="nq-subtitle">
+              L’email non è visibile agli altri utenti.
+            </div>
           </div>
-        </q-card-section>
-      </q-card>
+        </div>
 
-      <q-card flat bordered class="q-mb-md">
-        <q-card-section>
-          <div class="text-subtitle2 q-mb-sm">Nome utente</div>
-          <q-input
-            v-model="usernameDraft"
-            outlined
-            dense
-            label="Nome utente"
-            hint="3–24 caratteri: lettere minuscole, numeri, _"
-            :disable="usernameLoading"
-          />
-          <q-btn
-            class="q-mt-sm"
-            unelevated
-            color="primary"
-            label="Salva nome"
-            :loading="usernameLoading"
-            :disable="!canSaveUsername"
-            @click="saveUsername"
-          />
-        </q-card-section>
-      </q-card>
+        <div class="nq-section">
+          <div class="nq-caption">Nome utente</div>
+          <div class="nq-card account__form">
+            <q-input
+              v-model="usernameDraft"
+              outlined
+              dense
+              label="Nome utente"
+              hint="3–24 caratteri: lettere minuscole, numeri, _"
+              :disable="usernameLoading"
+            />
+            <q-btn
+              unelevated
+              color="primary"
+              label="Salva nome"
+              :loading="usernameLoading"
+              :disable="!canSaveUsername"
+              @click="saveUsername"
+            />
+          </div>
+        </div>
 
-      <q-card flat bordered>
-        <q-card-section>
-          <div class="text-subtitle2 q-mb-sm">Cambia password</div>
-          <q-input
-            v-model="currentPassword"
-            class="q-mb-sm"
-            outlined
-            dense
-            type="password"
-            label="Password attuale"
-            autocomplete="current-password"
-          />
-          <q-input
-            v-model="newPassword"
-            class="q-mb-sm"
-            outlined
-            dense
-            type="password"
-            label="Nuova password"
-            autocomplete="new-password"
-            hint="Almeno 8 caratteri"
-          />
-          <q-input
-            v-model="newPassword2"
-            class="q-mb-sm"
-            outlined
-            dense
-            type="password"
-            label="Ripeti nuova password"
-            autocomplete="new-password"
-          />
-          <q-btn
-            unelevated
-            color="primary"
-            label="Aggiorna password"
-            :loading="passwordLoading"
-            :disable="!canSavePassword"
-            @click="savePassword"
-          />
-        </q-card-section>
-      </q-card>
-    </template>
+        <div class="nq-section">
+          <div class="nq-caption">Cambia password</div>
+          <div class="nq-card account__form">
+            <q-input
+              v-model="currentPassword"
+              outlined
+              dense
+              type="password"
+              label="Password attuale"
+              autocomplete="current-password"
+            />
+            <q-input
+              v-model="newPassword"
+              outlined
+              dense
+              type="password"
+              label="Nuova password"
+              autocomplete="new-password"
+              hint="Almeno 8 caratteri"
+            />
+            <q-input
+              v-model="newPassword2"
+              outlined
+              dense
+              type="password"
+              label="Ripeti nuova password"
+              autocomplete="new-password"
+            />
+            <q-btn
+              unelevated
+              color="primary"
+              label="Aggiorna password"
+              :loading="passwordLoading"
+              :disable="!canSavePassword"
+              @click="savePassword"
+            />
+          </div>
+        </div>
+      </template>
+    </div>
   </q-page>
 </template>
 
@@ -130,7 +135,9 @@ watch(
   { immediate: true },
 );
 
-const normalizedUsername = computed(() => usernameDraft.value.trim().toLowerCase());
+const normalizedUsername = computed(() =>
+  usernameDraft.value.trim().toLowerCase(),
+);
 
 const canSaveUsername = computed(
   () =>
@@ -179,3 +186,18 @@ async function savePassword() {
   }
 }
 </script>
+
+<style scoped>
+.account__value {
+  font-size: 15px;
+  font-weight: 600;
+}
+.account__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.account__form .q-btn {
+  align-self: flex-start;
+}
+</style>

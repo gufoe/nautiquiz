@@ -1,35 +1,47 @@
 <template>
-  <q-page class="column items-center q-pa-md" style="padding-top: 8px">
-    <div class="text-caption q-mb-sm self-stretch leaderboard-page-muted" style="max-width: 520px">
-      <q-btn flat dense no-caps icon="arrow_back" label="Home" :to="{ name: 'home' }" />
-    </div>
-
-    <div v-if="!sessionReady" class="flex flex-center q-pa-xl">
-      <q-spinner color="primary" size="40px" />
-    </div>
-
-    <template v-else-if="!isLoggedIn">
-      <q-banner rounded dense style="max-width: 520px; width: 100%">
-        Accedi per vedere le classifiche settimanali e globali.
-        <template #action>
-          <q-btn flat color="primary" label="Accedi" no-caps @click="openAuthDialog" />
-        </template>
-      </q-banner>
-    </template>
-
-    <template v-else-if="needsUsername">
-      <q-banner rounded dense color="warning" style="max-width: 520px; width: 100%">
-        Completa la scelta del nome utente nel dialogo aperto in primo piano per usare le classifiche.
-      </q-banner>
-    </template>
-
-    <template v-else>
-      <div v-if="loading" class="flex flex-center q-pa-xl">
-        <q-spinner color="primary" size="40px" />
+  <q-page class="q-pa-md">
+    <div class="nq-page">
+      <q-btn
+        flat
+        dense
+        no-caps
+        class="nq-back"
+        icon="arrow_back"
+        label="Home"
+        :to="{ name: 'home' }"
+      />
+      <div>
+        <div class="nq-title">Classifiche</div>
+        <div class="nq-subtitle">Chi ha completato più quiz</div>
       </div>
-      <q-banner v-else-if="error" rounded dense color="negative" style="max-width: 520px">
+
+      <div v-if="!sessionReady || loading" class="nq-card flex flex-center">
+        <q-spinner color="primary" size="22px" />
+      </div>
+
+      <div v-else-if="!isLoggedIn" class="nq-notice">
+        <q-icon name="lock" size="20px" />
+        <span class="col">
+          Accedi per vedere le classifiche settimanali e di sempre.
+        </span>
+        <q-btn
+          unelevated
+          color="primary"
+          label="Accedi"
+          @click="openAuthDialog"
+        />
+      </div>
+
+      <div v-else-if="needsUsername" class="nq-notice nq-notice--warning">
+        <q-icon name="badge" size="20px" />
+        Scegli un nome utente nella finestra aperta per entrare in classifica.
+      </div>
+
+      <div v-else-if="error" class="nq-notice nq-notice--error">
+        <q-icon name="error_outline" size="20px" />
         {{ error }}
-      </q-banner>
+      </div>
+
       <LeaderboardView
         v-else
         :leaderboards="leaderboards"
@@ -38,14 +50,17 @@
         :show-close-header="false"
         :show-footer-dismiss="false"
       />
-    </template>
+    </div>
   </q-page>
 </template>
 
 <script setup lang="ts">
 import { onMounted, ref, watch } from 'vue';
 import { ApiError } from '@/api/client';
-import { fetchLeaderboards, type LeaderboardsResponse } from '@/api/leaderboards';
+import {
+  fetchLeaderboards,
+  type LeaderboardsResponse,
+} from '@/api/leaderboards';
 import LeaderboardView from '@/components/LeaderboardView.vue';
 import { useAuth } from '@/composables/useAuth';
 
@@ -54,7 +69,8 @@ const emptyBoards = (): LeaderboardsResponse => ({
   global: { scope: 'global', weekStartsAt: null, rows: [] },
 });
 
-const { token, sessionReady, isLoggedIn, needsUsername, openAuthDialog } = useAuth();
+const { token, sessionReady, isLoggedIn, needsUsername, openAuthDialog } =
+  useAuth();
 
 const loading = ref(false);
 const error = ref<string | null>(null);
@@ -69,7 +85,11 @@ async function load() {
     leaderboards.value = await fetchLeaderboards(t);
   } catch (e) {
     const msg =
-      e instanceof ApiError ? e.message : e instanceof Error ? e.message : 'Errore di rete';
+      e instanceof ApiError
+        ? e.message
+        : e instanceof Error
+          ? e.message
+          : 'Errore di rete';
     error.value = msg;
     leaderboards.value = emptyBoards();
   } finally {
@@ -81,16 +101,7 @@ onMounted(() => {
   if (sessionReady.value && isLoggedIn.value) void load();
 });
 
-watch(
-  [sessionReady, isLoggedIn, needsUsername, token],
-  ([ready, logged]) => {
-    if (ready && logged) void load();
-  },
-);
+watch([sessionReady, isLoggedIn, needsUsername, token], ([ready, logged]) => {
+  if (ready && logged) void load();
+});
 </script>
-
-<style scoped lang="scss">
-.leaderboard-page-muted {
-  opacity: 0.75;
-}
-</style>
