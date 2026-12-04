@@ -17,8 +17,11 @@
       </div>
 
       <div v-else-if="!isLoggedIn" class="nq-notice">
-        <q-icon name="lock" size="20px" />
-        <span class="col">Accedi per gestire il profilo.</span>
+        <q-icon name="o_cloud_sync" size="20px" />
+        <span class="col">
+          Accedi per salvare i progressi sul tuo account ed entrare in
+          classifica.
+        </span>
         <q-btn
           unelevated
           color="primary"
@@ -99,6 +102,39 @@
           </div>
         </div>
       </template>
+
+      <div class="nq-section">
+        <div class="nq-caption">Aspetto</div>
+        <div class="nq-segmented" role="radiogroup" aria-label="Tema">
+          <button
+            v-for="o in themeOptions"
+            :key="o.value"
+            type="button"
+            role="radio"
+            :aria-checked="mode === o.value"
+            :class="{ 'is-active': mode === o.value }"
+            @click="setMode(o.value)"
+          >
+            <q-icon :name="o.icon" size="18px" />
+            {{ o.label }}
+          </button>
+        </div>
+      </div>
+
+      <button
+        v-if="sessionReady && isLoggedIn"
+        type="button"
+        class="nq-row"
+        @click="logout"
+      >
+        <q-icon name="o_logout" size="22px" class="nq-muted" />
+        <div class="nq-row__body">
+          <span class="nq-row__label">Esci</span>
+          <span class="nq-row__hint"
+            >I progressi restano salvati sul tuo account</span
+          >
+        </div>
+      </button>
     </div>
   </q-page>
 </template>
@@ -107,6 +143,7 @@
 import { computed, ref, watch } from 'vue';
 import { useQuasar } from 'quasar';
 import { useAuth } from '@/composables/useAuth';
+import { useTheme, type ThemeMode } from '@/composables/useTheme';
 
 const USERNAME_RE = /^[a-z0-9_]{3,24}$/;
 
@@ -118,7 +155,15 @@ const {
   openAuthDialog,
   setUsername,
   updatePassword,
+  logout,
 } = useAuth();
+
+const { mode, setMode } = useTheme();
+const themeOptions: { value: ThemeMode; label: string; icon: string }[] = [
+  { value: 'light', label: 'Chiaro', icon: 'o_light_mode' },
+  { value: 'dark', label: 'Scuro', icon: 'o_dark_mode' },
+  { value: 'auto', label: 'Automatico', icon: 'o_brightness_auto' },
+];
 
 const usernameDraft = ref('');
 const usernameLoading = ref(false);

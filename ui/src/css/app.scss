@@ -195,6 +195,10 @@ button.nq-row:hover:not(:disabled) {
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
     &.is-active {
       background: var(--nq-ink);
       color: var(--nq-on-ink);
@@ -427,6 +431,93 @@ button.nq-row:hover:not(:disabled) {
     color: #fca5a5 !important;
   }
 }
-.nq-header__user {
+.nq-header__action {
+  max-width: 160px;
+  padding: 0 10px;
   font-size: 13px;
+  .q-btn__content {
+    flex-wrap: nowrap;
+  }
+  .block {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .q-icon {
+    font-size: 20px;
+  }
+  .q-icon.on-left {
+    margin-right: 6px;
+  }
+  .q-icon.on-right {
+    margin-left: 2px;
+    font-size: 18px;
+    opacity: 0.6;
+  }
+}
+.nq-header__icon .q-icon {
+  font-size: 21px;
+}
+.body--dark .nq-brand img,
+.body--dark .home-logo {
+  box-shadow: 0 0 0 1px var(--nq-border);
+}
+.nq-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+  img {
+    display: block;
+    border-radius: 7px;
+  }
+}
+
+// Phone bottom tab bar.
+.nq-tabbar {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--nq-border);
+  color: var(--nq-text);
+}
+.body--dark .nq-tabbar {
+  background: rgba(18, 18, 18, 0.94);
+}
+.nq-tabbar__items {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+}
+.nq-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  padding: 4px 2px;
+  border: 0;
+  border-radius: var(--nq-radius);
+  background: transparent;
+  color: var(--nq-muted);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  .q-icon {
+    font-size: 24px;
+  }
+  span {
+    max-width: 100%;
+  }
+  &.is-active {
+    color: var(--nq-text);
+    .q-icon {
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--nq-hover);
+    }
+  }
 }

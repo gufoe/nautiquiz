@@ -1,10 +1,20 @@
 <template>
-  <q-page class="q-pa-md">
-    <div class="nq-page">
-      <div class="q-pt-sm">
-        <div class="nq-title">Patente nautica</div>
-        <div class="nq-subtitle">
-          Quiz ministeriali ufficiali per la patente nautica
+  <q-page class="q-pa-md column">
+    <div class="nq-page home">
+      <div class="row items-center no-wrap q-pt-sm" style="gap: 14px">
+        <img
+          v-if="$q.screen.lt.sm"
+          src="/logo.svg"
+          alt=""
+          width="52"
+          height="52"
+          class="home-logo"
+        />
+        <div>
+          <div class="nq-title">Patente nautica</div>
+          <div class="nq-subtitle">
+            Quiz ministeriali ufficiali per la patente nautica
+          </div>
         </div>
       </div>
 
@@ -32,7 +42,7 @@
         </router-link>
       </div>
 
-      <div class="nq-section">
+      <div class="nq-section home__leaderboard">
         <div class="nq-caption">
           Classifica settimanale
           <router-link :to="{ name: 'leaderboards' }">Vedi tutte ›</router-link>
@@ -134,3 +144,20 @@ onMounted(async () => {
   }
 });
 </script>
+
+<style scoped>
+.home {
+  flex: 1;
+  width: 100%;
+  gap: 24px;
+}
+/* Pinned to the bottom of the screen when the page is shorter than it. */
+.home__leaderboard {
+  margin-top: auto;
+  padding-top: 8px;
+}
+.home-logo {
+  flex: none;
+  border-radius: 12px;
+}
+</style>
