@@ -47,10 +47,10 @@
     <div class="q-mt-md">
       <div class="text-caption text-grey">
         Progresso:
-        {{ ((stats.completed / stats.total) * 100).toFixed(0) }}%
+        {{ percent(stats.completed, stats.total) }}
         <br />
         Corrette:
-        {{ ((stats.correct / stats.completed) * 100).toFixed(0) }}%
+        {{ percent(stats.correct, stats.completed) }}
         <br />
         Completati: {{ stats.completed }}
         <br />
@@ -88,4 +88,9 @@ onMounted(async () => {
 });
 
 const stats = computed(() => quiz.getQuizStats(remoteHistory.value ?? undefined));
+
+/** Percentage as text; a dash when there is nothing to divide by yet. */
+function percent(part: number, whole: number): string {
+  return whole > 0 ? `${((part / whole) * 100).toFixed(0)}%` : '—';
+}
 </script>
