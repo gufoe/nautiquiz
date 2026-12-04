@@ -60,14 +60,14 @@ export const QUIZZES: QuizInterface[] = [
       'la struttura che ricopre le cabine.',
     ],
     description:
-      "Il ponte di coperta è la superficie orizzontale atta a ricoprire la parte più alta dell'unità. Si tratta di una struttura fondamentale delle imbarcazioni in quanto fornisce resistenza strutturale allo scafo, contribuisce alla stabilità dell'imbarcazione e protegge gli spazi sottostanti da acqua e intemperie. La sua funzione non solo riguarda la copertura delle cabine, come indicato in una delle risposte, ma è più ampia, comprendendo tutto ciò che si trova sopra il livello principale dell'imbarcazione. La corretta descrizione prende in considerazione questi aspetti fondamentali, pur nella sua semplicità, centrando l'idea che si tratta della componente superiore e orizzontale dello scafo che include un ampio insieme di elementi come supporti e meccanismi di sicurezza.",
+      "Il ponte di coperta è il ponte che si estende in modo continuo per tutta la lunghezza e la larghezza dell'unità, chiudendo superiormente lo scafo e rendendolo stagno. Non va confuso con una generica superficie che copre la parte più alta dell'unità (che può comprendere sovrastrutture come la tuga), né con la struttura che ricopre le sole cabine, cioè la tuga.",
   },
   {
     id: 6,
     question: "Cosa si intende per prua dell'unità?",
     answer: 2,
     choiches: [
-      'la parte priva di  spigoli  dello scafo.',
+      'la parte priva di spigoli dello scafo.',
       'la parte estrema posteriore dello scafo.',
       "la porzione anteriore posta all'estremità dell'unità.",
     ],
@@ -79,7 +79,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "Cosa si intende per poppa di un'unità?",
     answer: 1,
     choiches: [
-      'lla parte più arrotondata dello scafo.',
+      'la parte più arrotondata dello scafo.',
       "la porzione posteriore posta all'estremità dello scafo.",
       'la porzione estrema anteriore dello scafo.',
     ],
@@ -93,7 +93,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'la porzione esterna e superiore della poppa.',
       'la paratia interna che separa gli organi del timone dal resto delle cabine.',
-      'la superficie verticale interna del poz',
+      'la superficie verticale interna del pozzetto.',
     ],
     description:
       "Lo specchio di poppa di un'unità è la porzione esterna e superiore della poppa. È caratterizzato da una superficie verticale o quasi verticale sulla parte posteriore dell'imbarcazione, dove spesso si trovano dettagli come il nome della barca e il porto di immatricolazione. Questa zona è cruciale perché può ospitare vari equipaggiamenti come scalette, supporti per motori ausiliari oppure trasduttori per strumenti di navigazione. Inoltre, lo specchio di poppa, in molte imbarcazioni a motore, è progettato per avere una struttura robusta capace di sostenere il peso del motore fuoribordo. Comprendere l'importanza e le funzioni dello specchio di poppa è fondamentale per la sicurezza e la funzionalità dell'imbarcazione.",
@@ -129,7 +129,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: ['opera morta.', 'specchio di poppa.', 'opera viva.'],
     image: '/quiz-base-images/image_row_12.png',
     description:
-      "Le linee trasversali rappresentate nel disegno indicano la porzione sommersa dello scafo di una nave, ovvero quella parte che è costantemente a contatto con l'acqua. Questa parte strutturale è denominata \"opera viva\". L'opera viva è cruciale per determinare l'assetto, la stabilità e la manovrabilità della nave, poiché influenza direttamente la resistenza idrodinamica e quindi l'efficienza in navigazione. Inoltre, la manutenzione dell'opera viva, come la prevenzione della crescita di alghe e barnacles, è fondamentale per garantire prestazioni ottimali e ridurre il consumo di carburante. Rispetto alle altre opzioni, l'opera morta si riferisce alla porzione emersa dello scafo, mentre lo specchio di poppa è la parte posteriore verticale dello scafo. Data la rappresentazione delle linee trasversali che indicano la parte sommersa, è corretto identificare questa porzione come \"opera viva\".",
+      "Nel disegno le linee trasversali coprono la parte dello scafo che si trova al di sopra della linea di galleggiamento: questa porzione emersa si chiama opera morta. L'opera viva è invece la parte immersa, sotto la linea di galleggiamento, mentre lo specchio di poppa è solo la superficie trasversale che chiude lo scafo a poppa.",
   },
   {
     id: 12,
@@ -229,7 +229,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_21.png',
     description:
-      "La prora è la parte anteriore di una nave. Il termine “dritto di prora” si riferisce specificamente all'estremità più avanzata dello scafo. Nella nautica, il mascone è la parte della nave che si trova tra la prora e la sezione centrale, situato quindi di lato rispetto alla prora. Il giardinetto, invece, è la parte laterale posteriore della nave, prossima alla poppa. Dato che la freccia nel diagramma punta verso la parte frontale centro-lineare dell'unità navale rappresentata, indica inequivocabilmente il dritto di prora. L'identificazione precisa di questi termini è cruciale per la navigazione sicura e la comunicazione efficace a bordo e con altre navi.",
+      "La freccia indica la parte laterale prodiera dello scafo, cioè la zona in cui la prora si raccorda con il fianco: è il mascone. Guardando l'unità dall'alto con la prora a destra, il lato superiore del disegno è la sinistra, quindi si tratta del mascone di sinistra. Il giardinetto è invece la parte laterale verso poppa, mentre il dritto di prora è l'estremità centrale più avanzata della prora.",
   },
   {
     id: 21,
@@ -452,14 +452,14 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 40,
     question: 'La sagola è:',
-    answer: 0,
+    answer: 2,
     choiches: [
-      'una fune sottile per usi vari (cime di calaggio, ormeggi ausiliari, linee di ribaltamento in zattera, ecc.).',
+      'la corda più lunga.',
       'una sartia volante.',
-      'la drizza di una vela.',
+      'una cima di piccolo diametro',
     ],
     description:
-      "La sagola è una fune sottile e resistente usata per legature leggere, cime di calaggio, linee ausiliarie e, in zattera, la linea di ribaltamento. Non va confusa con la sartia volante (parte dell'attrezzatura di un'imbarcazione a vela collegata all'albero) né con la drizza, che serve a issare le vele.",
+      "La sagola è una cima di piccolo diametro, usata per legature leggere, cime di lancio, linee ausiliarie e, in zattera, la linea di ribaltamento. Non è la corda più lunga di bordo né una sartia volante, che fa parte dell'attrezzatura dell'albero.",
   },
   {
     id: 41,
@@ -585,7 +585,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: ['sentina.', 'coperta.', 'pagliolato.'],
     description:
-      'La risposta corretta è "sentina" perché la sentina è effettivamente la parte più bassa dell’interno della barca, dove spesso finiscono eventuali liquidi che si accumulano all\'interno dello scafo. Funziona come un collettore per acqua e altri liquidi che possono penetrare nella barca, inclusi pioggia, spruzzi d\'acqua e liquidi fuoriusciti. Questo termine è fondamentale da conoscere per la manutenzione della barca e la gestione della sicurezza, poiché l\'acqua accumulata nella sentina può essere pompata fuori per evitare problemi di stabilità o possibili danni. La "coperta" si riferisce al ponte superiore della barca dove si cammina all\'aperto, mentre il "pagliolato" è il pavimento del pozzetto e dell’interno della barca ma non specificamente la parte più bassa.',
+      "Il pagliolato è il pavimento interno dell'imbarcazione, cioè il piano di calpestìo più basso su cui si cammina sottocoperta. La sentina si trova sotto il pagliolato: è lo spazio più basso dello scafo dove si raccolgono i liquidi, ma non è un piano su cui si cammina. La coperta è invece il ponte superiore esterno.",
   },
   {
     id: 52,
@@ -624,12 +624,12 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il timone è compensato quando:',
     answer: 1,
     choiches: [
-      'è dotato di sistema di comando idraulico.',
+      'è composto da un particolare tipo di legno.',
       "una parte della pala è a proravia dell'asse.",
-      'è fissato allo specchio di poppa a mezzo di cerniere.',
+      'corregge eventuali errori del timoniere.',
     ],
     description:
-      'In un timone, la pala è solitamente la componente mobile che serve a dirigere l\'imbarcazione, mentre l\'asse è il punto di articola-zione attorno al quale ruota la pala. Un timone è detto "compensato" quando una parte della pala è situata a proravia (davanti) dell\'asse. Questa disposizione consente di bilanciare le forze idrodinamiche che agiscono sulla pala quando il timone è in movimento, riducendo così la forza necessaria per governare l\'imbarcazione. In pratica, si ottiene una minore resistenza al movimento del timone e un controllo più agevole e preciso della rotta. Questo equilibrio delle forze è fondamentale per migliorare manovrabilità e sicurezza, soprattutto in condizioni di mare mosso o a velocità elevate. Utilizzare un sistema di comando idraulico o fissare il timone a mezzo di cerniere non ha incidenza sul concetto di "compensazione" nel contesto idrodinamico del timone.',
+      "Un timone è detto compensato quando una parte della pala si trova a proravia (davanti) dell'asse di rotazione. La pressione dell'acqua su quella porzione bilancia in parte quella sulla porzione poppiera, così serve meno forza per governare. Il materiale della pala e la capacità di correggere gli errori del timoniere non c'entrano con la compensazione.",
   },
   {
     id: 56,
@@ -646,7 +646,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       "una parte della pala è a proravia dell'asse.",
-      "una parte della pala è a poppavia dell'asse.",
+      "tutta la pala è a poppavia dell'asse.",
       'la pala è dotata di asse in alluminio.',
     ],
     description:
@@ -660,7 +660,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: ['mascone.', 'traverso.', 'giardinetto.'],
     image: '/quiz-base-images/image_row_59.png',
     description:
-      "Il mascone è la parte della prua di un'imbarcazione che si trova tra la linea di mezzeria e i fianchi, ovvero una porzione anteriore dell'imbarcazione, approssimativamente compresa tra la prua stessa e una linea a circa 45 gradi rispetto alla prua. È il settore dell'imbarcazione dove la struttura inizia a curvare verso l'esterno, definendo il volume frontale e influenzando il comportamento dell'unità rispetto alle onde e al vento.\n\nOsservando l'immagine fornita, la freccia indica una zona posta anteriormente verso i lati dell'unità navale, confermando quindi che la regione rappresentata è il mascone. In opposizione, il traverso si trova perpendicolarmente alla linea longitudinale dell'imbarcazione e si riferisce alla sezione centrale tra prua e poppa. Il giardinetto, invece, è localizzato verso la parte posteriore dell'imbarcazione, tra poppa e traverso. Poiché la freccia indica una posizione chiaramente anteriore, tra la linea di mezzeria e le fiancate frontali, la risposta corretta è \"mascone\".",
+      "In figura la freccia arriva perpendicolare al fianco dell'unità, all'altezza della sua parte centrale: è la direzione del traverso, a 90° rispetto all'asse longitudinale. Il mascone è invece la zona prodiera del fianco, tra la prua e il traverso, mentre il giardinetto è la zona poppiera del fianco, tra il traverso e la poppa.",
   },
   {
     id: 59,
@@ -673,7 +673,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_60.png',
     description:
-      'La risposta corretta è "il giardinetto di sinistra."\n\nLa terminologia nautica utilizza specifici termini per descrivere le varie parti di una nave o imbarcazione. \n\nIl termine "giardinetto" si riferisce a una particolare zona della nave posizionata verso poppa, ma non direttamente alla poppa stessa. Per essere precisi, il giardinetto si trova nella parte laterale posteriore della nave, al di là della perpendicolare poppiera e fino al traverso poppiero. È una parte della nave che si trova tra il campo visivo laterale e il campo visivo diretto verso poppa.\n\nIn contrapposizione, termini come "mascone" e "murata" indicano diverse parti della nave. Il "mascone" è la parte anteriore laterale della nave, indicata tipicamente dalla parte della prua. La "murata" rappresenta, invece, il lato di una nave o imbarcazione che si estende dalla prua alla poppa. Quando si specifica la murata sinistra, ci si riferisce semplicemente al lato sinistro della nave lungo tutta la sua lunghezza.\n\nIl contesto visivo fornito potrebbe mostrare una vista che semplifica la localizzazione della parte specifica della nave, ma conoscendo la terminologia nautica, la descrizione concorda precisamente con il "giardinetto di sinistra," che è una più precisa delimitazione spaziale rispetto a "mascone" o "murata."',
+      'Le frecce indicano il fianco sinistro dello scafo nella sua parte centrale, cioè la murata sinistra. Il mascone è la parte laterale prodiera dello scafo (vicino alla prua), mentre il giardinetto è la parte laterale poppiera (vicino alla poppa): nessuna delle due corrisponde alla zona indicata.',
   },
   {
     id: 60,
@@ -686,7 +686,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_61.png',
     description:
-      "Il baglio massimo è la larghezza massima dello scafo e viene generalmente misurata in corrispondenza della sezione maestra. Il mascone è la parte della prua in corrispondenza della curva di raccordo con il fianco dello scafo e può essere di sinistra o di dritta a seconda del lato considerato. La murata invece è la parte dello scafo che si sviluppa in altezza dal ponte (o dal galleggiamento) fino all'opera viva, sia sul lato di destra (dritta) che su quello di sinistra (sinistra). Guardando l'immagine, le frecce indicano la parte laterale della prua, il che corrisponde a quella zona arrotondata tra la prua e il fianco dello scafo, che è esattamente la definizione del mascone di dritta. Quindi, la risposta corretta è quella del mascone di dritta poiché le frecce puntano alla zona specifica della prua destra che si configura come tale.",
+      'Le frecce indicano la parte centrale del fianco dello scafo, cioè la murata. Con la prora rivolta a destra, il lato inferiore del disegno è la dritta: si tratta quindi della murata di dritta. Il mascone è la zona prodiera di raccordo tra prora e fianco, mentre il baglio massimo è una misura (la larghezza massima dello scafo), non una parte del fianco.',
   },
   {
     id: 61,
@@ -729,7 +729,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il passascafo è:',
     answer: 0,
     choiches: [
-      "la parte filettata che attraversa lo spessore della carena e si connette alla presa a mare nelle tubazioni che trasportano l'acqua alle o\ndalle varie utenze.",
+      "la parte filettata che attraversa lo spessore della carena e si connette alla presa a mare nelle tubazioni che trasportano l'acqua alle o dalle varie utenze.",
       "il foro da cui defluisce l'acqua dal pozzetto.",
       "il foro attraverso cui passa la catena dell'ancora quando viene dato fondo.",
     ],
@@ -741,7 +741,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il pozzetto è:',
     answer: 0,
     choiches: [
-      "la parte esterna di un'imbarcazione dove solitamente sono posizionate le manovre e il timone, destinata ad accogliere gli\nospiti in sicurezza.",
+      "la parte esterna di un'imbarcazione dove solitamente sono posizionate le manovre e il timone, destinata ad accogliere gli ospiti in sicurezza.",
       'il punto di raccolta di eventuali perdite di fluidi del motore.',
       "l'apertura per far defluire l'acqua presente in coperta.",
     ],
@@ -765,7 +765,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Si dicono prese a mare:',
     answer: 0,
     choiches: [
-      "le valvole, poste in connessione con i passascafo, che consentono di chiudere l'ingresso dell'acqua all'interno della\nbarca.",
+      "le valvole, poste in connessione con i passascafo, che consentono di chiudere l'ingresso dell'acqua all'interno della barca.",
       'le elichette che fuoriescono dallo scafo con cui il log determina la velocità dello scafo.',
       'è un termine di fantasia.',
     ],
@@ -868,7 +868,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 76,
     question:
-      "Tra un'elica a passo fisso, una a pale abbattibili ed una a pale orientabili, l'elica che  ha il minor rendimento a marcia indietro è quella a:",
+      "Tra un'elica a passo fisso, una a pale abbattibili ed una a pale orientabili, l'elica che ha il minor rendimento a marcia indietro è quella a:",
     answer: 2,
     choiches: ['pale orientabili.', 'pale fisse.', 'pale abbattibili.'],
     description:
@@ -892,7 +892,7 @@ export const QUIZZES: QuizInterface[] = [
       'Unità da diporto a motore con a dritta elica destrorsa; si può ragionevolmente ritenere che quella di sinistra:',
     answer: 1,
     choiches: [
-      "non ha importanza, perché può essere indifferentemente sinistrorsa o destrorsa in quanto, in entrambi i casi, l'unità evoluisce sempre allo\nstesso moto ed alle",
+      "non ha importanza, perché può essere indifferentemente sinistrorsa o destrorsa in quanto, in entrambi i casi, l'unità evoluisce sempre allo stesso moto ed alle medesime condizioni.",
       'è sinistrorsa.',
       'tende a spostare la prua lateralmente verso sinistra.',
     ],
@@ -909,7 +909,7 @@ export const QUIZZES: QuizInterface[] = [
       'è indifferente.',
     ],
     description:
-      "La corretta risposta è che la poppa ruota più facilmente a sinistra. Ciò è dovuto all'effetto evolutivo dell'elica sinistrorsa, che quando gira in retromarcia spinge la poppa della barca verso sinistra. L'effetto evolutivo è il risultato delle forze asimmetriche generate dalla rotazione dell'elica nell'acqua, dove la parte inferiore della pala dell'elica ha una presa più forte nell'acqua rispetto alla parte superiore, causando una coppia che fa ruotare la poppa. Nel caso di un'elica sinistrorsa (che gira in senso antiorario quando vista da poppa), questa coppia provoca il movimento laterale della poppa verso sinistra durante la retromarcia.",
+      "L'elica sinistrorsa, in marcia avanti, ruota in senso antiorario vista da poppa; in retromarcia il senso di rotazione si inverte e l'effetto evolutivo spinge la poppa verso dritta. Per questo in retromarcia la poppa ruota più facilmente a dritta. Con un'elica destrorsa accade il contrario (poppa verso sinistra), quindi l'effetto non è indifferente.",
   },
   {
     id: 80,
@@ -1108,7 +1108,7 @@ export const QUIZZES: QuizInterface[] = [
       'con elica destrorsa, si retrocede perpendicolarmente alla banchina correggendo con il timone a sinistra.',
     ],
     description:
-      "Nel caso di un'elica destrorsa, quando la barca retrocede, la poppa tende a spostarsi verso sinistra a causa dell'effetto evolutivo dell'elica. Per mantenere la rotta perpendicolare alla banchina durante l'ormeggio di poppa, è necessario correggere questa deriva mettendo il timone a sinistra. In questo modo, si contrasta l'effetto dell'elica e si mantiene una traiettoria rettilinea, garantendo un approccio sicuro e controllato alla banchina. L'uso corretto del timone in queste condizioni evita movimenti laterali indesiderati e facilita l'ormeggio, prevenendo anche danni potenziali alla barca e alla banchina stessa.",
+      "Con elica sinistrorsa, in marcia indietro l'effetto evolutivo spinge la poppa verso dritta: retrocedendo perpendicolarmente alla banchina conviene quindi presentarle il giardinetto di dritta, sfruttando questa tendenza per accostare la poppa in modo controllato. Retrocedere presentando il mascone non ha senso in un ormeggio di poppa, e con elica destrorsa la poppa tende invece ad andare a sinistra, per cui la sola correzione con timone a sinistra non descrive la manovra corretta.",
   },
   {
     id: 97,
@@ -1157,7 +1157,7 @@ export const QUIZZES: QuizInterface[] = [
       "l'unità procede dritta.",
     ],
     description:
-      "Un'elica sinistrorsa è un'elica che, in marcia avanti, gira in senso antiorario quando vista da poppa. Questo tipo di elica, quando marcia indietro, causa un movimento laterale della poppa verso la sinistra. Questo effetto è dovuto alla forza trasversale generata dall'elica, che è una componente laterale della spinta oltre a quella longitudinale. In marcia indietro, la rotazione antioraria dell'elica sinistrorsa causa una spinta laterale verso tribordo (a dritta) sulla prua. Poiché la prua viene spinta a dritta, la poppa accosta a sinistra. Questo fenomeno è comunemente noto come \"effetto evolutivo\", e influenza significativamente le manovre dell'imbarcazione quando si marcia indietro.",
+      "L'elica sinistrorsa in marcia avanti gira in senso antiorario vista da poppa; in marcia indietro il senso di rotazione si inverte e diventa orario. Per l'effetto evolutivo dell'elica, con il timone al centro la poppa tende quindi ad accostare a dritta. L'unità non procede perfettamente dritta e la poppa non va a sinistra: quello è il comportamento di un'elica destrorsa in marcia indietro.",
   },
   {
     id: 101,
@@ -1224,7 +1224,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 106,
     question:
-      'Sulla manovra e il funzionamento del timone a barra, senza considerare l’effetto dell’elica, abbiamo che:',
+      'Sulla manovra e il funzionamento del timone a barra, senza considerare l’effetto dell’elica, in marcia avanti abbiamo che:',
     answer: 1,
     choiches: [
       'con barra a sinistra, la prua va a sinistra.',
@@ -1375,7 +1375,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'per garantire una costante velocità di crociera.',
       "per eliminare il fenomeno di cavitazione dell'elica.",
-      "per eliminare l'effetto laterale delle pale.",
+      "Per compensare l'effetto laterale delle pale.",
     ],
     description:
       "In un'unità bielica, l'elica di dritta è destrorsa e l'elica di sinistra è sinistrorsa per eliminare l'effetto laterale delle pale. Le pale delle eliche, ruotando, generano una componente di forza laterale, distorcendo la traiettoria e influenzando la manovrabilità dell'imbarcazione. Se entrambe le eliche ruotassero nello stesso senso, l'effetto laterale delle due eliche si sommerebbe, rendendo più difficile mantenere una rotta rettilinea. Utilizzando eliche che ruotano in direzioni opposte, le forze laterali generate dalle pale si annullano reciprocamente, riducendo l'effetto laterale e migliorando la stabilità e la precisione della navigazione. Questo è particolarmente importante per mantenere una facile manovrabilità, soprattutto durante le manovre di ormeggio e nelle condizioni di navigazione a basse velocità.",
@@ -1449,7 +1449,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "la rotazione dell'unità lungo l'asse longitudinale dell'unità, che determina l'inclinazione della stessa in maniera alternata a dritta e a sinistra.",
       "la rotazione dell'unità lungo l'asse trasversale, che determina l'immersione della parte prodiera e il contestuale sollevamento della parte poppiera.",
-      "la rotazione dell'unità  lungo l'asse verticale, che determina la contestuale deviazione della prua da un lato e della poppa dal lato opposto.",
+      "la rotazione dell'unità lungo l'asse verticale, che determina la contestuale deviazione della prua da un lato e della poppa dal lato opposto.",
     ],
     description:
       "L'accostata di un'unità si riferisce alla rotazione dell'unità lungo l'asse verticale, che determina la contestuale deviazione della prua da un lato e della poppa dal lato opposto. Questo movimento è fondamentale per cambiare la direzione della navigazione. L'asse verticale rappresenta una linea immaginaria che passa attraverso il centro della barca, dalla sua parte superiore alla sua parte inferiore. Quando l'unità ruota intorno a questo asse, la prua devierà in una direzione (es. a sinistra) e la poppa devierà nella direzione opposta (es. a destra). Questo processo è essenziale per manovrare l'imbarcazione e viene tipicamente influenzato dall'azione del timone.",
@@ -1532,8 +1532,8 @@ export const QUIZZES: QuizInterface[] = [
       'Quali sono le fasi di un motore a combustione interna a quattro tempi?',
     answer: 2,
     choiches: [
-      'cablaggio, alesaggio, corsa, arresto.',
-      'accensione, lubrificazione, rotazione, riavviamento.',
+      'depressione, alimentazione, iniezione, espansione.',
+      'attiva e passiva.',
       'aspirazione, compressione, scoppio, scarico.',
     ],
     description:
@@ -1730,7 +1730,7 @@ export const QUIZZES: QuizInterface[] = [
       "l'asse portaelica si è bloccato con l’invertitore ingranato.",
     ],
     description:
-      "La causa diretta di uno stop improvviso del motore quando è già in marcia può essere dovuta alla presa a mare chiusa o intasata. La presa a mare fornisce acqua di raffreddamento al motore; se questa è chiusa o ostruita, il motore potrebbe surriscaldarsi e fermarsi automaticamente per prevenire danni. Un motorino di avviamento difettoso influenzerebbe solo l'accensione iniziale del motore, non il suo funzionamento in marcia. L'asse portaelica bloccato potrebbe impedire alla barca di muoversi efficacemente, ma non causerebbe necessariamente lo spegnimento del motore già in marcia.",
+      "Se l'asse portaelica si blocca (ad esempio per una cima avvolta all'elica) mentre l'invertitore è ingranato, il motore resta collegato meccanicamente a un albero che non può girare e si arresta di colpo. Il motorino di avviamento interviene solo all'accensione e non può fermare un motore già in moto. Una presa a mare chiusa o intasata provoca il surriscaldamento del motore, che si manifesta in modo progressivo con allarmi e aumento di temperatura, non con un arresto improvviso.",
   },
   {
     id: 148,
@@ -1799,7 +1799,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 153,
     question:
-      'Quale può essere la causa più probabile in base alla quale un motoreVentrobordo emette fumo nero dallo scarico?',
+      'Quale può essere la causa più probabile in base alla quale un motore entrobordo emette fumo nero dallo scarico?',
     answer: 1,
     choiches: [
       'i cilindri sono ovalizzati.',
@@ -1860,7 +1860,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'un motore allo stesso regime eroga sempre una potenza diversa.',
       "il consumo specifico di un motore di un'unità da diporto va calcolato in grammi (o litri) al secondo.",
-      "se non è noto il consumo orario, si può calcolare l'autonomia oraria conoscendo  la potenza HP erogata e il peso specifico del carburante impiegato.",
+      "se non è noto il consumo orario, si può calcolare l'autonomia oraria conoscendo la potenza HP erogata e il peso specifico del carburante impiegato.",
     ],
     description:
       "L'autonomia di navigazione di un'imbarcazione da diporto si riferisce alla capacità del mezzo di navigare per un certo periodo o distanza, senza dover rifornirsi. La risposta corretta è quella che afferma che \"se non è noto il consumo orario, si può calcolare l'autonomia oraria conoscendo la potenza HP erogata e il peso specifico del carburante impiegato.\"\n\nQuesta affermazione è corretta perché esistono formule empiriche e teoriche che permettono di stimare il consumo di carburante basandosi sulla potenza del motore (espressa in HP, cavalli vapore) e sul tipo di carburante utilizzato. Conoscere la potenza del motore e il peso specifico del carburante (ad esempio, benzina o gasolio) permette di utilizzare queste formule per stimare il consumo orario di carburante. Una volta noto il consumo orario, si può calcolare l'autonomia oraria e, quindi, l'autonomia di navigazione.\n\nFormule di questo genere sono spesso usate nella pianificazione della navigazione, poiché forniscono una stima ragionevole del consumo di carburante basata su parametri facilmente misurabili o reperibili dal manuale tecnico del motore.",
@@ -1871,7 +1871,7 @@ export const QUIZZES: QuizInterface[] = [
       "Circa i consumi e all'autonomia di navigazione, si può affermare che:",
     answer: 1,
     choiches: [
-      'autonomia oraria = consumo orario : carburante disponibile.',
+      'autonomia oraria = consumo orario: carburante disponibile.',
       "con mare mosso, a parità di velocità diminuisce l'autonomia in miglia.",
       "per calcolare l'autonomia oraria bisogna conoscere l'autonomia in miglia.",
     ],
@@ -1884,12 +1884,12 @@ export const QUIZZES: QuizInterface[] = [
       'Quale calcolo della quantità di carburante più riserva (S = spazio, V = velocità, C = consumo l/h, RIS = riserva, Q = quantità carburante in litri) è corretta?',
     answer: 1,
     choiches: [
-      'S = 20 miglia, V = 10 nodi, C = 15 litri/h, Q = 39 litri.',
-      'S = 15 Miglia   C = 15 litri/h 15 Nodi   Q = 19,5 litri.',
-      'S = 8 miglia, V = 10 nodi, C = 20 litri/h, Q = 20,8 litri.',
+      'S = 20 Miglia C = 20 litri/h V = 10 Nodi Q = 26 litri.',
+      'S = 15 Miglia C = 15 litri/h V = 15 Nodi Q = 19,5 litri.',
+      'S = 8 Miglia C = 20 litri/h V = 15 Nodi Q = 25 litri.',
     ],
     description:
-      'Si calcola Q = (S / V) × C × 1,30. La seconda scelta dà 19,5 litri: (15/15) × 15 × 1,30. La prima e la terza non riportano quel risultato.',
+      'Si calcola il tempo T = S / V, il consumo T × C e si aggiunge il 30% di riserva: Q = (S / V) × C × 1,30. Seconda scelta: (15 / 15) × 15 × 1,30 = 19,5 litri, corretto. Prima scelta: (20 / 10) × 20 × 1,30 = 52 litri, non 26. Terza scelta: (8 / 15) × 20 × 1,30 ≈ 13,9 litri, non 25.',
   },
   {
     id: 161,
@@ -1897,12 +1897,12 @@ export const QUIZZES: QuizInterface[] = [
       "Quale calcolo della quantità di carburante incluso l'incremento del 30% di sicurezza (S = spazio, V = velocità, C = consumo l/h, RIS = riserva, Q = quantità carburante in litri) è corretto?",
     answer: 2,
     choiches: [
-      'S = 10 miglia, V = 15 nodi, C = 10 litri/h, Q = 8,67 litri.',
-      'S = 4 miglia, V = 7 nodi, C = 10 litri/h, Q = 15 litri.',
-      'S = 10 Miglia   V = 10 Nodi   C = 10 litri/h   Q = 13,0 litri.',
+      'S = 10 Miglia C = 15 litri/h V = 15 Nodi Q = 19,5 litri.',
+      'S = 4 Miglia C = 10 litri/h V = 7 Nodi Q = 15 litri.',
+      'S = 10 Miglia C = 10 litri/h V = 10 Nodi Q = 13,0 litri.',
     ],
     description:
-      "Si calcola il tempo di navigazione \\(T = S/V\\) in ore, poi il consumo \\(C_{\\text{totale}} = T \\times C\\) (litri), infine la quantità con margine del 30%: \\(Q = C_{\\text{totale}} \\times 1{,}30\\).\n\n- **Prima scelta:** manca il consumo orario \\(C\\): non si può completare il calcolo.\n- **Seconda scelta:** \\(T = 4/7\\) h, consumo \\(5{,}71\\) litri circa, con il 30% diventa circa \\(7{,}4\\) litri: **non** coincide con i 15 litri indicati.\n- **Terza scelta:** \\(T = 10/10 = 1\\) h, consumo 10 litri, \\(Q = 13\\) litri: **coerente** con l'incremento del 30%.",
+      'Si calcola il tempo T = S / V, il consumo T × C e si aggiunge il 30%: Q = (S / V) × C × 1,30. Terza scelta: (10 / 10) × 10 × 1,30 = 13 litri, corretto. Prima scelta: (10 / 15) × 15 × 1,30 = 13 litri, non 19,5. Seconda scelta: (4 / 7) × 10 × 1,30 ≈ 7,4 litri, non 15.',
   },
   {
     id: 162,
@@ -1910,7 +1910,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       'corrisponde al calcolo di miglia nautiche percorse in relazione alla quantità di carburante erogata dal motore.',
-      'è indicato sulla licenza di navigazione nel caso di unità da diporto che non\nsiano immatricolate.',
+      'è indicato sulla licenza di navigazione nel caso di unità da diporto che non siano immatricolate.',
       "corrisponde al consumo litri orario a potenza massima erogata dal motore dell'unità da diporto.",
     ],
     description:
@@ -1923,7 +1923,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'moltiplicando il consumo orario per la durata della navigazione effettivamente svolta (consumo x tempo).',
       'moltiplicando la distanza per il consumo orario (spazio x …. litri/ora).',
-      'dividendo il consumo orario per la durata della navigazione effettivamente\nsvolta (consumo : tempo).',
+      'dividendo il consumo orario per la durata della navigazione effettivamente svolta (consumo: tempo).',
     ],
     description:
       "Il calcolo del consumo di carburante si effettua moltiplicando il consumo orario per la durata della navigazione effettivamente svolta (consumo x tempo). Questo perché il consumo orario rappresenta la quantità di carburante utilizzata dal motore nell'unità di tempo (litri/ora). Per determinare il consumo totale per una specifica navigazione, è necessario conoscere quanto tempo il motore è stato in funzione, quindi si moltiplica il consumo orario per la durata della navigazione. Questo permette di ottenere il totale dei litri di carburante consumati durante l'intero periodo di navigazione.",
@@ -1931,7 +1931,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 164,
     question:
-      'Calcolato il  consumo teorico per una certa navigazione, secondo una buona regola marinara si aggiunge almeno il 30% a causa:',
+      'Calcolato il consumo teorico per una certa navigazione, secondo una buona regola marinara si aggiunge almeno il 30% a causa:',
     answer: 0,
     choiches: [
       'di eventuali elementi perturbatori del moto (vento e/o corrente).',
@@ -1952,7 +1952,7 @@ export const QUIZZES: QuizInterface[] = [
       'complessivamente di 90 minuti ma, considerando il 30% di incremento, diventano circa 69 minuti.',
     ],
     description:
-      "L'autonomia di navigazione è calcolata considerando il consumo orario e la quantità di carburante disponibile. In questo caso, con 30 litri di carburante e un consumo orario di 20 litri, l'autonomia senza considerare alcun incremento di sicurezza sarebbe di \\( \\frac{30 \\text{ litri}}{20 \\text{ litri/ora}} = 1,5 \\text{ ore} \\). Tuttavia, dobbiamo applicare un incremento del 30% per motivi di sicurezza, il che significa che dobbiamo ridurre l'autonomia calcolata del 30%.\n\nPer trovare l'autonomia con l'incremento di sicurezza, moltiplichiamo 1,5 ore per il 70% (ovvero il residuo dopo aver sottratto il 30%):\n\\( 1,5 \\text{ ore} \\times 0,70 = 1,05 \\text{ ore} = 63 \\text{ minuti} \\).\n\nArrotondando alla stima più vicina indicata tra le risposte, otteniamo circa 69 minuti. La risposta corretta è quindi che complessivamente la navigazione disponibile è di 90 minuti, ma considerando l'incremento di sicurezza del 30%, diventa circa 69 minuti.",
+      "Con 30 litri e un consumo di 20 litri/ora l'autonomia teorica è di 1,5 ore, cioè 90 minuti. Considerare il 30% di sicurezza significa che il carburante deve coprire il consumo aumentato del 30%: 90 minuti divisi per 1,3 danno circa 69 minuti. Per calcolare l'autonomia in tempo non serve conoscere la velocità, e 1 ora e 15 minuti non corrisponde al calcolo corretto.",
   },
   {
     id: 166,
@@ -1975,7 +1975,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 168,
     question:
-      'Per calcolare correttamente la quantità di carburante da imbarcare sulla  mia unità devo moltiplicare:',
+      'Per calcolare correttamente la quantità di carburante da imbarcare sulla mia unità devo moltiplicare:',
     answer: 0,
     choiches: [
       'il consumo orario per le ore di navigazione e aggiungere il 30%.',
@@ -2094,7 +2094,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_178.png',
     description:
-      "La freccia indicata in figura punta il connettore del tubo carburante del motore fuoribordo. Il connettore del tubo carburante è il punto di collegamento tra il serbatoio del carburante e il motore stesso, permettendo il trasferimento del carburante necessario per il funzionamento del motore. Questa connessione è essenziale per il corretto funzionamento del motore, in quanto un'adeguata fornitura di carburante garantisce che il motore possa operare in modo efficiente e senza interruzioni. La presenza di un connettore sicuro e ben collegato è fondamentale per prevenire perdite di carburante e assicurare una combustione efficace all'interno dei cilindri del motore.",
+      "La freccia indica la «spia» del circuito di raffreddamento, il piccolo foro da cui esce un getto d'acqua quando la pompa funziona correttamente. Controllarla dopo l'avviamento permette di verificare che il motore sia raffreddato. La presa d'acqua di raffreddamento si trova in basso, sul piede immerso, e il connettore del carburante è un raccordo per il tubo che arriva dal serbatoio, non uno scarico d'acqua.",
   },
   {
     id: 178,
@@ -2136,7 +2136,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: ['astuccio.', 'asse portaelica.', 'giunto.'],
     image: '/quiz-base-images/image_row_182.png',
     description:
-      "L'asse portaelica è il componente degli organi di trasmissione di un motore entrobordo che ha la funzione di trasmettere il moto dall'uscita del riduttore alla elica. Si tratta di una barra solitamente in acciaio inox, designata per resistere alla corrosione marina e alle sollecitazioni meccaniche. \n\nIl giunto collega il riduttore all'asse portaelica, consentendo una corretta trasmissione del moto anche in presenza di leggeri disallineamenti tra motore e asse. Questo componente è fondamentale per evitare vibrazioni dannose e per permettere la compensazione di movimenti o oscillazioni.\n\nL'astuccio è il tubo, solitamente in bronzo o altro materiale resistente alla corrosione marina, all'interno del quale passa l'asse portaelica. L'astuccio protegge l'asse dall'ambiente esterno e contiene i dispositivi di tenuta che impediscono all'acqua di entrare nell'imbarcazione dove l'asse attraversa lo scafo. \n\nIn sintesi, l'asse portaelica è la parte che direttamente trasmette il moto alle eliche e, pertanto, è quella indicata quando si chiede specificatamente quale componente degli organi di trasmissione viene mostrato dalla freccia.",
+      "La freccia indica il punto in cui l'asse attraversa lo scafo: è l'astuccio, il tubo che contiene l'asse portaelica e i dispositivi di tenuta che impediscono all'acqua di entrare a bordo. L'asse portaelica è la barra che trasmette il moto all'elica e passa all'interno dell'astuccio. Il giunto è invece l'organo che collega l'uscita dell'invertitore/riduttore all'asse, vicino al motore.",
   },
   {
     id: 182,
@@ -2164,7 +2164,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "la propulsione è ottenuta mediante un getto d'acqua erogato ad alta velocità dalla prora dell'unità, attraverso un'apposita pompa.",
-      "la propulsione è ottenuta mediante un getto d'acqua erogato ad alta velocità dalla poppa dell'unità navale, attraverso un'apposita pompa azionata da un motore\nconvenzionale.",
+      "la propulsione è ottenuta mediante un getto d'acqua erogato ad alta velocità dalla poppa dell'unità navale, attraverso un'apposita pompa azionata da un motore convenzionale.",
       'la propulsione è ottenuta mediante una miscela di acqua ed aria di raffreddamento attraverso una turbina alimentata dai gas di scarico.',
     ],
     description:
@@ -2255,7 +2255,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'malfunzionamento del circuito elettrico a causa del surriscaldamento della batteria.',
       'eccessiva usura del pignone del motorino di avviamento.',
-      "ostruzione del flusso dell'acqua di raffreddamento dovuto, ad esempio, alla possibile presenza di alghe o frammenti di materiale plastico in corrispondenza della\npresa di aspirazione del circuito",
+      "ostruzione del flusso dell'acqua di raffreddamento dovuto, ad esempio, alla possibile presenza di alghe o frammenti di materiale plastico in corrispondenza della presa di aspirazione del circuito dell'acqua.",
     ],
     description:
       "Il surriscaldamento di un motore fuoribordo può essere causato dall'ostruzione del flusso dell'acqua di raffreddamento, che è essenziale per mantenere la temperatura del motore entro limiti accettabili. Il sistema di raffreddamento ad acqua preleva l'acqua dall'ambiente circostante (per esempio, il mare o un lago) tramite una presa di aspirazione. Se questa presa è ostruita da alghe, frammenti di plastica o altri detriti, l'acqua non può fluire adeguatamente attraverso il motore, impedendo il corretto raffreddamento delle sue componenti. Di conseguenza, il motore si surriscalda perché l'efficacia del raffreddamento è compromessa. Questo problema non sarebbe invece causato né dal malfunzionamento del circuito elettrico a causa del surriscaldamento della batteria né dall’eccessiva usura del pignone del motorino di avviamento, poiché questi problemi influenzano altri aspetti del funzionamento, ma non direttamente il sistema di raffreddamento.",
@@ -2279,7 +2279,7 @@ export const QUIZZES: QuizInterface[] = [
       'Circa il fenomeno della cavitazione riferito a un motore fuoribordo, quale affermazione è corretta?',
     answer: 0,
     choiches: [
-      "può verificarsi quando la lunghezza del piede non risulta compatibile con l'altezza dello specchio di poppa, dell'unità navale su\ncui è installato.",
+      "può verificarsi quando la lunghezza del piede non risulta compatibile con l'altezza dello specchio di poppa, dell'unità navale su cui è installato.",
       "può verificarsi a seguito della riduzione del numero di giri dell'elica.",
       "può verificarsi a seguito dell'incremento graduale del numero di giri dell'elica.",
     ],
@@ -2355,14 +2355,14 @@ export const QUIZZES: QuizInterface[] = [
     id: 199,
     question:
       'Quali possono essere le cause per le quali un motore diesel produce fumi di scarico di colore blu o bianco?',
-    answer: 0,
+    answer: 1,
     choiches: [
       "aria nel sistema carburante, comando di stop difettoso, avaria della pompa dell'olio.",
       "intasamento del filtro dell'olio, malfunzionamento della turbina di sovralimentazione.",
       "intasamento del filtro dell'olio, carburatore intasato, malfunzionamento della turbina di sovralimentazione.",
     ],
     description:
-      'Fumo bianco può derivare da combustibile incombusto (per esempio aria nell’alimentazione) o vapore; fumo blu indica normalmente olio lubrificante bruciato, anche per usura o guasto della turbina. Le opzioni mescolano cause diverse e non descrivono correttamente entrambi i colori: nei diesel non c’è il carburatore.',
+      "Il fumo blu indica olio lubrificante che brucia in camera di combustione, per esempio per perdite dalle tenute della turbina di sovralimentazione o per problemi di lubrificazione come un filtro dell'olio intasato; il fumo bianco indica combustibile incombusto o vapore. La prima scelta elenca cause di difficoltà di avviamento o arresto, la terza cita il carburatore, che nei motori diesel non esiste.",
   },
   {
     id: 200,
@@ -2499,7 +2499,7 @@ export const QUIZZES: QuizInterface[] = [
     question:
       'Determinare, con la dovuta approssimazione, la quantità di carburante (comprensiva del 30% relativa alla riserva) necessaria ad un’unità navale da diporto per compiere una navigazione in sicurezza in un tempo di 4 ore, conoscendo il consumo orario (24 litri/h) del motore installato a bordo.',
     answer: 0,
-    choiches: ['125 litri.', '96  litri.', '106 litri.'],
+    choiches: ['125 litri.', '96 litri.', '106 litri.'],
     description:
       "Per calcolare la quantità di carburante necessaria per una navigazione sicura di 4 ore con un consumo di 24 litri all'ora, è necessario considerare sia il consumo totale per il tempo di navigazione sia la riserva di sicurezza del 30%.\n\nIniziamo calcolando il consumo totale per il tempo di navigazione di 4 ore:\n24 litri/ora * 4 ore = 96 litri.\n\nSuccessivamente, aggiungiamo il 30% di riserva al consumo totale:\n96 litri * 0.30 = 28.8 litri.\n\nInfine, sommiamo il consumo totale e la riserva:\n96 litri + 28.8 litri = 124.8 litri.\n\nArrotondiamo all'unità intera più vicina, che è 125 litri.\n\nQuindi, la risposta corretta è 125 litri poiché include il consumo totale e la riserva di sicurezza necessaria per garantire una navigazione sicura.",
   },
@@ -2629,7 +2629,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       "da una linea d'asse di sezione maggiorata.",
-      "da una serie di ingranaggi e rinvii che consentono di posizionare il motore a poppavia dell'astuccio, quindi all'incontrario rispetto alla posizione della linea d'asse\nclassica.",
+      "da una serie di ingranaggi e rinvii che consentono di posizionare il motore a poppavia dell'astuccio, quindi all'incontrario rispetto alla posizione della linea d'asse classica.",
       'da un corpo trasmissione contenuto in un piede completamente immerso, che ruotando orienta la prua della barca.',
     ],
     description:
@@ -2653,7 +2653,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Per "S drive" si intende:',
     answer: 0,
     choiches: [
-      "il piedino all’interno del quale si trovano due ingranaggi conici che trasmettono il moto dal motore all’elica, utilizzato sulle barche a vela in luogo\ndella linea d'asse.",
+      "il piedino all’interno del quale si trovano due ingranaggi conici che trasmettono il moto dal motore all’elica, utilizzato sulle barche a vela in luogo della linea d'asse.",
       "il tubo di scarico dell'acqua di raffreddamento.",
       'il circuito di alimentazione degli iniettori.',
     ],
@@ -2749,9 +2749,9 @@ export const QUIZZES: QuizInterface[] = [
       'Avuto riguardo alla prevenzione sugli incendi, quale tra queste affermazioni è corretta?',
     answer: 2,
     choiches: [
-      'determinate sostanze, quali stracci unti di olio abbandonati in coperta, possono raggiungere rapidamente la temperatura\ndi infiammabilità',
-      'determinate sostanze, quali stracci unti di olio abbandonati in coperta, possono raggiungere rapidamente la temperatura di ignizione determinando una\ncombustione spontanea.',
-      'determinate sostanze, quali stracci unti di olio abbandonati nel vano motore o in gavoni scarsamente ventilati, possono riscaldarsi lentamente determinando una\ncombustione spontanea.',
+      "determinate sostanze, quali stracci unti di olio abbandonati in coperta, possono raggiungere rapidamente la temperatura di infiammabilità determinando una combustione spontanea financo l'esplosione.",
+      'determinate sostanze, quali stracci unti di olio abbandonati in coperta, possono raggiungere rapidamente la temperatura di ignizione determinando una combustione spontanea.',
+      'determinate sostanze, quali stracci unti di olio abbandonati nel vano motore o in gavoni scarsamente ventilati, possono riscaldarsi lentamente determinando una combustione spontanea.',
     ],
     description:
       'La risposta corretta è: "determinate sostanze, quali stracci unti di olio abbandonati nel vano motore o in gavoni scarsamente ventilati, possono riscaldarsi lentamente determinando una combustione spontanea."\n\nQuesto fenomeno è noto come combustione spontanea e può verificarsi quando materiali infiammabili, come stracci imbevuti di olio, sono lasciati in aree con scarso ricircolo d\'aria come il vano motore o gavoni non ventilati. Questi materiali possono ossidarsi lentamente e generare calore. In assenza di una corretta ventilazione, il calore accumulato non può disperdersi, causando un graduale aumento della temperatura fino a raggiungere il punto di autoaccensione. Non si tratta di raggiungere rapidamente una temperatura di infiammabilità o ignizione, ma di un processo lento di riscaldamento che può sfociare in un incendio.',
@@ -2774,8 +2774,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quale tra queste affermazioni è corretta?',
     answer: 0,
     choiches: [
-      'il getto degli estintori a schiuma deve essere diretto alla base delle fiamme e non deve essere impiegato per estinguere incendi di\nmateriale elettrico sotto',
-      'il getto degli estintori a schiuma deve essere diretto verso la superficie delle fiamme ed impiegato principalmente per estinguere incendi di materiale\nelettrico sotto tensione.',
+      'il getto degli estintori a schiuma deve essere diretto alla base delle fiamme e non deve essere impiegato per estinguere incendi di materiale elettrico sotto tensione.',
+      'il getto degli estintori a schiuma deve essere diretto verso la superficie delle fiamme ed impiegato principalmente per estinguere incendi di materiale elettrico sotto tensione.',
       "l'estintore ad anidride carbonica va utilizzato solo all'aperto, perché agisce per raffreddamento.",
     ],
     description:
@@ -3045,7 +3045,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'il numero e il posizionamento degli estintori non è stabilito.',
-      'il numero e il posizionamento degli estintori è fissato dal Regolamento di attuazione al Codice della nautica secondo la potenza del motore e prevede un minimo di 1 estintore al posto di guida e 1 estintore in ciascuno',
+      'il numero e il posizionamento degli estintori è fissato dal Regolamento di attuazione al Codice della nautica secondo la potenza del motore e prevede un minimo di 1 estintore al posto di guida e 1 estintore in ciascuno degli altri locali.',
       "il numero e il posizionamento degli estintori è stabilito dalle ordinanze dell'Autorità marittima, con il minimo di 1 estintore.",
     ],
     description:
@@ -3082,7 +3082,7 @@ export const QUIZZES: QuizInterface[] = [
       "Chiunque assume o ritiene il comando o la condotta ovvero la direzione nautica di un'unità da diporto in stato di ebbrezza è punito,",
     answer: 2,
     choiches: [
-      'con una sanzione amministrativa che varia da\n1.000 euro a 5.000 euro in relazione al tasso alcolemico rilevato e la sanzione\naccessoria della revisione',
+      'con una sanzione amministrativa che varia da 1.000 euro a 5.000 euro in relazione al tasso alcolemico rilevato e la sanzione accessoria della revisione parziale della patente nautica prima della scadenza.',
       'con una sanzione amministrativa che varia da 500 euro a 1.500 euro qualunque sia il tasso alcolemico rilevato.',
       'con una sanzione amministrativa che varia da 2.755 euro a 15.000 euro in relazione al tasso alcolemico rilevato.',
     ],
@@ -3107,7 +3107,7 @@ export const QUIZZES: QuizInterface[] = [
       "Chi assume il comando o la condotta di un'unità da diporto in stato di alterazione psico-fisica dopo aver assunto sostanze stupefacenti o psicotrope è punito:",
     answer: 1,
     choiches: [
-      'con la sanzione amministrativa da 250 euro a\n1.100 euro.',
+      'con la sanzione amministrativa da 250 euro a 1.100 euro.',
       'con la sanzione amministrativa da 2.755 euro a 11.017 euro.',
       'con la sanzione amministrativa da 557 euro a 2.507 euro.',
     ],
@@ -3133,8 +3133,8 @@ export const QUIZZES: QuizInterface[] = [
       "In caso di conduzione sotto l'influenza dell'alcool di unità da diporto adibita a noleggio:",
     answer: 0,
     choiches: [
-      'le sanzioni previste sono aumentate di un terzo, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a\n0,5 e non superiore a 0,8',
-      'le sanzioni previste sono aumentate solo qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 1,5\ngrammi per litro.',
+      'le sanzioni previste sono aumentate di un terzo, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 0,5 e non superiore a 0,8 grammi per litro.',
+      'le sanzioni previste sono aumentate solo qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 1,5 grammi per litro.',
       "è disposta la vendita coatta dell'unità da diporto.",
     ],
     description:
@@ -3147,7 +3147,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       "l'abbandono dell'unità in pericolo da parte del comandante, non scendendo per ultimo da bordo.",
-      "l'omissione di tentare il salvataggio nei confronti di un'altra unità  in pericolo di perdersi, qualora non comporti grave rischio per l'unità\nsoccorritrice.",
+      "l'omissione di tentare il salvataggio nei confronti di un'altra unità in pericolo di perdersi, qualora non comporti grave rischio per l'unità soccorritrice.",
       "l'assunzione del comando o della condotta di un'unità da diporto in stato di ebbrezza.",
     ],
     description:
@@ -3185,8 +3185,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       "è disposta la vendita coatta dell'unità da diporto.",
-      'le sanzioni previste sono aumentate del 25%, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 0,8\ngrammi per litro.',
-      'la patente nautica è sempre revocata, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 1,5 grammi per litro .',
+      'le sanzioni previste sono aumentate del 25%, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 0,8 grammi per litro.',
+      'la patente nautica è sempre revocata, qualora sia stato accertato un valore corrispondente a un tasso alcolemico superiore a 1,5 grammi per litro.',
     ],
     description:
       "La risposta corretta alla domanda sull'influenza dell'alcool nella conduzione di unità da diporto adibita a noleggio riguarda l'aumento delle sanzioni. Questo è dovuto al fatto che il legislatore intende tutelare in modo più stringente la sicurezza dei passeggeri che noleggiano unità da diporto per svago o turismo, considerando il livello di responsabilità aggiuntiva che comporta il trasporto di terzi.\n\nUn tasso alcolemico superiore a 0,8 grammi per litro indica un livello di intossicazione significativo che potrebbe pregiudicare gravemente la capacità di governare un'imbarcazione. Di conseguenza, le sanzioni sono aumentate del 25% come misura deterrente e per sottolineare la gravità della situazione.\n\nÈ importante notare che la normativa prevede specifiche soglie di tasso alcolemico, consentendo di calibrare le sanzioni in proporzione all'influenza dell'alcol sul conducente. L'intento è quello di promuovere la sicurezza in mare, riducendo il rischio di incidenti che potrebbero mettere in pericolo la vita dei passeggeri e dell'equipaggio, oltre a proteggere gli altri utenti del mare.",
@@ -3222,8 +3222,8 @@ export const QUIZZES: QuizInterface[] = [
       "Per un'imbarcazione da diporto quando è obbligatorio l'uso dell'apparato VHF?",
     answer: 2,
     choiches: [
-      'quando naviga entro le 6 miglia nautiche dalla costa.',
-      'quando è autorizzata alla navigazione occasionale.',
+      'sempre.',
+      'solo quando si naviga fuori dalle acque territoriali.',
       'quando naviga oltre le 6 miglia nautiche dalla costa.',
     ],
     description:
@@ -3294,7 +3294,7 @@ export const QUIZZES: QuizInterface[] = [
     question:
       "Secondo il Regolamento per la sicurezza della navigazione da diporto, quante boette fumogene deve avere un'imbarcazione abilitata a navigare entro le 12 miglia dalla costa?",
     answer: 1,
-    choiches: ['1', '2', '3'],
+    choiches: ['1.', '2.', '3.'],
     description:
       'Secondo il Regolamento per la sicurezza della navigazione da diporto, le imbarcazioni abilitate a navigare entro le 12 miglia dalla costa devono avere a bordo una boetta fumogena. Questo requisito è parte delle norme che regolano i mezzi di segnalazione per garantire una pronta individuazione in caso di emergenza. La boetta fumogena, grazie al fumo che emette, rappresenta un segnale visivo facilmente individuabile a distanza e dalle unità di soccorso, migliorando così le possibilità di essere avvistati rapidamente in situazioni di pericolo.',
   },
@@ -3341,7 +3341,7 @@ export const QUIZZES: QuizInterface[] = [
     question:
       'Quante boette fumogene deve mantenere a bordo un natante da diporto che naviga entro le 3 miglia nautiche dalla costa?',
     answer: 2,
-    choiches: ['2', '3', '1'],
+    choiches: ['2.', '3.', '1.'],
     description:
       'Per un natante da diporto in navigazione entro 3 miglia dalla costa, la tabella (Allegato V al DM 146/2008, aggiornata dal DM 17 settembre 2024 n. 133) prescrive una boetta fumogena arancione tra i segnali di soccorso. Per zone più lontane dalla costa il numero può aumentare (es. due boette oltre certe soglie): verificare sempre la propria autorizzazione di navigazione e la tabella vigente per la propria unità.',
   },
@@ -3404,7 +3404,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: ['7 miglia.', '6 miglia.', '5 miglia.'],
     description:
-      'La risposta selezionata indica una portata normale di 6 miglia.',
+      "I fuochi a mano a luce rossa hanno normalmente una portata di circa 6 miglia. Sono segnali di soccorso da usare quando la costa o un'altra unità è in vista; i razzi a paracadute, che salgono più in alto, sono visibili da più lontano.",
   },
   {
     id: 289,
@@ -3429,7 +3429,7 @@ export const QUIZZES: QuizInterface[] = [
     question:
       'Su un’unità con a bordo 4 persone, abilitata al trasporto di 8 persone, quante cinture di salvataggio devono essere presenti?',
     answer: 2,
-    choiches: ['12', '8', '4'],
+    choiches: ['12.', '8.', '4.'],
     description:
       "La normativa prevede che le unità da diporto siano equipaggiate con dispositivi di sicurezza adeguati al numero massimo di persone trasportabili a bordo, non al numero effettivo di persone presenti durante una specifica navigazione. Questo significa che, anche se a bordo vi sono solo 4 persone, l'unità deve esser dotata di cinture di salvataggio sufficienti per il numero massimo di persone che l'abilitazione consente, cioè 8 persone in questo caso. Il numero di 12 sarebbe eccessivo e non giustificato dalla normativa. Quindi, la risposta corretta è 8, poiché è il numero massimo di persone che l'unità è autorizzata a trasportare.",
   },
@@ -3526,10 +3526,10 @@ export const QUIZZES: QuizInterface[] = [
     id: 300,
     question:
       "Normalmente, qual è all'incirca la portata diurna dei razzi a paracadute a luce rossa?",
-    answer: 2,
+    answer: 1,
     choiches: ['9 miglia.', '7 miglia.', '5 miglia.'],
     description:
-      "I razzi a paracadute a luce rossa sono dispositivi di segnalazione visiva utilizzati in situazioni di emergenza in ambito marittimo. La portata diurna di questi razzi dipende dalla loro altitudine massima e dalla luminosità del segnale rilasciato. I razzi a paracadute salgono a un'altezza considerevole prima di rilasciare il paracadute con la luce a caduta lenta, permettendo al segnale di essere visibile per un periodo più prolungato. In condizioni diurne, la visibilità del segnale può essere influenzata dall'illuminazione ambientale e dalle condizioni atmosferiche. Basandosi su performance standard e normative di sicurezza internazionale, la portata diurna stimata per questi razzi è generalmente intorno alle 5 miglia, offrendo un compromesso efficace tra altitudine raggiunta e luminosità del segnale nella luce del giorno.",
+      'I razzi a paracadute a luce rossa salgono a circa 300 metri di quota e restano accesi a lungo durante la discesa: di giorno sono visibili normalmente fino a circa 7 miglia, più dei fuochi a mano. Sono segnali di soccorso da usare quando si è lontani dalla costa o da altre unità.',
   },
   {
     id: 301,
@@ -3558,7 +3558,7 @@ export const QUIZZES: QuizInterface[] = [
       'Quali sono i range di dotazioni corrette per fanali e segnali luminosi?',
     answer: 0,
     choiches: [
-      'fino a 3 miglia, fino a 12 miglia, fino a 50 miglia, senza limiti dalla costa.',
+      'fino a 3 miglia, fino a 6 miglia, fino a 12 miglia, fino a 50 miglia, senza limiti dalla costa.',
       'fino a 12 miglia, oltre 12 miglia dalla costa.',
       'fino a 6 miglia, fino a 50 miglia, senza limiti dalla costa.',
     ],
@@ -3715,9 +3715,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'I conduttori di tavole a vela, acquascooter e unità similari:',
     answer: 0,
     choiches: [
-      'indossano permanentemente un mezzo di salvataggio individuale, comprese le persone trasportate, indipendentemente dalla\ndistanza dalla costa in cui la navigazione si svolge.',
-      'indossano permanentemente un mezzo di salvataggio individuale, indipendentemente dalla distanza dalla costa in cui la navigazione si svolge, a esclusione delle\npersone trasportate.',
-      'indossano permanentemente un mezzo di salvataggio individuale, esclusivamente in navigazione entro le sei miglia nautiche dalla costa, incluse le persone\ntrasportate.',
+      'indossano permanentemente un mezzo di salvataggio individuale, comprese le persone trasportate, indipendentemente dalla distanza dalla costa in cui la navigazione si svolge.',
+      'indossano permanentemente un mezzo di salvataggio individuale, indipendentemente dalla distanza dalla costa in cui la navigazione si svolge, a esclusione delle persone trasportate.',
+      'indossano permanentemente un mezzo di salvataggio individuale, esclusivamente in navigazione entro le sei miglia nautiche dalla costa, incluse le persone trasportate.',
     ],
     description:
       "Per garantire la massima sicurezza in mare, è obbligatorio che i conduttori di tavole a vela, acquascooter e unità similari indossino sempre un mezzo di salvataggio individuale. Questo requisito è valido indipendentemente dalla distanza dalla costa in cui la navigazione si svolge. È un mezzo essenziale per prevenire incidenti e garantire una rapida risposta in situazioni di emergenza, quali cadute in acqua o malori improvvisi. Inoltre, l'obbligo si estende anche alle persone trasportate su tali unità, assicurando che ogni individuo a bordo sia protetto. Le norme che regolamentano queste attività mirano a ridurre il rischio di annegamento, migliorare la visibilità per i soccorsi e impedire incidenti dovuti a imprevisti, come correnti marine inattese o cambiamenti climatici improvvisi. Così, l'obbligo di indossare continuamente un mezzo di salvataggio è un principio fondamentale di sicurezza nei sport acquatici e nella navigazione ricreativa.",
@@ -3751,7 +3751,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 319,
     question:
-      'Qual è la Tabella delle dotazioni contenente la quantità minima indispensabile del materiale sanitario di cui devono essere dotate le imbarcazioni da diporto abilitate alla navigazione senza alcun limite, senza personale imbarcato e non  impiegate in attività di noleggio?',
+      'Qual è la Tabella delle dotazioni contenente la quantità minima indispensabile del materiale sanitario di cui devono essere dotate le imbarcazioni da diporto abilitate alla navigazione senza alcun limite, senza personale imbarcato e non impiegate in attività di noleggio?',
     answer: 2,
     choiches: ['Tabella "A".', 'Tabella "B".', 'Tabella "D".'],
     description:
@@ -4052,7 +4052,7 @@ export const QUIZZES: QuizInterface[] = [
       'Quali fattori devono essere tenuti in debita considerazione per procedere alle operazioni di disincaglio?',
     answer: 0,
     choiches: [
-      "tipo e rilievo dei fondali, entità dell'avaria subita, manovra più idonea da porre in essere in relazione alle caratteristiche dell'unità e del luogo in cui si è verificato il\nsinistro.",
+      "tipo e rilievo dei fondali, entità dell'avaria subita, manovra più idonea da porre in essere in relazione alle caratteristiche dell'unità e del luogo in cui si è verificato il sinistro.",
       'altezza del bordo libero.',
       "tipo di timone di cui dispone l'unità navale.",
     ],
@@ -4078,7 +4078,7 @@ export const QUIZZES: QuizInterface[] = [
       'Avuto riguardo alla falla, quale tra queste affermazioni è corretta?',
     answer: 0,
     choiches: [
-      "se si verifica una falla nella parte prodiera è opportuno arrestare il moto dell'unità navale per evitare che l'avanzamento della stessa possa incrementare l'afflusso\nd'acqua nel suo interno.",
+      "se si verifica una falla nella parte prodiera è opportuno arrestare il moto dell'unità navale per evitare che l'avanzamento della stessa possa incrementare l'afflusso d'acqua nel suo interno.",
       "se si verifica una falla a prua è opportuno aumentare la velocità dell'unità navale per diminuire il flusso dell'acqua che tende ad allagare i compartimenti prodieri.",
       'se si verifica una falla a prua è opportuno spostare i pesi longitudinalmente verso proravia.',
     ],
@@ -4209,7 +4209,7 @@ export const QUIZZES: QuizInterface[] = [
       'bisogna spegnere immediatamente le strumentazioni di bordo.',
     ],
     description:
-      "In presenza di un grave incendio a bordo, è fondamentale garantire la sicurezza dell'equipaggio e dell'imbarcazione. Porre l'imbarcazione con le fiamme sopravento serve a mantenere il fuoco lontano dalla zona in cui si trovano persone e materiali combustibili, oltre a tenere sotto controllo il propagarsi delle fiamme. Inoltre, permette di evitare che il fumo e i gas tossici prodotti dalla combustione raggiungano le persone a bordo, minimizzando i rischi di intossicazione. Questa manovra facilita anche l’accesso alla parte della barca non interessata dall'incendio per cercare di controllare o estinguere il fuoco. Le altre opzioni, come approntare le procedure per l'abbandono nave o spegnere immediatamente le strumentazioni di bordo, sono importanti ma secondarie rispetto alla priorità di controllare la direzione del fuoco e dei fumi per proteggere l’equipaggio.",
+      "Un incendio grave può diventare rapidamente incontrollabile, quindi bisogna subito approntare le procedure per l'abbandono dell'unità: indossare i giubbotti, preparare la zattera e i mezzi di salvataggio e lanciare la richiesta di soccorso. Mettere le fiamme sopravento è un errore, perché il vento spingerebbe fuoco e fumo verso il resto della barca e verso l'equipaggio; le fiamme vanno tenute sottovento. Spegnere tutte le strumentazioni non è la priorità e farebbe perdere la radio, che serve per chiedere aiuto.",
   },
   {
     id: 356,
@@ -4248,7 +4248,7 @@ export const QUIZZES: QuizInterface[] = [
       'mettere l’incendio sopravento.',
     ],
     description:
-      "La corretta condotta in caso di incendio al vano motore poppiero su un'unità navale è imporre che l'incendio sia sopravento. Con questa manovra, il vento soffia dalla poppa verso la prua, mantenendo le fiamme e il fumo lontani dalla zona in cui si trovano le persone a bordo e i controlli di navigazione. Questo riduce il rischio di inalazione di fumo tossico e aumenta le possibilità di combattere efficacemente l'incendio senza che si diffonda al resto dell'imbarcazione. Oltre a ciò, rende più sicuro l'eventuale abbandono della nave, poiché ci sarebbe una maggiore visibilità e minor rischio di essere investiti dai gas caldi e tossici.",
+      "Con un incendio nel vano motore di poppa si manovra in modo da mettere l'incendio sottovento, cioè ricevendo il vento da prua: così fiamme e fumo vengono spinti verso poppa e fuori bordo, lontano dalle persone e dal resto dell'unità. Mettere l'incendio sopravento porterebbe fiamme e fumo verso il resto dell'imbarcazione, e mettere la prora sottovento, con un incendio a poppa, ottiene lo stesso effetto negativo.",
   },
   {
     id: 359,
@@ -4258,7 +4258,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'spegnere il motore e richiedere soccorso emettendo 5 o più suoni brevi.',
       "tentare di allontanare l'unità dal porto operando per lo spegnimento.",
-      "dirigersi rapidamente verso l'ormeggio più vicino per ricevere dai servizi portuali\nl'aiuto allo spegnimento.",
+      "dirigersi rapidamente verso l'ormeggio più vicino per ricevere dai servizi portuali l'aiuto allo spegnimento.",
     ],
     description:
       "Il tentativo di allontanare l'unità dal porto operando per lo spegnimento è la risposta più corretta perché, in caso di incendio a bordo, vi sono rischi significativi sia per la propria unità sia per le altre imbarcazioni e strutture nelle vicinanze. Allontanarsi dal porto riduce la possibilità di propagazione del fuoco ad altre imbarcazioni, strutture portuali e infrastrutture, che potrebbero causare danni ingenti e complicare ulteriormente le operazioni di soccorso. Inoltre, la distanza dal porto offre più tempo e spazio per eseguire manovre di emergenza e tentare di contenere l'incendio senza interferire con le operazioni portuali. Sfruttando gli estintori e altri sistemi antincendio di bordo, è possibile tentare di arginare o estinguere l'incendio, almeno fino all'arrivo dei soccorsi specializzati. Ricorda comunque che una corretta preparazione e conoscenza delle procedure di emergenza sono fondamentali per gestire una situazione di questo tipo in sicurezza.",
@@ -4414,7 +4414,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'si accosta rapidamente dallo stesso lato dell’uomo in mare.',
       'si accosta rapidamente dal lato opposto dell’uomo in mare.',
-      "si accelera per recuperare rapidamente l'uomo a mare, accostando\nindifferentemente a dritta oppure a sinistra.",
+      "si accelera per recuperare rapidamente l'uomo a mare, accostando indifferentemente a dritta oppure a sinistra.",
     ],
     description:
       'Quando si sente il grido "uomo in mare a ... (sinistra o a dritta)", la nave deve accostare rapidamente dal lato dello stesso lato dell’uomo in mare. Questa manovra è cruciale per minimizzare il tempo necessario per avvicinarsi alla persona in acqua e per mantenere un controllo più immediato e visivo sul naufrago. Virare verso lo stesso lato permette all\'equipaggio di guardare costantemente la persona caduta, riducendo il rischio di perderla di vista durante la manovra. Inoltre, tale accostamento consente di utilizzare al meglio i moti della nave e di facilitare la successiva strategia di recupero.',
@@ -4477,8 +4477,8 @@ export const QUIZZES: QuizInterface[] = [
       "Nel caso in cui un membro dell'equipaggio cada in mare dal lato dritto dell'unità:",
     answer: 2,
     choiches: [
-      'occorre accostare immediatamente a sinistra mantenendo un adeguato servizio di vedetta sul medesimo lato al fine di\nprevenire eventuali collisioni',
-      'si deve mettere immediatamente a folle il motore e successivamente ingranarlo a marcia indietro al fine di allontanarsi il meno possibile dal\nnaufrago.',
+      'occorre accostare immediatamente a sinistra mantenendo un adeguato servizio di vedetta sul medesimo lato al fine di prevenire eventuali collisioni con altre unità navali o ostacoli posti nelle immediate vicinanze.',
+      'si deve mettere immediatamente a folle il motore e successivamente ingranarlo a marcia indietro al fine di allontanarsi il meno possibile dal naufrago.',
       'occorre accostare immediatamente il timone a dritta mantenendo il costante controllo visivo del naufrago.',
     ],
     description:
@@ -4536,7 +4536,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il "Grab Bag" è:',
     answer: 0,
     choiches: [
-      "è quel sacco, previsto dalle norme di sicurezza, contenente le dotazioni normalmente custodite all'interno della zattera di\nsalvataggio.",
+      "è quel sacco contenente le dotazioni normalmente custodite all'interno della zattera di salvataggio.",
       'la sacca contente i giubbotti i salvataggio quando sono riposti.',
       "un'attrezzatura velica.",
     ],
@@ -4612,8 +4612,8 @@ export const QUIZZES: QuizInterface[] = [
       "In quali condizioni è obbligatorio per un comandante di un'unità da diporto prestare assistenza ad un'altra unità in pericolo?",
     answer: 1,
     choiches: [
-      "quando la distanza tra le due unità non è superiore alle 12 miglia nautiche e quando non sussiste il rischio per l'unità soccorritrice e delle persone\nivi imbarcate.",
-      "quando a bordo dell'unita in difficoltà vi sono persone in pericolo di vita e quando non sussiste il rischio per l'unità soccorritrice e delle persone ivi\nimbarcate.",
+      "quando la distanza tra le due unità non è superiore alle 12 miglia nautiche e quando non sussiste il rischio per l'unità soccorritrice e delle persone ivi imbarcate.",
+      "quando a bordo dell'unita in difficoltà vi sono persone in pericolo di vita e quando non sussiste il rischio per l'unità soccorritrice e delle persone ivi imbarcate.",
       "quando la distanza tra le due unità non è superiore alle 6 miglia nautiche e quando non sussiste il rischio per l'unità soccorritrice e delle persone ivi imbarcate.",
     ],
     description:
@@ -4625,8 +4625,8 @@ export const QUIZZES: QuizInterface[] = [
       'Ai sensi del Codice della Navigazione, quale tra queste affermazioni è la più corretta per quanto concerne "l\'abbandono nave"?',
     answer: 0,
     choiches: [
-      "il comandante dell'unità ordina \"l'abbandono\" della stessa solo dopo aver accertato di persona che tutti i mezzi suggeriti dall'arte nautica non sono in grado di\nsalvarla.",
-      'il comandante dell\'unità ordina "l\'abbandono" della stessa solo dopo aver verificato di persona che oltre alla presenza di infiltrazioni nello scafo si sia verificata la contemporanea\navaria degli organi propulsivi.',
+      "il comandante dell'unità ordina \"l'abbandono\" della stessa solo dopo aver accertato di persona che tutti i mezzi suggeriti dall'arte nautica non sono in grado di salvarla.",
+      'il comandante dell\'unità ordina "l\'abbandono" della stessa solo dopo aver verificato di persona che oltre alla presenza di infiltrazioni nello scafo si sia verificata la contemporanea avaria degli organi propulsivi.',
       'il comandante ordina "l\'abbandono" della stessa solo dopo aver verificato di persona il mancato funzionamento di tutti gli apparati di navigazione.',
     ],
     description:
@@ -4651,7 +4651,7 @@ export const QUIZZES: QuizInterface[] = [
       "Quale accorgimento deve adottare il comandante dell'unità da diporto prima di ordinare l'abbandono della stessa?",
     answer: 0,
     choiches: [
-      "accertarsi che tutte le persone imbarcate indossino le cinture di salvataggio e che l'eventuale mezzo collettivo di salvataggio (zattera) sia\nequipaggiato con le previste",
+      "accertarsi che tutte le persone imbarcate indossino le cinture di salvataggio e che l'eventuale mezzo collettivo di salvataggio (zattera) sia equipaggiato con le previste dotazioni di sicurezza.",
       'accertarsi che i serbatoi di carburante siano stati svuotati.',
       'accertarsi che sia stata intercettata la linea di alimentazione elettrica.',
     ],
@@ -4679,7 +4679,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'trasferire quanto più possibile il peso a prua.',
       'chiudere immediatamente la presa a mare del raffreddamento motore ed intercettare la linea di alimentazione.',
-      'rizzare (fissare) tutti gli oggetti di bordo, chiudere accuratamente oblò e osterigi, istruire le persone imbarcate in merito al corretto uso dei mezzi collettivi e individuali di\nsalvataggio.',
+      'rizzare (fissare) tutti gli oggetti di bordo, chiudere accuratamente oblò e osterigi, istruire le persone imbarcate in merito al corretto uso dei mezzi collettivi e individuali di salvataggio.',
     ],
     description:
       "Quando un'unità navale da diporto si trova ad affrontare un brusco peggioramento delle condizioni meteo-marine, è fondamentale adottare misure che garantiscano la sicurezza di tutti a bordo e dell'imbarcazione stessa. \n\nInnanzitutto, è necessario rizzare (fissare) tutti gli oggetti di bordo. Questo accorgimento impedisce che oggetti non fissati possano muoversi in modo incontrollato a causa del mare agitato e delle onde, evitando così ferimenti agli occupanti e danni all'imbarcazione.\n\nChiudere accuratamente oblò e osterigi è altrettanto cruciale. Questi punti di entrata devono essere sigillati per evitare imbarcazioni di acqua all'interno dell'unità navale, che potrebbero comprometterne la stabilità e la galleggiabilità oltre a provocare danni all'equipaggiamento interno.\n\nInfine, istruire le persone imbarcate in merito al corretto uso dei mezzi collettivi e individuali di salvataggio è una pratica precauzionale di vitale importanza in situazioni di emergenza. Conoscere l'ubicazione e il funzionamento dei dispositivi di sicurezza quali giubbotti di salvataggio, zattere e salvagenti permette di reagire prontamente in caso di necessità, aumentando significativamente le possibilità di salvataggio e sopravvivenza in situazioni critiche.\n\nQuesti accorgimenti vanno oltre le semplici misure interne, includendo la preparazione dell'equipaggio, il che è essenziale in una risposta efficiente a improvvise condizioni avverse.",
@@ -4742,9 +4742,9 @@ export const QUIZZES: QuizInterface[] = [
       'A quale funzione assolve il sistema DSC (Digital Selective Calling) installato su alcune tipologie di apparati radio?',
     answer: 2,
     choiches: [
-      'trasmettendo in frequenza MF, permette di inviare automaticamente un segnale di soccorso ad altre unità navali che si trovino entro un\nraggio non superiore alle 15',
-      'trasmettendo in frequenza VHF e HF, permette di inviare automaticamente onde radio digitali, eliminando così le deviazioni che le stesse\nsubiscono sottocosta per',
-      'trasmettendo in frequenza VHF e HF, permette di inviare automaticamente un segnale di soccorso, di urgenza o di sicurezza ad altre navi nelle vicinanze, ai\nCentri di Coordinamento del',
+      'trasmettendo in frequenza MF, permette di inviare automaticamente un segnale di soccorso ad altre unità navali che si trovino entro un raggio non superiore alle 15 miglia nautiche.',
+      'trasmettendo in frequenza VHF e HF, permette di inviare automaticamente onde radio digitali, eliminando così le deviazioni che le stesse subiscono sottocosta per rifrazione elettromagnetica.',
+      'trasmettendo in frequenza VHF e HF, permette di inviare automaticamente un segnale di soccorso, di urgenza o di sicurezza ad altre navi nelle vicinanze, ai Centri di Coordinamento del Soccorso Marittimo e alle Stazioni Costiere.',
     ],
     description:
       'Il sistema DSC (Digital Selective Calling) è una tecnologia integrata nei moderni apparati radio marittimi che permette di inviare e ricevere chiamate in modo selettivo e automatico. Questo sistema trasmette in frequenze VHF (Very High Frequency) e HF (High Frequency), consentendo di inviare segnali digitali dedicati a specifiche navi, gruppi di navi o stazioni costiere. In caso di emergenza, il DSC permette di inviare automaticamente un segnale di soccorso, urgenza o sicurezza. Questo segnale, una volta trasmesso, viene ricevuto da tutte le navi e stazioni costiere nelle vicinanze che operano sulle stesse frequenze e dotate di DSC, oltre che dai Centri di Coordinamento del Soccorso (MRCC - Maritime Rescue Coordination Centers). Ciò assicura che le richieste di assistenza vengano ricevute rapidamente e in modo preciso, migliorando la sicurezza marittima e riducendo i tempi di risposta nelle situazioni critiche.',
@@ -4791,7 +4791,7 @@ export const QUIZZES: QuizInterface[] = [
       'In merito alla regolazione dei flaps, con moto ondoso contrario è opportuno:',
     answer: 0,
     choiches: [
-      'tenerli più o meno abbassati, secondo la tipologia di scafo, per contrastare la tendenza della carena ad alzare la prua a causa della massa d’acqua\nche scorre sotto la stessa.',
+      'tenerli più o meno abbassati, secondo la tipologia di scafo, per contrastare la tendenza della carena ad alzare la prua a causa della massa d’acqua che scorre sotto la stessa.',
       "tenerli più o meno alzati, secondo la tipologia di scafo, per aiutare ad alzare la prua e favorire il passaggio sull'onda.",
       'disattivarli, poiché si tratta di dispositivi da usare solo con mare piatto.',
     ],
@@ -4806,7 +4806,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'disattivarli, poiché si tratta di dispositivi da usare solo con mare piatto.',
       "tenere i flaps abbassati, per consentire alla prua di alzarsi sull'onda.",
-      "tenere i flaps alzati, per schiacciare la poppa verso il basso, per contrastare l'onda che  tende a sollevare la poppa e a far immergere la prua.",
+      "tenere i flaps alzati, per schiacciare la poppa verso il basso, per contrastare l'onda che tende a sollevare la poppa e a far immergere la prua.",
     ],
     description:
       "Quando si naviga con mare formato di poppa, le onde che provengono da dietro tendono a sollevare la poppa dell'imbarcazione e a far immergere la prua. Questo può provocare una situazione potenzialmente pericolosa, nota come \"broaching,\" in cui l'imbarcazione può perdere la direzione e girarsi di traverso rispetto all'onda. Per evitare ciò, è necessario regolare i flaps in modo tale da mantenere un assetto più equilibrato e sicuro.\n\nTenere i flaps alzati permette di spingere la poppa verso il basso, contrastando l'azione delle onde che tendono a sollevarla. Questo aiuta a mantenere la prua più sollevata rispetto all'acqua, migliorando la stabilità longitudinale e prevenendo l'immersione della prua, che potrebbe portare a situazioni di pericolo come la perdita di controllo direzionale o addirittura il rischio di ingavonare, cioè di prendere acqua a prua.\n\nDisattivare i flaps o mantenerli abbassati invece con mare formato di poppa potrebbe peggiorare la situazione, perché permetterebbe alle onde di influenzare maggiormente l'assetto della barca. I flaps sono strumenti utili anche in condizioni di mare mosso, non solo con mare piatto, per gestire meglio l'assetto dell'imbarcazione e garantire una navigazione più sicura.\n\nIn sintesi, l'opzione corretta è tenere i flaps alzati per contrastare l'azione delle onde che sollevano la poppa e per mantenere la prua più sollevata, garantendo così un assetto più sicuro e stabile.",
@@ -4817,7 +4817,7 @@ export const QUIZZES: QuizInterface[] = [
       'Normalmente, quando l’indicatore del flap è sullo zero, ciò significa:',
     answer: 0,
     choiches: [
-      'che in quel momento il flap è ”neutro”, ovvero orizzontale, quando invece vengono segnalati dei numeri negativi ciò significa che i flaps sono\ninclinati verso il basso.',
+      'che in quel momento il flap è ”neutro”, ovvero orizzontale, quando invece vengono segnalati dei numeri negativi ciò significa che i flaps sono inclinati verso il basso.',
       "che è regolato per alzare la prua sull'acqua.",
       "che è regolato per abbassare la prua sull'acqua.",
     ],
@@ -4830,7 +4830,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'che possono essere regolati solo in maniera identica.',
-      'che generalmente possono essere regolati in maniera indipendente, così da poter variare non solo la regolazione della prua, ma anche l’equilibrio\ntrasversale.',
+      'che generalmente possono essere regolati in maniera indipendente, così da poter variare non solo la regolazione della prua, ma anche l’equilibrio trasversale.',
       "che se regolati in maniera indipendente possono compromettere l'equilibrio dell'unità.",
     ],
     description:
@@ -4843,7 +4843,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'di inclinare lo scafo verso il lato dritto.',
-      'di inclinare lo scafo il lato sinistro.',
+      'di inclinare lo scafo verso il lato sinistro.',
       'di abbassare la prua.',
     ],
     description:
@@ -4854,7 +4854,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Lo "stacco di sicurezza" è:',
     answer: 0,
     choiches: [
-      "l'interruttore collegato tramite un cordino a spirale rosso (o con un dispositivo elettronico) a chi governa un fuoribordo, che spegne “automaticamente” il motore\nin caso di caduta in acqua.",
+      "l'interruttore collegato tramite un cordino a spirale rosso (o con un dispositivo elettronico) a chi governa un fuoribordo, che spegne “automaticamente” il motore in caso di caduta in acqua.",
       'il "cordone ombelicale" della cintura di sicurezza con cui ci si assicura allo scafo.',
       'la valvola di chiusura del carburante.',
     ],
@@ -4893,7 +4893,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "di prora in modo da saltare la cresta dell'onda.",
       "di poppa con motore a un regime tale da far stare l'unità da diporto sempre sulla cresta dell'onda.",
-      "al mascone con motore a un regime tale da consentire al'unità di scarrocciare lasciando sopravento una zona di remora che possa smorzare i frangenti prima di\narrivare sulla fiancata sopravento.",
+      "al mascone con motore a un regime tale da consentire al'unità di scarrocciare lasciando sopravento una zona di remora che possa smorzare i frangenti prima di arrivare sulla fiancata sopravento.",
     ],
     description:
       "Mettersi alla cappa è una manovra usata in situazioni di mare grosso o tempesta per mantenere una condizione di relativa sicurezza mentre si attende che le condizioni migliorino. La manovra implica mettere l'unità di prua al mare, ma leggermente di traverso (al mascone), con il motore a un regime ridotto tale da consentire alla barca di scarrocciare lentamente sottovento. Questo permette di creare una zona di rimora sul lato sopravento dell'imbarcazione, dove l'acqua è relativamente più calma perché le onde vengono parzialmente smorzate prima di colpire la fiancata. Questa tecnica riduce il rischio che le onde prendano in pieno la barca lateralmente o che essa venga sommersa. Non si tratta quindi di cavalcare le onde né di affrontarle direttamente con la prua o la poppa, ma piuttosto di trovare un equilibrio che riduca la forza dei frangenti sull'unità.",
@@ -4916,8 +4916,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       "serve a limitare l'intraversamento dell'unità.",
-      'non serve utilizzarla in caso di cattivo tempo.',
-      "serve a recuperare a bordo l'ancora incattivita.",
+      'è una dotazione di sicurezza obbligatoria.',
+      'serve a individuare un basso fondale.',
     ],
     description:
       "L'ancora galleggiante è un dispositivo utilizzato principalmente per limitare l'intraversamento dell'unità, specialmente in condizioni di mare agitato. In situazioni di cattivo tempo e mare mosso, le imbarcazioni possono trovarsi in balia delle onde e dei venti, rischiando così di porsi trasversalmente rispetto al moto ondoso. Questo fenomeno, noto come intraversamento, può compromettere la stabilità dell'imbarcazione e renderla soggetta a rovesciamenti. \n\nL'ancora galleggiante viene quindi utilizzata per mantenere un assetto più favorevole rispetto alla direzione del vento e delle onde, riducendo il movimento trasversale. A differenza delle ancore tradizionali che si appoggiano sul fondale, un'ancora galleggiante funziona sotto il principio di resistenza idrodinamica, ancorandosi all'acqua stessa attraverso una superficie di tela o altro materiale che crea una significativa resistenza contro il moto dell'imbarcazione.\n\nIn sintesi, l'efficacia dell'ancora galleggiante nel limitare l'intraversamento risiede nella sua capacità di stabilizzare l'unità mantenendola nella giusta direzione rispetto alle onde, migliorando così la sicurezza dell'imbarcazione in condizioni avverse.",
@@ -4955,7 +4955,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "dopo l'installazione è necessaria un'ispezione dell'Autorità Marittima del luogo ove è stata eseguita l'installazione.",
       "si effettua un movimento lento e ripetuto di entrambe le braccia allargate, dall'alto in basso.",
-      'è necessario il collaudo di un tecnico abilitato appartenente al Ministero dello\nSviluppo Economico.',
+      'è necessario il collaudo di un tecnico abilitato appartenente al Ministero dello Sviluppo Economico.',
     ],
     description:
       "Quando ci troviamo in mare, è fondamentale conoscere i segnali convenzionali per attirare l'attenzione in caso di pericolo. Tra questi segnali codificati a livello internazionale c'è il movimento lento e ripetuto di entrambe le braccia allargate, dall'alto in basso. Questa azione è riconoscibile e compresa universalmente, aumentando la possibilità che altre unità in prossimità possano notare la richiesta di soccorso e rispondere prontamente.\n\nQuesto gesto sfrutta il contrasto del corpo in movimento contro l'orizzonte marino, rendendo il segnale visibile da lunghe distanze. In caso di emergenze dove la velocità di comunicazione è cruciale, movimenti ampi e ripetuti sono molto più efficaci dei segnali verbali o delle attrezzature che potrebbero non funzionare correttamente. Anche in condizioni di scarsa visibilità, le braccia in movimento aumentano la probabilità di essere visti rispetto a restare fermi o utilizzare segnali meno visibili.\n\nLa scelta di segnali manuali si basa sulla loro semplicità e affidabilità, non richiedendo alcuna attrezzatura o tecnologia specifica che potrebbe fallire. Questo sistema permette a chiunque, indipendentemente dall'equipaggiamento disponibile, di segnalare efficacemente una situazione di pericolo.",
@@ -5173,7 +5173,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       "tranquillamente, sempre se non c'è situazione di emergenza.",
-      'solo in caso di comunicazioni rigu',
+      'solo in caso di comunicazioni riguardanti la sicurezza.',
       'solo per la prima chiamata; per proseguire la comunicazione bisogna poi spostarsi su un altro canale.',
     ],
     description:
@@ -5193,7 +5193,7 @@ export const QUIZZES: QuizInterface[] = [
   },
   {
     id: 435,
-    question: 'Come si impone il silenzio radio col VHF ?',
+    question: 'Come si impone il silenzio radio col VHF?',
     answer: 0,
     choiches: [
       'pronunciando la parola SILENCE MAYDAY.',
@@ -5208,7 +5208,11 @@ export const QUIZZES: QuizInterface[] = [
     question:
       'Per le comunicazioni tra barca e barca si possono usare i canali.',
     answer: 1,
-    choiches: ['i canali 16 e 68.', 'i canali 6, 8, 72 o 77.', 'il canale 14.'],
+    choiches: [
+      '.i canali 16 e 68.',
+      'i canali 6, 8, 72 o 77.',
+      'il canale 14.',
+    ],
     description:
       "Per le comunicazioni tra barche bisogna evitare di utilizzare il canale 16, in quanto questo viene designato come canale di emergenza e soccorso, usato per chiamate iniziali e richiami ma non per discussioni prolungate. Il canale 68 è destinato alla comunicazione nave-terra e non a quella nave-nave. Al contrario, i canali 6, 8, 72 e 77 sono appositamente riservati per le comunicazioni nave-nave, consentendo loro di gestire comunicazioni operative senza sovraccaricare il canale di emergenza. Il canale 14 è utilizzato principalmente per comunicazioni riguardanti il traffico portuale. \n\nConoscere e seguire queste assegnazioni è cruciale per preservare l'efficienza e l'ordine delle comunicazioni radio marittime, assicurandosi così che le frequenze critiche siano sempre libere per gli usi cui sono destinate.",
   },
@@ -5294,7 +5298,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "intensificare l'eco di ritorno al radar, permettendo di attenuare i disturbi di origine meteorologica.",
-      "intensificare l'eco di ritorno al radar, permettendo di identificare anche una piccola unità navale su cui è installato, sia a grande distanza che tra i vari echi del\nmare.",
+      "intensificare l'eco di ritorno al radar, permettendo di identificare anche una piccola unità navale su cui è installato, sia a grande distanza che tra i vari echi del mare.",
       "intensificare l'eco di ritorno al radar, permettendo di amplificare i campi magnetici di bordo.",
     ],
     description:
@@ -5498,7 +5502,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 459,
     question:
-      'In uscita dal porto, nel dubbio di non essere visto da altre imbarcazioni, come ci si  comporta?',
+      'In uscita dal porto, nel dubbio di non essere visto da altre imbarcazioni, come ci si comporta?',
     answer: 1,
     choiches: [
       'emettendo 5 suoni brevi (segnale di pericolo).',
@@ -5511,12 +5515,12 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 460,
     question:
-      "Conseguentemente all'ormeggio da me compiuto e del conseguente moto ondoso generato, l'unità ormeggiata al mio fianco patisce dei danni per aver urtato contro la banchina.\nPertanto, il danneggiato:",
+      "Conseguentemente all'ormeggio da me compiuto e del conseguente moto ondoso generato, l'unità ormeggiata al mio fianco patisce dei danni per aver urtato contro la banchina. Pertanto, il danneggiato:",
     answer: 0,
     choiches: [
-      "ha diritto al risarcimento del danno stante l'irregolare condotta della navigazione e la conseguente responsabilità per urto tra navi, anche se\ndovuto al solo moto ondoso.",
+      "ha diritto al risarcimento del danno stante l'irregolare condotta della navigazione e la conseguente responsabilità per urto tra navi, anche se dovuto al solo moto ondoso.",
       'ha diritto al risarcimento solo se il danno patito sia conseguenza di un urto per contatto fisico diretto di nave contro nave.',
-      'ha torto poiché la sua unità non avrebbe urtato in banchina se egli si fosse prodigato per assicurare adeguatamente i suoi ormeggi nel mentre che mi accingevo ad\normeggiare la mia unità.',
+      'ha torto poiché la sua unità non avrebbe urtato in banchina se egli si fosse prodigato per assicurare adeguatamente i suoi ormeggi nel mentre che mi accingevo ad ormeggiare la mia unità.',
     ],
     description:
       "Il danneggiato ha diritto al risarcimento del danno stante l'irregolare condotta della navigazione e la conseguente responsabilità per urto tra navi, anche se dovuto al solo moto ondoso. Questo principio è fondato sulla normativa che regola la responsabilità civile in ambito nautico, dove si tiene conto del fatto che qualsiasi azione di navigazione che genere un onda può potenzialmente causare danni ad altre imbarcazioni ormeggiate. In questo caso, l'aumento del moto ondoso dovuto alle manovre di ormeggio è stato sufficiente per provocare uno spostamento dell'unità vicina, provocando il suo urto contro la banchina. La responsabilità del capitano dell'unità che genera il moto ondoso è fondata sul concetto di negligenza, in cui non prendere adeguate precauzioni per evitare di causare danni ad altre imbarcazioni costituisce una condotta irregolare. Tale concetto è ben radicato nelle norme di comportamento in mare che regolano le manovre nei porti e nei pressi di altre imbarcazioni. Pertanto, anche in assenza di un contatto fisico diretto tra le imbarcazioni, il danno causato dal moto ondoso rientra nella responsabilità di chi ha effettuato la manovra negligente.",
@@ -5537,7 +5541,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 462,
     question:
-      'Per il demanio marittimo non in regime di concessione destinato alla navigazione e al trasporto marittimo, la riserva per gli accosti alle  unità da diporto in transito è disciplinata: con ordinanza del capo del circondario marittimo competente',
+      'Per il demanio marittimo non in regime di concessione destinato alla navigazione e al trasporto marittimo, la riserva per gli accosti alle unità da diporto in transito è disciplinata:',
     answer: 0,
     choiches: [
       'con ordinanza del Capo del circondario marittimo competente.',
@@ -5552,7 +5556,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quale affermazione è corretta?',
     answer: 0,
     choiches: [
-      "un'unità che naviga lungo un canale  deve, quando è possibile e non comporta pericolo, mantenersi vicino al limite di destra rispetto alla\npropria rotta.",
+      "un'unità che naviga lungo un canale deve, quando è possibile e non comporta pericolo, mantenersi vicino al limite di destra rispetto alla propria rotta.",
       "è consentita la pesca nell'ambito dei bacini portuali.",
       "all'interno dei campi boe è consentito l'ancoraggio.",
     ],
@@ -5570,19 +5574,19 @@ export const QUIZZES: QuizInterface[] = [
       'per la durata di 72 ore.',
     ],
     description:
-      'La risposta indicata nel quiz prevede una durata di 72 ore per gli ormeggi in transito.',
+      'I concessionari delle strutture dedicate alla nautica da diporto devono riservare una quota di posti barca alle unità in transito, per una durata massima di 72 ore.',
   },
   {
     id: 465,
     question: 'Gli ormeggi riservati alle persone con disabilità:',
     answer: 0,
     choiches: [
-      "quando non impegnati a tale fine, possono essere occupati da altra unità, con l'obbligo di essere liberati in caso di richiesta di portatore di handicap comunicata al concessionario almeno 24",
+      "quando non impegnati a tale fine, possono essere occupati da altra unità, con l'obbligo di essere liberati in caso di richiesta di portatore di handicap comunicata al concessionario almeno 24 ore prima.",
       'non possono mai essere occupati da altra unità.',
       'possono essere occupati solo da natanti per trascorrere la notte.',
     ],
     description:
-      "Gli ormeggi riservati alle persone con disabilità non possono mai essere occupati da altra unità. Questa regola è strettamente legata alle normative che garantiscono il diritto di accesso e l'uso prioritario di questi spazi alle persone con mobilità ridotta. Consentire l'occupazione temporanea degli ormeggi riservati potrebbe causare situazioni di disagio o impedire l'accesso alle persone con disabilità quando necessario. Inoltre, la gestione e controllo di eventuali occupazioni temporanee potrebbero risultare complessi e non garantire con certezza la disponibilità degli ormeggi riservati al momento del bisogno. Le norme sono quindi progettate per prevenire tali problematiche e assicurare sempre la disponibilità degli ormeggi a chi ne ha diritto.",
+      "Gli ormeggi riservati alle persone con disabilità, quando non sono utilizzati per questo scopo, possono essere occupati da altre unità. Chi li occupa ha però l'obbligo di liberarli se una persona con disabilità ne fa richiesta al concessionario con almeno 24 ore di anticipo. Non è quindi vero che non possano mai essere occupati, né che siano riservati ai natanti per la notte.",
   },
   {
     id: 466,
@@ -5590,7 +5594,7 @@ export const QUIZZES: QuizInterface[] = [
       "Quale accorgimento deve essere adottato da un'unità navale da diporto a motore in navigazione in prossimità della costa durante la stagione balneare?",
     answer: 0,
     choiches: [
-      'navigare a una velocità non superiore a 10 nodi nella fascia di mare compresa tra il limite della balneazione e i\n1.000 metri dalla costa.',
+      'navigare a una velocità non superiore a 10 nodi nella fascia di mare compresa tra il limite della balneazione e i 1.000 metri dalla costa.',
       'navigare a una velocità superiore a 10 nodi nella fascia di mare compresa tra i 250 e i 500 metri dalla costa.',
       'navigare a una velocità non superiore a 10 nodi nella fascia di mare compresa tra i 50 e i 250 metri dalla costa.',
     ],
@@ -5631,7 +5635,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'di massima 500 metri.',
       'di massima 1.000 metri.',
-      'di massima 250 metri.',
+      'di massima 200 metri.',
     ],
     description:
       "La distanza minima di 250 metri dalle spiagge è stabilita per garantire la sicurezza dei bagnanti e la protezione delle coste. Questa regola fa parte delle normative di sicurezza marittima che consentono di prevenire incidenti tra le imbarcazioni e le persone che nuotano o praticano altre attività ricreative vicino alla riva. La limitazione riflette l'importanza di mantenere una zona di rispetto in cui il traffico navale è vietato o regolamentato, minimizzando il rischio di collisioni. Inoltre, tale distanza agevola le operazioni di soccorso e aiuta a preservare gli ecosistemi costieri da possibili danni causati dalle ancore o dall'inquinamento delle barche.",
@@ -5642,12 +5646,12 @@ export const QUIZZES: QuizInterface[] = [
       'Come sono segnalati i confini degli specchi acquei prospicienti i 200 metri dalla linea di battigia durante la stagione balneare?',
     answer: 1,
     choiches: [
-      "mediante il posizionamento di gavitelli di colore bianco e rosso posti ad una distanza di 100 metri l'uno dall'altro parallelamente alla linea di\ncosta.",
+      "mediante il posizionamento di gavitelli di colore bianco e rosso posti ad una distanza di 100 metri l'uno dall'altro parallelamente alla linea di costa.",
       "mediante il posizionamento di gavitelli di colore rosso posti ad una distanza di 50 metri l'uno dall'altro parallelamente alla linea di costa.",
       "mediante il posizionamento di gavitelli di colore giallo posti ad una distanza di 100 metri l'uno dall'altro parallelamente alla linea di costa.",
     ],
     description:
-      "I confini degli specchi acquei fino a 200 metri dalla linea di battigia durante la stagione balneare sono segnalati mediante il posizionamento di gavitelli di colore giallo posti ad una distanza di 100 metri l'uno dall'altro parallelamente alla linea di costa. Questo sistema di segnalazione è stato stabilito per garantire la sicurezza dei bagnanti e degli altri utenti del mare, poiché i gavitelli gialli sono facilmente individuabili e visibili anche da una certa distanza. La scelta dei 100 metri tra un gavitello e l'altro assicura una chiara e comprensibile delimitazione dell'area, evitando confusioni nel riconoscere i confini della zona destinata prevalentemente alla balneazione rispetto a quella di navigazione.",
+      "Durante la stagione balneare il limite della fascia di mare riservata alla balneazione, entro i 200 metri dalla battigia, è segnalato con gavitelli di colore rosso posti a 50 metri l'uno dall'altro, parallelamente alla costa. Le alternative con gavitelli bianchi e rossi o gialli distanziati di 100 metri non corrispondono a quanto previsto per l'esame.",
   },
   {
     id: 471,
@@ -5694,9 +5698,9 @@ export const QUIZZES: QuizInterface[] = [
       "Quale segnalamenti marittimi contraddistinguono un'unità impiegata in attività subacquee durante le ore notturne?",
     answer: 2,
     choiches: [
-      'oltre ai segnalamenti marittimi previsti,  una luce lampeggiante rossa visibile a 360° a una distanza non inferiore ai 300 metri.',
-      'oltre ai segnalamenti marittimi previsti,  una luce lampeggiante bianca visibile a 360° a una distanza non inferiore ai 300 metri.',
-      'oltre ai segnalamenti marittimi previsti,  una luce lampeggiante gialla visibile a 360° a una distanza non inferiore ai 300 metri.',
+      'oltre ai segnalamenti marittimi previsti, una luce lampeggiante rossa visibile a 360° a una distanza non inferiore ai 300 metri.',
+      'oltre ai segnalamenti marittimi previsti, una luce lampeggiante bianca visibile a 360° a una distanza non inferiore ai 300 metri.',
+      'oltre ai segnalamenti marittimi previsti, una luce lampeggiante gialla visibile a 360° a una distanza non inferiore ai 300 metri.',
     ],
     description:
       "L'unità impiegata in attività subacquee, oltre ai segnalamenti marittimi previsti, utilizza una luce lampeggiante gialla visibile a 360° a una distanza non inferiore ai 300 metri. La scelta del colore giallo per la luce lampeggiante è specifica perché il giallo è riconosciuto a livello internazionale come segnale di attenzione o di potenziale pericolo nelle operazioni marittime notturne. Questo consente agli altri naviganti di identificare facilmente l'unità e di prendere le necessarie precauzioni per evitare collisioni o interferenze con le operazioni subacquee in corso. La visibilità a 360° garantisce che il segnale possa essere visto da qualsiasi direzione, aumentando ulteriormente la sicurezza.",
@@ -5708,7 +5712,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'il pagamento di una somma da 414 euro a 2.066 euro.',
-      'il pagamento di una somma da\n2.066 euro a 4.000 euro.',
+      'il pagamento di una somma da 2.066 euro a 4.000 euro.',
       'il pagamento di una somma da 414 euro a 818 euro.',
     ],
     description:
@@ -5742,7 +5746,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 478,
     question:
-      "Se durante la navigazione si rileva che sulla propria rotta è in corso di svolgimento una manifestazione sportiva in un campo di regata; fermo restando le prescrizioni impartite con l'ordinanza di polizia marittima, per proseguire la  navigazione sono adottate le seguenti precauzioni:",
+      "Se durante la navigazione si rileva che sulla propria rotta è in corso di svolgimento una manifestazione sportiva in un campo di regata; fermo restando le prescrizioni impartite con l'ordinanza di polizia marittima, per proseguire la navigazione sono adottate le seguenti precauzioni:",
     answer: 2,
     choiches: [
       'attraversare il campo di regata non appena le unità in gara si siano spostate in altro settore della zona di regata.',
@@ -5874,7 +5878,7 @@ export const QUIZZES: QuizInterface[] = [
       'entro mille metri dalla costa',
     ],
     description:
-      'La risposta indicata è “entro 1 miglio dalla costa”. Un miglio nautico equivale a 1.852 metri, quindi non è equivalente a 1.000 metri; la spiegazione precedente riportava una distanza diversa dalla chiave.',
+      'Un natante con superficie velica non superiore a 4 metri quadrati (per esempio una piccola deriva o una tavola a vela) può navigare solo entro 1 miglio dalla costa. Un miglio nautico corrisponde a 1.852 metri, quindi non equivale né a mille metri né a 2 chilometri.',
   },
   {
     id: 489,
@@ -5963,7 +5967,7 @@ export const QUIZZES: QuizInterface[] = [
       "500 metri dalle navi all'ancora in rada.",
     ],
     description:
-      'La risposta corretta è "200 metri dalle spiagge frequentate da bagnanti". Questo divieto è imposto per ragioni di sicurezza, per evitare incidenti tra subacquei e bagnanti, che possono verificarsi a causa del traffico intenso nelle zone di balneazione. Inoltre, il rischio di ferite provocate da attrezzature da pesca subacquea è elevato nelle vicinanze delle spiagge affollate. La distanza di 200 metri è ritenuta adeguata per garantire la sicurezza sia dei bagnanti che dei subacquei. \n\nLe altre opzioni non sono corrette perché anche se è importante mantenere una distanza di sicurezza dagli impianti fissi di pesca e dalle navi all\'ancora in rada, il limite specifico di 200 metri è stato stabilito esclusivamente per le spiagge frequentate al fine di proteggere i bagnanti.',
+      "La pesca subacquea sportiva è vietata a meno di 100 metri dagli impianti fissi di pesca e dalle reti da posta segnalate, per evitare danni agli attrezzi e pericoli per il subacqueo. La distanza dalle spiagge frequentate da bagnanti è di 500 metri, non di 200. Anche il limite di 500 metri dalle navi all'ancora non è corretto.",
   },
   {
     id: 496,
@@ -6053,7 +6057,7 @@ export const QUIZZES: QuizInterface[] = [
       'utilizzando una sola ancora la cui catena abbia una lunghezza pari a due volte il fondale.',
     ],
     description:
-      "Nei fiumi, è importante prendere in considerazione sia la corrente che la necessità di mantenere l'imbarcazione in una posizione stabile. La risposta corretta prevede l'utilizzo di due ancore con le catene disposte parallelamente e perpendicolari alla corrente, perché ciò fornisce una maggiore stabilità e sicurezza. Questa configurazione permette di contrastare efficacemente la forza della corrente grazie all'ancoraggio distribuito su una superficie più ampia e bilanciata. L'uso di due ancore consente di ridurre il rischio che la barca scivoli o ruoti rispetto alla corrente, un problema che sarebbe più probabile con una singola ancora o con due ancore disposte in direzione della corrente. La disposizione perpendicolare alla corrente aiuta a mantenere la barca ferma in una posizione desiderata, contrastando efficacemente le variazioni di portata e intensità della corrente, garantendo così un ormeggio sicuro in acque fluviali dove le condizioni possono variare rapidamente.",
+      "Nei fiumi si ancora di norma con due ancore affondate nella direzione della corrente, una a monte e una a valle, con le catene che formano tra loro un angolo di 180°: così l'unità resta allineata alla corrente e non brandeggia. Due catene parallele perpendicolari alla corrente esporrebbero l'unità di traverso alla spinta dell'acqua, e una sola ancora con catena pari a due volte il fondale non garantisce una tenuta sufficiente.",
   },
   {
     id: 503,
@@ -6063,7 +6067,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'da piccole unità, tra cui i battelli gonfiabili.',
       'da unità di grandi dimensioni.',
-      'da unità  a vela.',
+      'da unità a vela.',
     ],
     description:
       "L'ancora a ombrello, caratterizzata dalla struttura con le marre richiudibili, è leggera, compatta e facilmente stivabile. Tali caratteristiche la rendono particolarmente adatta per piccole imbarcazioni, come i battelli gonfiabili, che hanno limitazioni di spazio e necessitano di equipaggiamenti versatili e pratici. Le marre richiudibili permettono di riporre l'ancora in modo non ingombrante, vantaggio significativo per unità di dimensioni ridotte. Inoltre, questo tipo di ancora offre una tenuta sufficiente alle necessità delle piccole imbarcazioni, che solitamente non affrontano condizioni di ormeggio impegnative o fondali difficili. Al contrario, unità di grandi dimensioni o unità a vela potrebbero necessitare di ancore più pesanti e resistenti, capaci di garantire una maggior sicurezza in diverse condizioni meteomarine.",
@@ -6073,7 +6077,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quali sono le principali caratteristiche del grappino?',
     answer: 2,
     choiches: [
-      "si tratta di un'ancora di piccole dimensioni a otto marre fisse con artigli, utilizzata per ancoraggi di unità navali di grandi\ndimensioni.",
+      "si tratta di un'ancora di piccole dimensioni a otto marre fisse con artigli, utilizzata per ancoraggi di unità navali di grandi dimensioni.",
       "si tratta di un'ancora di piccole dimensioni a quattro marre mobili, utilizzata per manovre di affiancamento ad altre unità.",
       "si tratta di un'ancora di piccole dimensioni a quattro marre fisse, utilizzata solo per ancoraggi di piccole unità.",
     ],
@@ -6107,7 +6111,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "l'argano utilizzato per agevolare l'issaggio dei pesi a bordo dell'unità navale.",
-      "la ruota sagomata con impronta della catena, posta alla base del verricello, che evita lo slittamento delle maglie di catena durante le operazioni di manovra\ndell'ancora.",
+      "la ruota sagomata con impronta della catena, posta alla base del verricello, che evita lo slittamento delle maglie di catena durante le operazioni di manovra dell'ancora.",
       'un verricello utilizzato per tenere le ancore in tensione durante la manovra di ancoraggio.',
     ],
     description:
@@ -6132,9 +6136,9 @@ export const QUIZZES: QuizInterface[] = [
       'Quali sono le fasi principali che caratterizzano una manovra di ancoraggio?',
     answer: 2,
     choiches: [
-      "si dirige sul posto di ancoraggio a velocità moderata e con la poppa al vento. Si fila la catena dell'ancora dando un leggero\ncolpo a marcia avanti.",
+      "si dirige sul posto di ancoraggio a velocità moderata e con la poppa al vento. Si fila la catena dell'ancora dando un leggero colpo a marcia avanti.",
       "si dirige sul posto di ancoraggio a velocità di crociera e con la prora sottovento. Si fila l'ancora completamente una volta che l'unità è ferma.",
-      "si dirige sul posto di ancoraggio con il solo abbrivio, mantenendo la prua al vento o alla corrente. Si dà fondo all'ancora, dando contemporaneamente un leggero\ncolpo a marcia indietro.",
+      "si dirige sul posto di ancoraggio con il solo abbrivio, mantenendo la prua al vento o alla corrente. Si dà fondo all'ancora, dando contemporaneamente un leggero colpo a marcia indietro.",
     ],
     description:
       "La manovra di ancoraggio prevede una serie di passaggi accurati per garantire che l'ancora si fissi correttamente sul fondo e l'unità nautica rimanga stabile. In primo luogo, è fondamentale dirigersi verso il punto di ancoraggio utilizzando il solo abbrivio, ovvero la velocità residua ottenuta spegnendo il motore o rallentando significativamente. Questo passaggio è cruciale per controllare meglio l'imbarcazione e per evitare movimenti bruschi che potrebbero compromettere la sicurezza della manovra.\n\nSuccessivamente, mantenere la prua al vento o alla corrente è essenziale per garantire stabilità e controllo. Questa posizione permette di equilibrare la forza del vento o della corrente con quella del motore, garantendo una posizione neutrale e maggior controllo durante la fase di ancoraggio.\n\nIl passaggio successivo è dare fondo all'ancora, cioè lasciarla scendere fino a toccare il fondo marino. Questo deve essere fatto in maniera controllata per assicurarsi che l'ancora non si incastri o si aggrovigli con la catena o altri ostacoli.\n\nInfine, un leggero colpo a marcia indietro aiuta ad assicurare che l'ancora si infissi correttamente nel fondo. Questo movimento crea tensione sulla catena dell'ancora, permettendo alle marre, le alette terminali dell'ancora, di penetrare nel substrato del fondale e garantire una presa salda. Questo colpo indietro deve essere leggero per evitare di trascinare troppo l'ancora sul fondo prima che essa abbia avuto il tempo di affossarsi.\n\nQuesti passaggi non solo assicurano che l'imbarcazione sia ancorata in modo efficace e sicuro, ma anche che si riducano le possibilità di derivare involontariamente o di causare danni al fondale marino.",
@@ -6157,7 +6161,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Com\'è costituita una "grippia"?',
     answer: 1,
     choiches: [
-      "da una catena formata da maglie ellittiche, di cui un'estremità è vincolata al maniglione  dell'ancora e l'altra a un parabordo.",
+      "da una catena formata da maglie ellittiche, di cui un'estremità è vincolata al maniglione dell'ancora e l'altra a un parabordo.",
       "da una cima piuttosto sottile, di cui un'estremità è vincolata al diamante dell'ancora mentre l'altra è attestata ad un gavitello.",
       "da una catena formata da maglie circolari, di cui un'estremità è vincolata al maniglione dell'ancora e l'altra a un golfare posto a proravia dell'unità navale.",
     ],
@@ -6171,7 +6175,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'è opportuno effettuare delle ispezioni subacquee a intervalli di tempo regolare.',
-      'è opportuno effettuare dei rilevamenti  successivi, mediante di punti cospicui della costa, oppure dei punti nave successivi.',
+      'è opportuno effettuare dei rilevamenti successivi, mediante di punti cospicui della costa, oppure dei punti nave successivi.',
       "scandagliare il fondale a prora e a poppa rispettivamente all'alba e al tramonto.",
     ],
     description:
@@ -6191,8 +6195,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'ha fatto presa sul fondo.',
-      'si è staccata dalla catena.',
-      'non si riesce a salpare.',
+      'si è incattivita.',
+      'si presenta rovesciata sul fondale.',
     ],
     description:
       "Quando si dice che un'ancora \"fa testa\", significa che ha fatto presa sul fondo marino. Questo termine è utilizzato per indicare che l'ancora ha raggiunto una posizione stabile sul fondale e che la barca è stata fissata saldamente tramite la catena o la cima dell'ancora. \n\nIn termini pratici, una volta che l'ancora ha fatto testa, la barca non dovrebbe più spostarsi significamente, il che è essenziale per la sicurezza e la stabilità dell'imbarcazione durante l'ancoraggio. La catena dell'ancora spesso viene lasciata con un'adeguata quantità di lunghezza per permettere alla barca di muoversi leggermente con il cambiamento delle correnti e dei venti, pur restando ancorata saldamente.\n\nL'importanza di un'ancora che fa testa non può essere sottovalutata; infatti una cattiva presa dell'ancora può causare il trascinamento della stessa lungo il fondo, mettendo a rischio l'imbarcazione e le persone a bordo. Verificare che l'ancora abbia fatto testa implica anche di tirare leggermente la catena per assicurarsi che ci sia una resistenza solida, confermando una presa appropriata.",
@@ -6202,8 +6206,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Riguardo alla tenuta di un ancoraggio, si può dire che:',
     answer: 2,
     choiches: [
-      'il calumo è bene che sia lungo al massimo due-tre volte il fondale.',
-      "se il fondo è in pendenza, l'ancora deve essere tirata verso il fondale più profondo.",
+      'il calumo è bene che sia lungo sempre 10 metri.',
+      'è sempre meglio scegliere un fondale roccioso.',
       "l'ancora deve rimanere orizzontale sul fondo, anche se la barca fa forza sul calumo.",
     ],
     description:
@@ -6214,7 +6218,7 @@ export const QUIZZES: QuizInterface[] = [
     question:
       "La parte inferiore, al centro delle marre, di un'ancora è denominata:",
     answer: 2,
-    choiches: ['patta.', 'ceppo.', 'diamante.'],
+    choiches: ['unghia.', 'scalmo.', 'diamante.'],
     description:
       "Il diamante è la parte inferiore e centrale delle marre di un'ancora. Le marre sono le braccia dell'ancora che si aprono all'estremità del fuso e terminano con le patte, che sono le superfici piatte che si ancorano al fondale. Il ceppo, invece, è la parte trasversale posta nella parte superiore dell'ancora, utilizzata per rendere l'ancora incline a scavare nel fondale. Il diamante, situato centralmente tra le marre, fornisce un punto di riferimento strutturale critico per la resistenza dell'ancora durante il processo di ancoraggio e garantisce la corretta distribuzione delle forze quando l'ancora è sotto tensione.",
   },
@@ -6225,10 +6229,10 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'che abbiamo finito di calare un’ancora.',
       'la profondità della zona ove si vuole dar fondo all’ancora.',
-      'la lunghezza di cima o catena filata tra l’imbarcazione e l’ancora.',
+      'la parte di catena che viene a trovarsi fuori bordo.',
     ],
     description:
-      "Il termine \"calumo\" si riferisce alla lunghezza della cima o della catena che viene filata fuori durante l’ancoraggio, misurata dalla prua della barca fino all’ancora. È una componente cruciale nella sicurezza dell'ancoraggio perché garantisce che l'ancora possa fare presa sul fondale in modo efficace. La quantità di calumo necessaria dipende dalle condizioni del mare, dal tipo di fondale e dalla dimensione dell’imbarcazione. Generalmente, si utilizzano proporzioni che variano tra 3 a 5 volte la profondità dell'acqua. Questo serve a garantire che l'angolo di tiro sia il più orizzontale possibile, aumentando la capacità di tenuta dell'ancora.",
+      "Il calumo è la parte di catena (o di cima) filata fuori bordo tra l'unità e l'ancora. Per una buona tenuta deve essere pari ad alcune volte la profondità del fondale (almeno 3 volte con mare calmo, di più con mare formato), così l'ancora lavora orizzontale sul fondo. Non indica la fine della manovra né la profondità del fondale.",
   },
   {
     id: 518,
@@ -6328,7 +6332,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: ['almeno 12 metri.', 'almeno 15 metri.', 'almeno 11 metri.'],
     description:
-      'Per determinare correttamente quanta cima bisogna filare per ancorare una barca, si utilizza una regola comunemente accettata che specifica il rapporto tra la profondità dell\'acqua e la lunghezza della cima. Questo rapporto, noto come "rapporto di filaggio", varia in base alle condizioni del mare, ma con mare calmo generalmente si usa un rapporto di 1:3 o 1:4.\n\nIl fondale è di 5 metri e considerando che bisogna aggiungere l\'altezza del bordo libero (distanza tra la linea di galleggiamento e il punto più alto da cui si filerebbe l\'ancora), supponiamo che questa altezza sia approssimativamente 1 metro. Quindi, la profondità totale è di 6 metri.\n\nSe si applica un rapporto di 1:2, considerato minimo in condizioni di mare calmo, si otterrebbe:\n6 metri (fondale + bordo libero) x 2 = 12 metri di cima.\n\nQuesto dimostra che la risposta corretta è "almeno 12 metri". Le altre scelte indicano lunghezze di cima superiori necessarie per condizioni di mare più agitato o fondali più profondi, non rilevanti nella specifica situazione di mare calmo e fondale di 5 metri.',
+      "Con mare calmo si fila una lunghezza di cima pari ad almeno tre volte la profondità del fondale: con 5 metri di fondo servono quindi almeno 15 metri. Lunghezze di 11 o 12 metri sono insufficienti, perché la cima resterebbe troppo inclinata e l'ancora potrebbe arare; con mare mosso la lunghezza va ulteriormente aumentata.",
   },
   {
     id: 528,
@@ -6413,7 +6417,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Le cosiddette ancore appennellate si hanno quando:',
     answer: 0,
     choiches: [
-      'per una migliore tenuta in condizioni critiche, al diamante dell\'ancora principale viene fissata una seconda ancora, detta "pennello", con una catena di\n4-6 metri.',
+      'per una migliore tenuta in condizioni critiche, al diamante dell\'ancora principale viene fissata una seconda ancora, detta "pennello", con una catena di 4-6 metri.',
       'si dà fondo a 2 ancore con calumi aperti a 180 gradi circa.',
       'si dà fondo a 2 ancore con calumi aperti a 45 gradi circa.',
     ],
@@ -6452,7 +6456,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'sconsigliato perché si è esposti al moto ondoso.',
-      'consigliato solo tra barche a vela.',
+      'consigliato con mare molto mosso.',
       'consigliato solo tra barche a motore.',
     ],
     description:
@@ -6465,7 +6469,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'dopo aver filato una quantità di cavo-cima pari almeno 3 volte il fondale, si spegne il motore.',
-      "dopo aver filato un'adeguata quantità di calumo, si inizia a indietreggiare leggermente, continuando a filare il cavo-cima, al fine di stendere il calumo opportuno e far fare testa\nall'ancora.",
+      "dopo aver filato un'adeguata quantità di calumo, si inizia a indietreggiare leggermente, continuando a filare il cavo- cima, al fine di stendere il calumo opportuno e far fare testa all'ancora.",
       'dopo aver filato una quantità di cavo-cima pari alla profondità del fondale, si indietreggia velocemente.',
     ],
     description:
@@ -6620,7 +6624,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_552.png',
     description:
-      "Quando il vento cessa, l'orientamento delle imbarcazioni alla fonda è influenzato principalmente dalla corrente. L'osservazione della figura suggerisce la presenza di una prevalente corrente da Nord a Sud. In assenza di vento, le imbarcazioni si orienteranno con la prua rivolta verso nord, adattandosi alla direzione della corrente che le spinge verso sud. Pertanto, deduco che la rotazione delle unità alla fonda, in caso di cessazione del vento, sarà verso sud.",
+      "In figura le unità alla fonda non hanno la prua rivolta esattamente al vento, che soffia da Ovest: la loro posizione è il risultato dell'azione combinata del vento e di un'altra forza, come la corrente. Per l'esame, se il vento cessasse le unità ruoterebbero verso Ovest; le rotazioni verso Est o verso Sud non sono quelle attese. Nella pratica, lo stesso disegno potrebbe essere letto anche in modo diverso, secondo come si interpreta la direzione della corrente.",
   },
   {
     id: 552,
@@ -6628,7 +6632,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "da un blocco di cemento posato sul fondo marino, a cui viene fissato il maniglione dell'ancora dell'unità.",
-      "un blocco di cemento, posato sul fondo marino, a cui è fissato un anello ove viene agganciata una catena che presenta all'altra estremità un gavitello\ngalleggiante in superficie.",
+      "un blocco di cemento, posato sul fondo marino, a cui è fissato un anello ove viene agganciata una catena che presenta all'altra estremità un gavitello galleggiante in superficie.",
       "dalla parte inutilizzata della catena a bordo dell'unità navale a cui è attestato un maniglione dell'ancora.",
     ],
     description:
@@ -6690,7 +6694,7 @@ export const QUIZZES: QuizInterface[] = [
       "Nell'ormeggio con la poppa in banchina, si dispongono le cime di poppa in maniera incrociata:",
     answer: 0,
     choiches: [
-      'in presenza di risacca,  al fine di evitare che la poppa possa muoversi lateralmente.',
+      'in presenza di risacca, al fine di evitare che la poppa possa muoversi lateralmente.',
       "per mantenere ferma la prua dell'unità.",
       "per mantenere costante l'assetto dell'unità.",
     ],
@@ -6744,7 +6748,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_562.png',
     description:
-      "Nel disegno viene mostrata una configurazione di ormeggio con cavi paralleli all'asse longitudinale dell'unità, che corrono dalla poppa e dalla prua verso punti di ormeggio laterali. Questa disposizione è tipica degli spring, che sono cavi progettati specificamente per impedire il movimento avanti e indietro dell'imbarcazione. Gli spring di poppa sono attaccati intorno alla metà anteriore dell'imbarcazione (prua) e corrono verso la poppa, mentre gli spring di prua sono attaccati intorno alla metà posteriore dell'imbarcazione (poppa) e corrono verso la prua. Questo tipo di ormeggio garantisce la stabilità longitudinale e previene che l'imbarcazione si muova avanti e indietro, sfruttando i cavi tesi in direzione opposta a tali movimenti. I traversini, invece, sono cavi disposti in modo traversale per prevenire il movimento laterale dell'imbarcazione, mentre i doppini non sono una tipologia specifica di cavi d'ormeggio. Quindi, gli spring di poppa e di prua descrivono precisamente la configurazione mostrata nel disegno.",
+      "Nel disegno i cavi partono dalla prora e dalla poppa e arrivano alla banchina perpendicolarmente all'asse dell'unità: sono traversini di prua e di poppa, che tengono la barca accostata alla banchina. Gli spring sono invece cavi quasi paralleli allo scafo, che impediscono all'unità di muoversi avanti e indietro. I doppini sono cavi passati sulla bitta di terra con entrambi i capi a bordo, per poterli mollare da bordo.",
   },
   {
     id: 562,
@@ -6837,7 +6841,7 @@ export const QUIZZES: QuizInterface[] = [
       'adatto per le manovre delle unità a vela.',
     ],
     description:
-      "Il cavo di polipropilene è adatto alle cime di ormeggio. Questo materiale è ampiamente utilizzato per l'ormeggio per diverse ragioni: innanzitutto, il polipropilene è galleggiante, il che può essere utile per prevenire che la cima si impigli nelle eliche. In secondo luogo, è molto resistente all'usura e all'acqua salata, caratteristiche essenziali per un impiego continuativo in ambiente marino. Infine, è relativamente economico e può sopportare carichi elevati, rendendolo una scelta pratica ed efficiente per l'attracco di imbarcazioni di varie dimensioni.",
+      "Il polipropilene è leggero e galleggia, per questo è impiegato per le sagole galleggianti usate nel salvataggio (ad esempio quelle collegate al salvagente anulare). Non è adatto alle cime di ormeggio né alle manovre delle unità a vela perché ha scarsa resistenza all'abrasione, si degrada con il sole e ha un carico di rottura inferiore a nylon e poliestere. Nella pratica il polipropilene si trova anche in altre cime economiche, ma è sconsigliato per gli usi che richiedono resistenza e durata.",
   },
   {
     id: 569,
@@ -6958,7 +6962,7 @@ export const QUIZZES: QuizInterface[] = [
       'con elica destrorsa, si retrocede perpendicolarmente alla banchina correggendo con il timone a sinistra.',
     ],
     description:
-      "La manovra di accosto di poppa alla banchina richiede una comprensione attenta di come l'elica e la timoneria influenzano il comportamento dell'imbarcazione. L'elica destrorsa gira in senso orario guardando l'imbarcazione da poppa e tende a spingere la poppa verso sinistra quando si va in retromarcia. Questo è noto come effetto evolutivo dell'elica. Durante un'accosto di poppa con elica destrorsa, per correggere questa tendenza naturale della poppa a spostarsi verso sinistra, il timone deve essere girato a sinistra per contrastare l'effetto e mantenere l'imbarcazione allineata perpendicolarmente alla banchina. Questa manovra permette un controllo più preciso del movimento della poppa, evitando di presentare un angolo indesiderato rispetto alla banchina e assicurando un accosto sicuro e corretto.",
+      "Per l'accosto di poppa si sfrutta l'effetto evolutivo dell'elica: con elica sinistrorsa, in retromarcia la poppa tende a spostarsi verso dritta. Per questo si retrocede perpendicolarmente alla banchina presentando il giardinetto di dritta, così che la tendenza naturale dell'elica aiuti l'accostata invece di ostacolarla. Il mascone è una zona prodiera e non si presenta in un accosto di poppa, e la correzione col solo timone a sinistra non tiene conto dell'effetto dell'elica destrorsa, che in retromarcia porta la poppa a sinistra.",
   },
   {
     id: 580,
@@ -6993,7 +6997,7 @@ export const QUIZZES: QuizInterface[] = [
       'con elica destrorsa, in marcia indietro mettiamo il timone a dritta.',
     ],
     description:
-      "Nel caso di una rotazione sul posto utilizzando gli effetti evolutivi dell'elica e del timone, occorre considerare la direzione di rotazione dell'elica e di conseguenza impostare il timone.\n\nPer un'elica destrorsa (che ruota in senso orario vista da poppa), la direzione di spinta laterale differisce tra marcia avanti e marcia indietro. In marcia indietro, l'elica genera una spinta laterale che tende a far cedere la prua verso sinistra. Per contrastare questa tendenza e ottenere una rotazione combinata della poppa, si mette il timone a dritta. Questo orientamento del timone aiuta a velocizzare la rotazione della poppa verso destra quando la barca è in marcia indietro, facilitando l’effetto di girare sul posto. Quindi, la combinazione dell'effetto dell'elica destrorsa in marcia indietro e del timone a dritta permette alla barca di ruotare efficacemente sul posto.",
+      "Con elica sinistrorsa, in marcia avanti l'effetto evolutivo spinge la poppa verso sinistra e quindi la prua verso dritta; mettendo anche il timone a dritta i due effetti si sommano e l'unità accosta decisamente a dritta, quasi ruotando sul posto. È falso che in marcia avanti la corrente respinta non agisca sul timone: è proprio quella a renderlo efficace. Con elica destrorsa in marcia indietro la poppa va a sinistra, e il timone a dritta ha in retromarcia un effetto debole che non si somma a quello dell'elica.",
   },
   {
     id: 583,
@@ -7070,7 +7074,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "Quando il TRIM è tutto basso si dice che l'assetto è:",
     answer: 1,
     choiches: [
-      'tutto in positivo e serve  ad alzare la prua con mare formato in poppa.',
+      'tutto in positivo e serve ad alzare la prua con mare formato in poppa.',
       "tutto in negativo e serve per dare maggiore spinta iniziale per raggiungere l'assetto di planata.",
       'neutrale.',
     ],
@@ -7101,7 +7105,7 @@ export const QUIZZES: QuizInterface[] = [
       'sottovento al gavitello.',
     ],
     description:
-      "Presentarsi al gavitello con vento al traverso e gavitello di prora è fondamentale per garantire una manovra sicura ed efficace. Quando si approccia il gavitello con il vento al traverso, la barca mantiene una posizione di equilibrio rispetto alle forze del vento, permettendo maggior controllo sulla velocità e direzione. Il gavitello di prora offre al timoniere e all'equipaggio un punto di riferimento visibile e consente di avvicinarsi in linea retta, semplificando la presa del gavitello stesso senza dover effettuare correzioni complesse dell'assetto della barca. Al contrario, presentarsi sopra o sottovento comporterebbe affrontare problematiche come aumento di deriva o difficoltà nel mantenere una direzione stabile, mettendo a rischio la precisione della manovra e la sicurezza dell'imbarcazione.",
+      "Al gavitello ci si presenta da sottovento, con la prora al vento, procedendo lentamente. Il vento frena l'unità e permette di fermarsi con precisione vicino al gavitello senza superarlo né investirlo. Arrivando da sopravento o con vento al traverso, invece, la barca verrebbe spinta sul gavitello o scarroccerebbe lateralmente, rendendo la presa difficile e pericolosa.",
   },
   {
     id: 592,
@@ -7121,7 +7125,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'è utilizzata in assenza di deriva e scarroccio.',
-      "non è adatta all'utilizzo in prossimità della costa sottovento.",
+      "è adatta all'utilizzo in prossimità della costa sottovento.",
       'non è adatta con profondità del mare troppo elevate.',
     ],
     description:
@@ -7188,19 +7192,19 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 599,
     question: 'Il solcometro (comunemente detto anche log) misura la velocità:',
-    answer: 1,
+    answer: 0,
     choiches: [
       'propria o propulsiva, cioè quella prodotta dalle eliche.',
       "rispetto alla superficie dell'acqua.",
       'effettiva, cioè quella rispetto al fondo del mare.',
     ],
     description:
-      "Il solcometro, comunemente noto come log, misura la velocità rispetto alla superficie dell'acqua. Questa rilevazione è indipendente dai fattori esterni come le correnti marine e il vento, che possono influenzare la velocità effettiva rispetto alla terraferma o al fondo del mare. La velocità misurata dal solcometro è pertanto una misura diretta della velocità relativa della barca rispetto all'acqua che la circonda, ossia la velocità con cui la barca si \"muove\" attraverso il corpo d'acqua. Questo è cruciale per la navigazione perché permette di comprendere meglio l'efficacia della propulsione fornita dai motori e per effettuare stime accurate nelle manovre e nelle distanze percorse sull'acqua.",
+      "Nella terminologia nautica la velocità propria (o propulsiva) è quella dell'unità rispetto all'acqua, prodotta dal propulsore: è quella misurata dal solcometro. La velocità effettiva è invece quella rispetto al fondo, misurata per esempio dal GPS, e comprende l'effetto della corrente. Nella pratica la velocità propria coincide con la velocità rispetto alla massa d'acqua circostante.",
   },
   {
     id: 600,
     question:
-      "Un'unità a motore, di lunghezza inferiore a 50 metri, che stia effettuando una normale ordinaria navigazione notturna, deve mostrare (individuare la\ncombinazione corretta):",
+      "Un'unità a motore, di lunghezza inferiore a 50 metri, che stia effettuando una normale ordinaria navigazione notturna, deve mostrare (individuare la combinazione corretta):",
     answer: 1,
     choiches: [
       "testa d'albero Bianco, a dritta Verde, a sinistra Rosso, coronamento Giallo.",
@@ -7256,7 +7260,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 605,
     question:
-      "Un'imbarcazione da diporto, in navigazione diurna entro 3 miglia dalla costa, cosa può utilizzare per segnalare la sua posizione in sostituzione dei fanali regolamentari?",
+      "Un'imbarcazione da diporto, in navigazione notturna entro 3 miglia dalla costa, cosa può utilizzare per segnalare la sua posizione in sostituzione dei fanali regolamentari?",
     answer: 0,
     choiches: [
       'una torcia di sicurezza a luce bianca.',
@@ -7264,7 +7268,7 @@ export const QUIZZES: QuizInterface[] = [
       "fuochi a mano a luce rossa, da usare all'occorrenza.",
     ],
     description:
-      "In navigazione diurna entro 3 miglia dalla costa, un'imbarcazione può utilizzare una torcia di sicurezza a luce bianca per segnalare la sua posizione in sostituzione dei fanali regolamentari. La torcia di sicurezza a luce bianca è appropriata perché, durante il giorno, la visibilità è solitamente ottimale e non è necessario il complesso sistema di fanali previsto per le navigazioni notturne o in condizioni di scarsa visibilità. Questa torcia serve comunque da strumento di segnalazione visibile, garantendo che l'imbarcazione sia riconoscibile ad altri natanti a breve distanza senza interrompere la sicurezza della navigazione.",
+      "Di notte, un'imbarcazione da diporto che naviga entro 3 miglia dalla costa può sostituire i fanali regolamentari con una torcia di sicurezza a luce bianca, da mostrare in tempo utile per evitare collisioni. Il fanale rosso in testa d'albero non è un segnale ammesso a questo scopo e i fuochi a mano a luce rossa sono segnali di soccorso, non di posizione.",
   },
   {
     id: 606,
@@ -7336,7 +7340,7 @@ export const QUIZZES: QuizInterface[] = [
       "135 gradi orientato verso prora, centrato sull'asse longitudinale.",
     ],
     description:
-      "Il secondo fanale in testa d'albero di una nave è il fanale di poppa. Questo fanale ha un settore di visibilità di 135 gradi, orientato verso poppa e centrato sull'asse longitudinale della nave. Questo settore di visibilità è specifico per permettere alle altre imbarcazioni di riconoscere la direzione della nave osservata durante le operazioni notturne o in condizioni di visibilità ridotta. Questa disposizione è conforme alle normative internazionali di regolamentazione delle luci di navigazione stabilite dalla Convenzione Internazionale per la Salvaguardia della Vita Umana in Mare (SOLAS) e le Regole Internazionali per Prevenire gli Abbordi in Mare (COLREG). Queste regole sono progettate per prevenire collisioni sul mare garantendo che le luci di navigazione siano visibili da angolazioni specifiche, aiutando così nel riconoscimento reciproco e nella determinazione della manovravibilità delle navi.",
+      "Il secondo fanale in testa d'albero è un fanale bianco identico al primo, collocato più a poppavia e più in alto: come ogni fanale di testa d'albero ha un settore di visibilità di 225 gradi, orientato verso prora e centrato sull'asse longitudinale (112,5 gradi per lato). Un settore di 135 gradi rivolto verso poppa è quello del fanale di poppa, non di testa d'albero. Un settore di 225 gradi rivolto verso poppa non corrisponde ad alcun fanale regolamentare.",
   },
   {
     id: 612,
@@ -7346,10 +7350,10 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "all'imbarcazione da diporto.",
       "all'unità propulsa a vela.",
-      'ad una nave con manovrabilità limitata.',
+      'a una nave che non governa.',
     ],
     description:
-      "Secondo le Regole Internazionali per Prevenire gli Abbordi in Mare (COLREG), le navi con manovrabilità limitata hanno la priorità nelle situazioni di navigazione in cui altre navi devono dare precedenza. Una nave con manovrabilità limitata può trovarsi in una situazione in cui la sua capacità di manovrare come richiesto dalle Regole è fortemente ridotta a causa dei lavori specifici che sta svolgendo, come operazioni di dragaggio, posizionamento di cavi, rifornimento in mare, o condizionata da aspetto tecnico.\n\nUn'unità intenta alla pesca in navigazione è generalmente obbligata a dare precedenza alle navi con manovrabilità limitata, poiché queste ultime potrebbero non essere in grado di cambiare rotta agilmente. La gerarchia di precedenza stabilita da COLREG è volta a garantire la sicurezza in mare, tenendo conto delle capacità operative e delle limitazioni di manovra di ciascuna tipologia di imbarcazione.\n\nPoiché le altre due scelte (imbarcazione da diporto e unità propulsa a vela) non hanno limitazioni di manovrabilità tali da giustificare una priorità maggiore rispetto a una nave con manovrabilità limitata, la risposta corretta è quella che assegna priorità alla sicurezza e funzionalità operativa della nave con manovrabilità limitata.",
+      "Secondo la Regola 18 COLREG, un'unità intenta alla pesca in navigazione deve, per quanto possibile, lasciare libera la rotta a una nave che non governa e a una nave con manovrabilità limitata. Le imbarcazioni da diporto a motore e le unità a vela devono invece lasciare libera la rotta all'unità intenta alla pesca.",
   },
   {
     id: 613,
@@ -7371,7 +7375,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       'le unità da diporto che navigano con velocità inferiore a 10 nodi.',
-      'i natanti da diporto a motore di lunghezza fuori tutto inferiore a\n7.5 metri.',
+      'i natanti da diporto a motore di lunghezza fuori tutto inferiore a 7.5 metri.',
       'i natanti da diporto a vela di lunghezza inferiore a 7 metri.',
     ],
     description:
@@ -7457,9 +7461,9 @@ export const QUIZZES: QuizInterface[] = [
       'Il rilevamento non cambia e la distanza diminuisce; significa che:',
     answer: 1,
     choiches: [
-      "ci si sta allontanando dall'altra unità.",
+      'non sussiste alcun pericolo.',
       "c'è rischio di collisione con l'altra unità.",
-      "si naviga su rotte parallele rispetto all'altra unità.",
+      'siamo in rotta raggiungente.',
     ],
     description:
       "Il rilevamento costante e la diminuzione della distanza indicano che ci si sta avvicinando all'altra unità mantenendo una traiettoria che non varia rispetto alla nostra. In altre parole, se il rilevamento resta fisso e l'altra imbarcazione si avvicina, significa che entrambe le imbarcazioni sono su rotta di collisione. Questo perché non vi è alcun cambiamento nel rilevamento relativo che potrebbe indicare una differenza di direzione che permetterebbe di passare a distanza di sicurezza. Una variazione del rilevamento, infatti, suggerirebbe che una delle due imbarcazioni stia alterando la propria rotta in modo da evitare il pericolo. A meno che non si effettui prontamente una variazione di rotta o velocità, il rischio di collisione è elevato.",
@@ -7517,14 +7521,14 @@ export const QUIZZES: QuizInterface[] = [
     id: 626,
     question:
       'I fanali di navigazione sono prescritti per le unità da diporto?',
-    answer: 1,
+    answer: 2,
     choiches: [
-      'sì, per le unità da diporto in navigazione oltre 6 miglia dalla costa.',
-      'sì, per tutte le unità da diporto (natanti, imbarcazione e navi) indipendentemente dal tipo di navigazione effettuata.',
+      'sì, per le unità da diporto in navigazione esclusivamente in caso di nebbia.',
+      'sì, per tutte le unità da diporto in navigazione entro 300 metri dalla costa',
       'si, per le unità da diporto in navigazione oltre 1 miglio dalla costa.',
     ],
     description:
-      'I fanali regolamentari sono prescritti per tutte le unità da diporto quando richiesto dal COLREG: di notte e in condizioni di visibilità ridotta, indipendentemente dalla distanza dalla costa. La chiave è stata allineata a questa risposta.',
+      'Secondo la tabella delle dotazioni di sicurezza, i fanali regolamentari sono prescritti per le unità da diporto che navigano oltre 1 miglio dalla costa; entro tale distanza non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque mostrare i fanali previsti dal COLREG (i natanti più piccoli possono usare una torcia a luce bianca).',
   },
   {
     id: 627,
@@ -7541,8 +7545,8 @@ export const QUIZZES: QuizInterface[] = [
       "Una nave a propulsione meccanica lunga 280 metri, quanti fanali di testa d'albero espone?",
     answer: 0,
     choiches: [
-      '2',
-      '1',
+      '2.',
+      '1.',
       "3, uno ogni 100 metri di lunghezza ovvero frazione di essa superiore a 50 metri nell'ultimo tratto di lunghezza se minore di 100 metri.",
     ],
     description:
@@ -7602,7 +7606,7 @@ export const QUIZZES: QuizInterface[] = [
       "In aggiunta ai fanali prescritti per la nave a propulsione meccanica in navigazione, una nave a cuscino d'aria deve mostrare:",
     answer: 0,
     choiches: [
-      "1 fanale giallo, lampeggiante, visibile per tutto l'orizzonte,  se l'unità opera in assetto non dislocante.",
+      "1 fanale giallo, lampeggiante, visibile per tutto l'orizzonte, se l'unità opera in assetto non dislocante.",
       "1 fanale giallo, lampeggiante, visibile per tutto l'orizzonte, se l'unità opera in assetto dislocante.",
       "indifferentemente dall'assetto, 1 fanale giallo, lampeggiante, visibile esattamente come il fanale di testa d'albero.",
     ],
@@ -7628,8 +7632,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'verde a dritta e rosso a sinistra.',
-      'in funzione del tipo di unità da diporto, rileviamo: verde a dritta o a sinistra e rosso a dritta o a sinistra.',
-      'verde a sinistra e rosso a dritta.',
+      'due fanali di colore bianco.',
+      'due fanali di colore rosso.',
     ],
     description:
       "I fanali di navigazione sono fondamentali per garantire la sicurezza in mare, permettendo di identificare la direzione e il tipo di unità in navigazione, specialmente durante le ore notturne o in condizioni di scarsa visibilità. Secondo le normative internazionali stabilite dal Regolamento internazionale per prevenire gli abbordi in mare (COLREG), i fanali laterali sono così assegnati: il fanale verde deve essere visibile sul lato di dritta (destra) dell'unità, mentre il fanale rosso deve essere sul lato di sinistra (babordo). Questa convenzione è universale e consente ai naviganti di determinare la direzione del moto di un'altra imbarcazione semplicemente osservando i fanali. Se vedono un fanale verde, significa che l'altra unità è sul lato di babordo rispetto alla propria, procedendo verso lo stesso o la rotta opposta. Se vedono un fanale rosso, l'altra unità è sul lato di dritta. Questa distinzione permette di prendere decisioni corrette per evitare collisioni e manovrare in sicurezza.",
@@ -7641,7 +7645,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'sia il fanale bianco di testa d’albero, sia i fanali di via laterali e sia il fanale di coronamento.',
-      'accendere solo i fanali di via laterali ed il fanale di coronamento.',
+      "accendere solo una luce bianca visibile per tutto l'orizzonte.",
       'accendere solo il fanale di testa d’albero ed i fanali di via laterali.',
     ],
     description:
@@ -7653,8 +7657,8 @@ export const QUIZZES: QuizInterface[] = [
       'Un’unità a motore di lunghezza uguale o superiore a 50 metri, cosa deve accendere in più rispetto ad una di lunghezza inferiore a 50 metri?',
     answer: 2,
     choiches: [
-      'una seconda serie di fanali laterali disposti più a proravia dei primi.',
-      'un fanale bianco più alto rispetto a quello di testa d’albero e a poppavia del primo, visibile per 360 gradi.',
+      'un fanale di coronamento giallo.',
+      'un fanale rosso più alto rispetto a quello di testa d’albero e a poppavia del primo, visibile per 360 gradi.',
       'un fanale bianco più alto rispetto a quello di testa d’albero e a poppavia, visibile per 225 gradi.',
     ],
     description:
@@ -7667,7 +7671,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'fanali di via laterali e fanale di coronamento.',
-      'fanali di via laterali, 2 fanali ripetitori verde sopra e rosso sotto visibili per 360 gradi e fanale di coronamento.',
+      'fanali di via laterali, 2 fanali ripetitori verdi e fanale di coronamento.',
       'fanali di via laterale, fanale di testa d’albero, fanali ripetitori e fanale di coronamento.',
     ],
     description:
@@ -7684,7 +7688,7 @@ export const QUIZZES: QuizInterface[] = [
       'è pari a 225 gradi.',
     ],
     description:
-      "I due fanali facoltativi sovrapposti rosso sopra verde sono entrambi a visibilità circolare: ciascuno copre 360°. Non vanno confusi con i fanali laterali, i cui settori sono di 112,5°.",
+      'I due fanali facoltativi sovrapposti rosso sopra verde sono entrambi a visibilità circolare: ciascuno copre 360°. Non vanno confusi con i fanali laterali, i cui settori sono di 112,5°.',
   },
   {
     id: 640,
@@ -7750,7 +7754,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_645.png',
     description:
-      "I fanali rappresentati indicano una nave condizionata dalla propria immersione. Questo tipo di imbarcazione è caratterizzato dall'avere delle difficoltà di manovra legate alla sua profondità di pescaggio, rendendo quindi essenziale che altre navi nelle vicinanze ne siano consapevoli per adottare le precauzioni necessarie ed evitare collisioni.\n\nI fanali specifici per un'imbarcazione condizionata dalla propria immersione comprendono tipicamente una luce rossa, una bianca e una verde, disposte in una certa maniera che segnala chiaramente agli altri naviganti la sua condizione speciale. Pertanto, questi fanali indicano chiaramente che l'imbarcazione ha limitazioni di movimento dovute alla profondità dell'acqua, piuttosto che essere semplicemente una nave a vela o a propulsione meccanica con fanali facoltativi.",
+      "In figura si vedono una luce rossa sopra una verde, disposte in verticale, e sotto una luce bianca: rossa su verde in testa d'albero sono i fanali facoltativi di un'unità a vela, e la luce bianca è il fanale di poppa, visibile quando l'unità mostra la poppa. Un'unità condizionata dalla propria immersione mostra invece tre luci rosse in verticale, e un'unità a propulsione meccanica non ha come fanali facoltativi rossa su verde.",
   },
   {
     id: 645,
@@ -7775,7 +7779,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_647.png',
     description:
-      'La nave pilota senza abbrivio è quella corretta perché i fanali rappresentati mostrano una configurazione luminosa specifica per questa tipologia di imbarcazione. In base al Regolamento internazionale per prevenire gli abbordi in mare (COLREGS), una nave pilota deve esibire due fanali verticali, con il fanale bianco sopra il rosso. Questo schema di segnalazione è universalmente riconosciuto per indicare la presenza e la posizione di una nave pilota, indipendentemente dal fatto che essa sia in movimento o ferma. In questo caso, "senza abbrivio" significa che la nave è ferma o non in movimento per effetto della propulsione. Questo differisce notevolmente dai fanali delle altre imbarcazioni nominate nelle opzioni di risposta, le quali seguono altri schemi di segnalazione nautica riconosciuti internazionalmente.',
+      'In figura è visibile un solo fanale rosso: è il fanale laterale di sinistra di una nave a vela in navigazione, che mostra quindi il fianco sinistro a chi la osserva. Una nave pilota mostra due fanali in verticale, bianco sopra e rosso sotto, e una nave da pesca non a strascico mostra due fanali in verticale, rosso sopra e bianco sotto: entrambe le configurazioni prevedono più di una luce.',
   },
   {
     id: 647,
@@ -7827,7 +7831,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_651.png',
     description:
-      "L’indicazione di un’unità da pesca a strascico senza abbrivio è corretta perché i fanali rappresentati mostrano una combinazione di luci specifiche per questo tipo di unità. In particolare, queste unità, quando sono impegnate in operazioni di pesca con attrezzi trainati che limitano la loro capacità di manovra, devono esporre dei fanali specifici per segnalare la loro condizione ai naviganti. Questa segnalazione viene fatta tramite l'uso di luci colorate e posizionamenti particolari. Un comune schema di fanali per queste unità include una luce rossa sopra una luce verde quando sono fermi, indicando che sono senza abbrivio. Queste luci permettono agli altri naviganti di riconoscere la situazione operativa dell'unità e di agire di conseguenza per evitare collisioni o interferenze con le operazioni di pesca.",
+      "La figura mostra soltanto un fanale verde, cioè il fanale laterale di dritta, senza fanale di testa d'albero bianco. Un'unità a vela in navigazione mostra solo i fanali laterali e quello di poppa, quindi la si riconosce dal solo verde: è un'unità a vela che mostra la dritta. Un'unità a motore mostrerebbe anche il fanale bianco in testa d'albero, mentre un peschereccio a strascico ha fanali tutto orizzonte verde sopra bianco.",
   },
   {
     id: 651,
@@ -7861,7 +7865,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'una unità incagliata.',
-      'una unità  alla fonda.',
+      'una unità alla fonda.',
       'una unità che non governa.',
     ],
     image: '/quiz-base-images/image_row_654.png',
@@ -7888,7 +7892,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'dalle ore 20:00 alle ore 06:00.',
-      'dal tramonto al sorgere del sole e dal sorgere del sole al tramonto  in caso di visibilità ridotta, nonché in tutte le altre circostanze in cui lo si ritiene necessario.',
+      'dal tramonto al sorgere del sole e dal sorgere del sole al tramonto in caso di visibilità ridotta, nonché in tutte le altre circostanze in cui lo si ritiene necessario.',
       'dalle ore 20:30 alle ore 06:30.',
     ],
     description:
@@ -7900,7 +7904,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'è una unità alla fonda di lunghezza inferiore a 50 metri.',
-      "un'unità  a propulsione meccanica di lunghezza inferiore a 50 metri  in navigazione.",
+      "un'unità a propulsione meccanica di lunghezza inferiore a 50 metri in navigazione.",
       "un'unità alla fonda di lunghezza superiore a 50 metri.",
     ],
     image: '/quiz-base-images/image_row_657.png',
@@ -7918,7 +7922,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_658.png',
     description:
-      "L’unità rappresentata nella figura è un'unità navale da pesca intenta allo strascico vista di prua. Il motivo per cui questa è la risposta corretta deriva dalla conoscenza dei segnali diurni e notturni specifici per le diverse tipologie di imbarcazioni secondo il Regolamento Internazionale per Prevenire gli Abbordi in Mare (COLREG). Le navi da pesca, quando sono impegnate in operazioni di pesca che limitano la loro manovrabilità, devono esporre specifici segnali per avvertire le altre unità navali. \n\nNella figura, la presenza delle due luci disposte verticalmente con una luce verde sopra una luce bianca indica un'unità intenta allo strascico. Questo è un segnale diurnio che rende evidente la natura delle attività della nave, segnalando che è impegnata in operazioni che limitano la sua capacità di governare. Le luci di posizione dell’unità (rossa a sinistra, verde a dritta e bianca in torre) indicano inoltre che la figura mostra un'imbarcazione vista di prua.\n\nQuesta rappresentazione è diversa dalle luci caratteristiche di altre tipologie di navi, come una nave con pilota a bordo o un'unità a vela. La nave con pilota a bordo utilizza luci differenti (bianca e rossa verticalmente allineate), e un'unità a vela ha una configurazione di luci completamente diversa (normali luci di navigazione verde e rossa senza particolari segnali ausiliari).\n\nQuindi, la corretta identificazione che combina luci verdi e bianche verticalmente per indicare un’attività di pesca (strascico) è fondamentale per rispondere correttamente.",
+      "La figura mostra solo un fanale bicolore con il verde a dritta e il rosso a sinistra, visto di prua: è la configurazione di un'unità a vela in navigazione di lunghezza inferiore a 20 metri, che può riunire i fanali laterali in un'unica lanterna. Una nave con pilota a bordo mostrerebbe due luci tonde in verticale, bianca sopra e rossa sotto. Un peschereccio intento allo strascico mostrerebbe due luci tonde in verticale, verde sopra e bianca sotto, oltre ai fanali di navigazione.",
   },
   {
     id: 658,
@@ -7931,12 +7935,12 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_659.png',
     description:
-      'La figura mostra i fanali laterali rosso e verde e un fanale bianco di testa d’albero: corrispondono a un’unità a vela in navigazione vista di prua. La risposta selezionata è quella corretta.',
+      "La figura mostra solo i fanali laterali, verde e rosso, separati, senza fanale bianco di testa d'albero: è un'unità a vela vista di prua (il verde, lato di dritta, appare alla sinistra dell'osservatore). Un'unità a vela di 20 metri o più deve avere fanali laterali separati, mentre sotto i 20 metri può usare un fanale combinato. Un'unità a motore mostrerebbe anche il fanale di testa d'albero.",
   },
   {
     id: 659,
     question:
-      "Un'unità  di lunghezza inferiore a 50 metri, che pesca a strascico, con abbrivio, quali segnali diurni deve mostrare?",
+      "Un'unità di lunghezza inferiore a 50 metri, che pesca a strascico, con abbrivio, quali segnali diurni deve mostrare?",
     answer: 0,
     choiches: [
       "due coni con i vertici uniti in linea verticale l'uno sull'altro.",
@@ -7974,7 +7978,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 662,
     question: 'I fanali rappresentati in figura a fianco indicano una nave:',
-    answer: 1,
+    answer: 2,
     choiches: [
       "da pesca di lunghezza uguale o superiore a 50 metri, che è intenta alla pesca a strascico, che dirige a sinistra dell'osservatore.",
       "da pesca, di lunghezza inferiore a 50 metri, che è intenta alla pesca non a strascico che dirige a dritta dell'osservatore.",
@@ -7982,7 +7986,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_663.png',
     description:
-      "La corretta identificazione della nave dai fanali mostrati in figura si basa sulle regole stabilite dal sistema di fanali di navigazione. I fanali di navigazione sono luci specifiche che forniscono informazioni cruciali sul tipo e sull'attività della nave, oltre alla sua direzione rispetto all'osservatore.\n\nNel caso di una nave da pesca di lunghezza inferiore a 50 metri che è intenta alla pesca non a strascico, il codice dei fanali prescrive che la nave mostri le seguenti luci:\n- Un fanale verde sopra un fanale bianco, visibili a 360 gradi. Questi fanali identificano la nave come impegnata nella pesca non a strascico.\n- Un fanale rosso a sinistra (babordo) e un fanale verde a destra (dritta) che indicano la direzione della nave.\n\nLe specifiche luci verdi e rosse laterali ci indicano la direzione verso cui è orientata la nave. In questo caso, se l'osservatore vede un fanale verde a destra, significa che la nave sta dirigendo a dritta dell'osservatore. Inoltre, l'assenza del secondo fanale bianco alto dietro (che richiede una lunghezza uguale o superiore a 50 metri e una motrice in direzione sinistra) conferma che la nave è inferiore a 50 metri. Pertanto, la descrizione corrisponde esattamente all'attività e alla direzione della nave rispetto all'osservatore, rendendo questa risposta corretta per i fanali rappresentati in figura.",
+      "La figura mostra due fanali bianchi di testa d'albero, con quello poppiero più alto del prodiero, e il fanale laterale rosso. Due fanali di testa d'albero indicano un'unità a motore di lunghezza pari o superiore a 50 metri (Regola 23 COLREG). Il fanale rosso e il fanale prodiero (più basso) sulla sinistra della figura mostrano che l'unità presenta il lato sinistro all'osservatore, quindi dirige verso la sua sinistra. Una nave da pesca mostrerebbe invece i fanali di attività in verticale (verde su bianco per lo strascico, rosso su bianco per le altre pesche).",
   },
   {
     id: 663,
@@ -8014,10 +8018,10 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 665,
     question:
-      'Ai sensi della COLREG \'72, cosa indica l\'espressione "visibilità ridotta "?',
+      'Ai sensi della COLREG \'72, cosa indica l\'espressione "visibilità ridotta"?',
     answer: 0,
     choiches: [
-      'ogni condizione in cui la visibilità è ridotta da nebbia, bruma, caduta di neve, violenti acquazzoni, tempeste di sabbia o qualsiasi altro\nevento simile.',
+      'ogni condizione in cui la visibilità è ridotta da nebbia, bruma, caduta di neve, violenti acquazzoni, tempeste di sabbia o qualsiasi altro evento simile.',
       'ogni condizione in cui la visibilità risulta inferiore a 12 miglia nautiche.',
       'ogni condizione in cui è necessario utilizzare i sistemi di ausilio alla navigazione (es. radar ed ecoscandaglio).',
     ],
@@ -8056,9 +8060,9 @@ export const QUIZZES: QuizInterface[] = [
       "Per quanto concerne la navigazione delle unità navali all'interno di uno schema di separazione del traffico, come nello stretto di Messina, quale tra queste affermazioni è corretta?",
     answer: 0,
     choiches: [
-      "l'unità di lunghezza inferiore a 20 metri o l'unità a vela non deve intralciare il passaggio di una nave a propulsione meccanica che segue lo\nschema di separazione del",
-      "l'unità  di lunghezza inferiore a 20 metri o l'unità a vela deve effettuare ogni cambiamento di rotta e/o di velocità con successive variazioni non\nsuperiori a 5° di rotta o di 1 nodo",
-      "l'unità  di lunghezza superiore a 24 metri o l'unità a vela deve effettuare ogni cambiamento di rotta e/o di velocità con successive variazioni non superiori a 5° di rotta o di 1\nnodo di velocità.",
+      "l'unità di lunghezza inferiore a 20 metri o l'unità a vela non deve intralciare il passaggio di una nave a propulsione meccanica che segue lo schema di separazione del traffico.",
+      "l'unità di lunghezza inferiore a 20 metri o l'unità a vela deve effettuare ogni cambiamento di rotta e/o di velocità con successive variazioni non superiori a 5° di rotta o di 1 nodo di velocità.",
+      "l'unità di lunghezza superiore a 24 metri o l'unità a vela deve effettuare ogni cambiamento di rotta e/o di velocità con successive variazioni non superiori a 5° di rotta o di 1 nodo di velocità.",
     ],
     description:
       "Le unità di lunghezza inferiore a 20 metri o le unità a vela devono seguire regole specifiche quando navigano all'interno di uno schema di separazione del traffico marittimo, come nello Stretto di Messina. In questo contesto, non devono intralciare il passaggio delle navi a propulsione meccanica che seguono lo schema di separazione del traffico. Questa regola è fondamentale per la sicurezza della navigazione e la prevenzione delle collisioni, considerando che le navi più grandi, a propulsione meccanica, hanno meno manovrabilità e tempi di risposta più lunghi rispetto alle unità più piccole o a vela. L'importanza dello schema di separazione del traffico è proprio quella di organizzare il flusso dei movimenti delle imbarcazioni, riducendo il rischio di incidenti in zone di traffico intenso. Pertanto, le unità più piccole e a vela devono dare precedenza e non interferire con le rotte delle navi più grandi che seguono questi schemi predefiniti.",
@@ -8066,12 +8070,12 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 669,
     question:
-      "Quando due unità  a vela si avvicinano una all'altra prendendo il vento da lati diversi, così da correre il rischio di una collisione:",
+      "Quando due unità a vela si avvicinano una all'altra prendendo il vento da lati diversi, così da correre il rischio di una collisione:",
     answer: 2,
     choiches: [
-      "l'unità  che ha la maggiore superficie velica deve lasciare libera la rotta all'altra.",
+      "l'unità che ha la maggiore superficie velica deve lasciare libera la rotta all'altra.",
       "l'unità che ha il vento sulla sua dritta deve lasciare libera la rotta all'altra.",
-      "l'unità  che ha il vento sulla sua sinistra deve lasciare libera la rotta all'altra.",
+      "l'unità che ha il vento sulla sua sinistra deve lasciare libera la rotta all'altra.",
     ],
     description:
       "Nel Codice Internazionale per la Prevenzione degli Abbordi in Mare (COLREG), è stabilito che quando due imbarcazioni a vela si avvicinano da direzioni opposte prendendo il vento da lati diversi, le priorità di manovra sono determinate dalla posizione del vento rispetto alle imbarcazioni. Secondo queste regole:\n\n- Se due imbarcazioni a vela prendono il vento da lati opposti, l'imbarcazione che ha il vento sulla sinistra deve cedere il passo all'altra imbarcazione.\n- Questa regola è stabilita perché l'imbarcazione che ha il vento sulla sinistra ha la capacità di manovrare con maggiore ampiezza, avendo la possibilità di virare sia a dritta che a sinistra senza particolari difficoltà.\n\nQuesto principio evita situazioni di pericolo poiché l'imbarcazione con il vento sulla destra ha la precedenza e la manovra diventa più prevedibile, migliorando la sicurezza della navigazione.",
@@ -8083,7 +8087,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       "l'unità che è sopravento deve lasciare libera la rotta a quella che è sottovento.",
-      "l'unità  che è sottovento deve lasciare libera la rotta a quella che è sopravento.",
+      "l'unità che è sottovento deve lasciare libera la rotta a quella che è sopravento.",
       "l'unità che ha la maggiore superficie velica deve lasciare libera la rotta al'altra.",
     ],
     description:
@@ -8107,8 +8111,8 @@ export const QUIZZES: QuizInterface[] = [
       'Per quanto concerne la situazione di rotte incrociate, implicanti un pericolo di collisione, tra due unità a propulsione meccanica:',
     answer: 1,
     choiches: [
-      "l'unità  che vede l'altra sulla propria sinistra deve lasciarle libera la rotta e, quando le circostanze lo permettono, deve evitare di passarle di\npoppa.",
-      "l'unità  che vede l'altra sulla propria dritta deve lasciarle libera la rotta e, quando le circostanze lo permettono, deve evitare di passarle di prora.",
+      "l'unità che vede l'altra sulla propria sinistra deve lasciarle libera la rotta e, quando le circostanze lo permettono, deve evitare di passarle di poppa.",
+      "l'unità che vede l'altra sulla propria dritta deve lasciarle libera la rotta e, quando le circostanze lo permettono, deve evitare di passarle di prora.",
       "l'unità che vede l'altra sulla propria dritta deve incrementare la propria velocità e garantire un adeguato servizio di vedetta.",
     ],
     description:
@@ -8119,8 +8123,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'In caso di visibilità limitata:',
     answer: 0,
     choiches: [
-      'ogni unità  deve procedere a una velocità di sicurezza relativa alle circostanze del momento e alle condizioni di visibilità.',
-      'ogni unità  deve procedere ad una velocità di crociera non inferiore ai 10 nodi e con il servizio di vedetta attivato.',
+      'ogni unità deve procedere a una velocità di sicurezza relativa alle circostanze del momento e alle condizioni di visibilità.',
+      'ogni unità deve procedere ad una velocità di crociera non inferiore ai 10 nodi e con il servizio di vedetta attivato.',
       'ogni unità deve procedere a una velocità di crociera non inferiore agli 8 nodi e con il servizio di vedetta attivato.',
     ],
     description:
@@ -8132,7 +8136,7 @@ export const QUIZZES: QuizInterface[] = [
       "Per quanto concerne l'ambito di applicazione delle regole relative ai fanali:",
     answer: 0,
     choiches: [
-      'dal tramonto al sorgere del sole le unità  non devono mostrare nessun altra luce che possa essere confusa con i fanali prescritti dal\nCOLREG.',
+      'dal tramonto al sorgere del sole le unità non devono mostrare nessun altra luce che possa essere confusa con i fanali prescritti dal COLREG.',
       'dalle ore 08:00 alle ore 17:00 le unità non devono mostrare nessun altra luce che possa essere confusa con i fanali prescritti dal COLREG.',
       'dalle ore 08:00 alle ore 19:00 le unità non devono mostrare nessun altra luce che possa essere confusa con i fanali prescritti dal COLREG.',
     ],
@@ -8145,9 +8149,9 @@ export const QUIZZES: QuizInterface[] = [
       "Per quanto concerne l'ambito di applicazione delle regole relative ai fanali:",
     answer: 2,
     choiches: [
-      'in caso navigazione in prossimità di bassi fondali i fanali prescritti dal COLREG devono obbligatoriamente essere esposti anche dal\nsorgere del sole al tramonto.',
-      'in caso navigazione in prossimità di schemi di separazione del traffico, come nello Stretto di Messina, i fanali prescritti dal COLREG devono\nobbligatoriamente essere esposti',
-      'in caso di visibilità ridotta e in tutte le altre circostanze, se lo si ritiene necessario, i fanali prescritti dal COLREG devono essere esposti anche dal sorgere del sole al\ntramonto.',
+      'in caso navigazione in prossimità di bassi fondali i fanali prescritti dal COLREG devono obbligatoriamente essere esposti anche dal sorgere del sole al tramonto.',
+      'in caso navigazione in prossimità di schemi di separazione del traffico, come nello Stretto di Messina, i fanali prescritti dal COLREG devono obbligatoriamente essere esposti anche dal sorgere del sole al tramonto.',
+      'in caso di visibilità ridotta e in tutte le altre circostanze, se lo si ritiene necessario, i fanali prescritti dal COLREG devono essere esposti anche dal sorgere del sole al tramonto.',
     ],
     description:
       "Le regole del COLREG (Collision Regulations, o Norme Internazionali per Prevenire gli Abbordi in Mare) specificano che i fanali di navigazione devono essere accesi durante le ore di oscurità (dal tramonto al sorgere del sole) e in qualsiasi altra circostanza di ridotta visibilità per garantire la sicurezza in mare e prevenire collisioni. Tali circostanze includono condizioni di nebbia, pioggia intensa, tempeste di sabbia, o qualsiasi situazione in cui la visibilità sia compromessa. Logicamente, l'uso dei fanali in queste situazioni permette alle imbarcazioni di essere avvistate preventivamente da altre navi, migliorando così la consapevolezza situazionale di tutti i marinai nell'area. Pertanto, se durante il giorno la visibilità è ridotta al punto da rappresentare un rischio per la navigazione, è richiesto che i fanali siano accesi, indipendentemente dall'ora del giorno.",
@@ -8155,7 +8159,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 676,
     question:
-      "Di quale apparecchiatura per i segnali sonori  deve essere munita un'unità di lunghezza inferiore a 12 metri?",
+      "Di quale apparecchiatura per i segnali sonori deve essere munita un'unità di lunghezza inferiore a 12 metri?",
     answer: 0,
     choiches: [
       "Non sussiste un obbligo, sotto i 12 metri l'unità deve essere fornita di un mezzo in grado di produrre un efficace segnale sonoro.",
@@ -8181,7 +8185,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 678,
     question:
-      "Quale delle due unità  a vela è tenuta a lasciare libera la rotta all'altra?",
+      "Quale delle due unità a vela è tenuta a lasciare libera la rotta all'altra?",
     answer: 2,
     choiches: [
       "l'unità B, che prende il vento sulla dritta, deve lasciare libera la rotta all'unità A.",
@@ -8195,7 +8199,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 679,
     question:
-      "Prendendo il vento dallo stesso lato, quale delle due unità  a vela è tenuta ha lasciare libera rotta all'altra?",
+      "Prendendo il vento dallo stesso lato, quale delle due unità a vela è tenuta ha lasciare libera rotta all'altra?",
     answer: 0,
     choiches: [
       "l'unità A, che è sopravvento, deve lasciare libera la rotta all'unità B, che è sottovento.",
@@ -8211,12 +8215,12 @@ export const QUIZZES: QuizInterface[] = [
     question: 'La "nave raggiungente" si riconosce di notte perchè:',
     answer: 2,
     choiches: [
-      'si trova nel raggio del fanale di via di quella che la precede.',
-      "raggiunge un'altra nave su una rotta di collisione.",
+      "mostra un fanale rosso visibile per tutto l'orizzonte.",
+      'mostra sempre un fanale giallo di coronamento.',
       'si trova nel raggio del fanale di coronamento di quella che la precede.',
     ],
     description:
-      'Una nave si qualifica come "raggiungente" quando si trova in una posizione tale da avvicinarsi all\'imbarcazione che la precede da una direzione di meno di 22,5 gradi di poppa al traverso (cioè dietro l\'angolo del fanale di via). Questo angolo è indicativo del settore in cui una nave viene considerata raggiungente. Di notte, la "nave raggiungente" si riconosce perché è in grado di vedere chiaramente il fanale di coronamento della nave che la precede. Il fanale di coronamento è situato sulla parte più alta della nave e proietta una luce bianca che illumina un settore di 135 gradi verso poppa. Essendo visibile solo da dietro e non da avanti o dai lati, osservare il fanale di coronamento è un segnale inequivocabile che la nave osservatrice si trova dietro a un\'altra e sta quindi cercando di raggiungerla. Le altre due situazioni menzionate non sono accurate: trovarsi nel raggio del fanale di via implica una posizione a poppa ma non conferma necessariamente che la nave stia raggiungendo, e una rotta di collisione può avvenire da qualsiasi direzione, non solo da dietro.',
+      "Una nave è raggiungente quando si avvicina a un'altra provenendo da una direzione di oltre 22,5° a poppavia del traverso di quest'ultima (Regola 13 COLREG). Di notte si trova quindi nel settore del fanale di coronamento della nave che la precede (135° verso poppa) e non vede nessuno dei suoi fanali laterali. Non esiste un fanale rosso visibile per tutto l'orizzonte che identifichi la nave raggiungente, né un fanale giallo di coronamento obbligatorio.",
   },
   {
     id: 681,
@@ -8390,7 +8394,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 694,
     question:
-      "Quale, tra due unità a vela A e B  in figura, le cui rotte si incrociano, ha il diritto di precedenza considerando che l'unità A espone un cono nero con il vertice rivolto verso il basso?",
+      "Quale, tra due unità a vela A e B in figura, le cui rotte si incrociano, ha il diritto di precedenza considerando che l'unità A espone un cono nero con il vertice rivolto verso il basso?",
     answer: 1,
     choiches: [
       "l'unità A perché ha le mura a dritta e si trova a dritta dell'unità B.",
@@ -8404,7 +8408,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 695,
     question:
-      'Quale, tra due unità a vela A e B  in figura, le cui rotte si incrociano, ha il diritto di precedenza?',
+      'Quale, tra due unità a vela A e B in figura, le cui rotte si incrociano, ha il diritto di precedenza?',
     answer: 0,
     choiches: [
       "l'unità A.",
@@ -8413,20 +8417,20 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_696.png',
     description:
-      "Secondo il Regolamento Internazionale per Prevenire gli Abbordi in Mare (COLREG), quando due unità a vela con rotte che si incrociano si stanno avvicinando e c'è il rischio di collisione, la regola di precedenza è determinata dalla posizione del vento rispetto alle unità. L'unità con il vento sulla sinistra deve cedere il passo a quella con il vento sulla destra. Nel contesto della domanda, se l'unità B ha il vento sulla sinistra, allora deve cedere il passo all'unità A, che ha il vento sulla destra. Pertanto, l'unità A ha diritto di precedenza.",
+      'Il vento arriva da nord-ovest: entrambe le unità hanno la vela a dritta e quindi ricevono il vento da sinistra, cioè sono entrambe mure a sinistra. Quando due unità a vela hanno le mure dalla stessa parte, deve dare precedenza quella che si trova sopravento, che in figura è B; quindi A ha diritto di precedenza. B non è mure a dritta, e avere il vento a sinistra non le dà alcun diritto di precedenza.',
   },
   {
     id: 696,
     question:
       'I fanali di navigazione sono prescritti per le unità da diporto?',
-    answer: 1,
+    answer: 2,
     choiches: [
       'sì, per le unità da diporto in navigazione oltre 6 miglia dalla costa.',
       'sì, per tutte le unità da diporto (natanti, imbarcazione e navi) indipendentemente dal tipo di navigazione effettuata.',
       'si, per le unità da diporto in navigazione oltre 1 miglio dalla costa.',
     ],
     description:
-      'I fanali regolamentari sono prescritti per tutte le unità da diporto quando richiesto dal COLREG: di notte e in condizioni di visibilità ridotta, indipendentemente dalla distanza dalla costa. La chiave è stata allineata a questa risposta.',
+      'Secondo la tabella delle dotazioni di sicurezza, i fanali regolamentari sono prescritti per le unità da diporto che navigano oltre 1 miglio dalla costa; entro tale distanza non rientrano tra le dotazioni obbligatorie. Nella pratica, chi naviga di notte o con visibilità ridotta deve comunque mostrare i fanali previsti dal COLREG (i natanti più piccoli possono usare una torcia a luce bianca).',
   },
   {
     id: 697,
@@ -8445,7 +8449,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       '2 suoni prolungati e 2 suoni brevi.',
       '2 suoni prolungati e 1 suono breve.',
-      'rapidi suoni di campana per cinque secondi ad intervalli non superiori a un\nminuto.',
+      'rapidi suoni di campana per cinque secondi ad intervalli non superiori a un minuto.',
     ],
     description:
       "Quando una nave alla fonda (cioè ancorata) è avvolta dalla nebbia, essa deve emettere segnali sonori per informare le altre imbarcazioni della sua presenza e prevenire collisioni. Le regole internazionali per prevenire gli abbordi in mare, conosciute come COLREG, stabiliscono i segnali sonori appropriati da usare in diverse situazioni di visibilità ridotta.\n\nPer una nave alla fonda di lunghezza superiore a 20 metri, il segnale specificato consiste in colpi di campana rapidi per circa cinque secondi a intervalli non superiori a un minuto. Questo è stabilito dalla Regola 35(g) delle COLREG, che prevede che le navi ancorate abbiano questo tipo di segnalazione sonora. L'uso della campana è obbligatorio per le navi a partire dai 12 metri di lunghezza e deve essere effettuato nel modo descritto per permettere di avvisare efficacemente altre imbarcazioni in prossimità. \n\nI segnali sonori specificati nelle altre opzioni (come 2 suoni prolungati e 1 suono breve o 2 suoni prolungati e 2 suoni brevi) non sono conformi alle indicazioni per navi alla fonda ma si riferiscono a diverse situazioni di navigazione e manovra, secondo altre regole delle COLREG.",
@@ -8454,10 +8458,10 @@ export const QUIZZES: QuizInterface[] = [
     id: 699,
     question:
       'La campana da nebbia è obbligatoria per le unità che siano di lunghezza uguale o superiore a:',
-    answer: 0,
-    choiches: ['20 metri.', '12 metri.', '14 metri.'],
+    answer: 1,
+    choiches: ['7 metri.', '12 metri.', '10 metri.'],
     description:
-      'Secondo COLREG 33, la campana è prescritta per le unità di lunghezza pari o superiore a 20 metri. La risposta corretta è quindi 20 metri; la spiegazione precedente indicava erroneamente 12 metri.',
+      "All'esame la risposta attesa è 12 metri: è la soglia da cui un'unità deve avere a bordo i mezzi per i segnali sonori in caso di visibilità ridotta. Nella pratica la Regola 33 COLREG vigente prescrive il fischio per le unità di lunghezza pari o superiore a 12 metri e la campana, in aggiunta al fischio, per quelle di 20 metri o più.",
   },
   {
     id: 700,
@@ -8491,8 +8495,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'entrambe accostano a dritta per poi riprendere la propria navigazione una volta cessato il pericolo.',
-      'l’unità che proviene da sinistra accosta sulla propria dritta e quindi passa di\npoppa all’altra unità.',
-      'l’unità che proviene da dritta accosta sulla propria sinistra e quindi passa di\npoppa all’altra unità.',
+      'l’unità che proviene da sinistra accosta sulla propria dritta e quindi passa di poppa all’altra unità.',
+      'l’unità che proviene da dritta accosta sulla propria sinistra e quindi passa di poppa all’altra unità.',
     ],
     description:
       "Quando due unità a motore navigano con rotte di collisione che non sono opposte, occorre applicare le Norme Internazionali per Prevenire gli Abbordi in Mare (COLREG), specificamente la Regola 15 che tratta delle rotte di attraversamento. Secondo questa regola, l'unità che ha l'altra alla propria dritta (quindi l'unità che proviene da sinistra) deve dare precedenza, mentre l'unità che proviene da dritta è definita avente diritto di precedenza.\n\nLa spiegazione per la scelta corretta è fondata sul fatto che la gestione delle situazioni di rotta di collisione si basa su un sistema di precedenze che consente una navigazione più sicura evitando malintesi e manovre impreviste. Pertanto, l'unità che proviene da sinistra deve manovrare in modo da evitare l'abbordo, accostando a dritta e passando di poppa rispetto all'altra unità. Questo assicura che l'unità con priorità, cioè quella che proviene da dritta, possa continuare la rotta senza variare il corso, riducendo i rischi di collisione.",
@@ -8502,7 +8506,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "In caso di nebbia, un'unità:",
     answer: 1,
     choiches: [
-      'a motore, in navigazione o con abbrivio, deve emettere, ad intervalli non superiori a 2 minuti, 1 suono prolungato e 2 brevi con un intervallo tra di\nloro di circa 2 secondi.',
+      'a motore, in navigazione o con abbrivio, deve emettere, ad intervalli non superiori a 2 minuti, 1 suono prolungato e 2 brevi con un intervallo tra di loro di circa 2 secondi.',
       'a motore, ferma e senza abbrivio, emette, ad intervalli non superiori a 2 minuti, 2 suoni prolungati con un intervallo tra di loro di circa 2 secondi.',
       'che non governa, deve emettere ogni minuto 1 suono prolungato o rapidi suoni di campana per cinque secondi.',
     ],
@@ -8644,7 +8648,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'fare un rilevamento polare dell’altra unità.',
       'capire se una delle due è più veloce.',
-      'fare due rilevamenti polari in tempi successivi dell’altra unità. Il pericolo di collisione è effettivo e reale se l’angolo rimane costante e diminuisce la distanza tra le due\nunità.',
+      'fare due rilevamenti polari in tempi successivi dell’altra unità. Il pericolo di collisione è effettivo e reale se l’angolo rimane costante e diminuisce la distanza tra le due unità.',
     ],
     description:
       "Per determinare se due unità arriveranno contemporaneamente nel punto di collisione, è necessario fare due rilevamenti polari in tempi successivi dell'altra unità. Se l'angolo di rilevamento rimane costante mentre la distanza tra le due unità diminuisce, significa che entrambe si stanno muovendo su traiettorie che le porteranno a scontrarsi. Questo avviene perché un angolo costante indica che le due unità mantengono una rotta di collisione l'una verso l'altra, e la riduzione della distanza conferma che si stanno effettivamente avvicinando. Questa tecnica permette di monitorare la situazione nel tempo e offre un'indicazione chiara del rischio di collisione, a differenza di un solo rilevamento polare o dell'osservazione delle velocità relative che non forniscono informazioni sufficienti sul traffico incrociato e sull'effettivo rischio di collisione.",
@@ -8660,7 +8664,7 @@ export const QUIZZES: QuizInterface[] = [
       'dubbio o pericolo.',
     ],
     description:
-      'Il segnale sonoro "2 suoni prolungati seguito da 1 breve" fa parte dei segnali acustici utilizzati dalle navi per comunicare durante condizioni di visibilità ridotta, come la nebbia. Secondo il Regolamento Internazionale per Prevenire gli Abbordi in Mare (COLREG), questo segnale specifico indica la presenza di una nave in difficoltà di manovra. La nave emette tali suoni per avvertire le altre imbarcazioni della sua situazione, affinché possano prendere le misure necessarie a evitare una collisione. Questo segnale è cruciale perché informa sulla difficoltà della nave nel muoversi o nel mantenere la sua rotta, richiedendo prudenza e attenzione da parte delle altre imbarcazioni nelle vicinanze.',
+      "In un canale stretto o passaggio obbligato, la nave che vuole sorpassarne un'altra segnala con due suoni prolungati seguiti da un suono breve l'intenzione di sorpassare sulla sua dritta (due prolungati e due brevi indicano invece il sorpasso a sinistra). Il segnale di dubbio o pericolo è composto da almeno cinque suoni brevi e rapidi, mentre una nave con difficoltà di manovra nella nebbia emette un prolungato seguito da due brevi.",
   },
   {
     id: 716,
@@ -8679,8 +8683,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'L’intenzione di voler sorpassare è segnalata con:',
     answer: 2,
     choiches: [
-      '1 suono prolungato, 1 breve,\n1 prolungato, 1 breve (ai quali aggiungerò 1 breve per sorpassare a dritta e 2 brevi per sorpassare a sinistra).',
-      '3 suoni brevi (ai quali aggiungerò\n1 breve per sorpassare a dritta e\n2 brevi per sorpassare a sinistra).',
+      '1 suono prolungato, 1 breve, 1 prolungato, 1 breve (ai quali aggiungerò 1 breve per sorpassare a dritta e 2 brevi per sorpassare a sinistra).',
+      '3 suoni brevi (ai quali aggiungerò 1 breve per sorpassare a dritta e 2 brevi per sorpassare a sinistra).',
       '2 suoni prolungati (ai quali aggiungerò 1 breve per sorpassare a dritta e 2 brevi per sorpassare a sinistra).',
     ],
     description:
@@ -8691,7 +8695,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Relativamente alle apparecchiature per i segnali sonori:',
     answer: 0,
     choiches: [
-      "un'unità di lunghezza inferiore a 12 metri deve comunque essere dotata di qualsiasi mezzo in grado di produrre  un efficace segnale sonoro.",
+      "un'unità di lunghezza inferiore a 12 metri deve comunque essere dotata di qualsiasi mezzo in grado di produrre un efficace segnale sonoro.",
       "un'unità di lunghezza inferiore a 12 metri non deve essere dotata di alcun mezzo in grado di produrre un efficace segnale sonoro.",
       'entrambe le risposte suddette sono errate.',
     ],
@@ -8789,12 +8793,12 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 726,
     question:
-      "Prendendo il vento dallo stesso lato, quale delle due unità  a vela è tenuta ha lasciare libera rotta all'altra?",
+      "Prendendo il vento dallo stesso lato, quale delle due unità a vela è tenuta ha lasciare libera rotta all'altra?",
     answer: 0,
     choiches: [
       "l'unità A, che è sopravvento, deve lasciare libera la rotta all'unità B, che è sottovento.",
-      "l'unità B, che è sopravvento, deve lasciare libera la rotta all'unità A, che è sottovento.",
-      'entrambe mantengono la rotta inalterata.',
+      "l'unità B, che è sottovento.",
+      'nessuna delle due.',
     ],
     image: '/quiz-base-images/image_row_727.png',
     description:
@@ -8807,8 +8811,8 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       "l'intensità luminosa della luce, la visibilità meteorologica e la sensibilità dell'occhio dell'osservatore.",
-      "la curvatura della terra, l'altezza della luce e l'elevazione dell'occhio dell'osservatore.",
-      "l'assetto dell'unità, il riverbero del mare e lo stato nuvoloso.",
+      "il colore della luce e l'altezza della costruzione.",
+      "l'altezza dell'unità da diporto.",
     ],
     description:
       "La portata luminosa di un faro dipende principalmente da tre fattori:\n\n1. **L'intensità luminosa della luce**: Questa è la quantità di luce emessa dal faro, misurata in candela (cd). Maggiore è l'intensità luminosa, maggiore sarà la distanza alla quale la luce del faro sarà percepibile.\n\n2. **La visibilità meteorologica**: Questa si riferisce alle condizioni atmosferiche, come nebbia, pioggia, neve o foschia, che possono influenzare la trasmissione della luce. In presenza di nebbia o altre condizioni di scarsa visibilità, la luce sarà visibile a distanze molto minori rispetto a una notte chiara.\n\n3. **La sensibilità dell'occhio dell'osservatore**: La percezione umana della luce varia da persona a persona e può essere influenzata da fattori come affaticamento, età e condizioni di salute. In condizioni ottimali, un occhio umano giovane e ben riposato sarà in grado di percepire la luce a distanze maggiori rispetto a un occhio affaticato o anziano.\n\nQuesti tre elementi combinati determinano la portata luminosa effettiva di un faro, cioè la distanza massima alla quale la luce è visibile a un osservatore in specifiche condizioni ambientali e meteorologiche.",
@@ -8818,9 +8822,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'La portata nominale di un faro:',
     answer: 0,
     choiches: [
-      'corrisponde alla portata luminosa di una luce riferita ad una atmosfera omogenea in cui la visibilità meteorologica è pari a 10\nmiglia nautiche.',
+      'corrisponde alla portata luminosa di una luce riferita ad una atmosfera omogenea in cui la visibilità meteorologica è pari a 10 miglia nautiche.',
       "dipende dall'altezza del faro.",
-      "dipende dall'altezza dell'occhio dell'osservatore.",
+      "il colore della luce e l'altezza della costruzione.",
     ],
     description:
       "La portata nominale di un faro si riferisce alla distanza massima alla quale la luce del faro è visibile. Questa distanza è calcolata considerando una visibilità meteorologica standardizzata di 10 miglia nautiche in un'atmosfera omogenea, ovvero senza disturbi o ostacoli alla visibilità come nebbia, pioggia, o foschia. Questa misura è utilizzata per uniformare i valori di visibilità dei fari, permettendo confronti e analisi coerenti tra diverse installazioni. La portata nominale è quindi un valore teorico o ideale che non considera condizioni variabili reali ma fornisce un riferimento standard per la potenza luminosa del faro. Al contrario, la portata geografica dipende dall'altezza del faro e dall'occhio dell'osservatore, ma queste non sono considerate nella portata nominale.",
@@ -8833,7 +8837,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "l'intensità luminosa, la visibilità meteorologica e la sensibilità dell'occhio dell'osservatore.",
       "la curvatura della terra, l'altezza della luce e l'elevazione dell'occhio dell'osservatore.",
-      "l'assetto dell'unità, il riverbero del mare e lo stato nuvoloso.",
+      'il colore della luce e la potenza della lampada.',
     ],
     description:
       "La portata geografica di un faro è influenzata da fattori legati alla geometria terrestre e all'altezza dei punti di osservazione. La curvatura della terra è fondamentale perché la distanza alla quale un osservatore può vedere il faro dipende dal punto in cui la linea di vista tocca l'orizzonte. L'altezza della luce si riferisce all'altezza del faro sopra il livello del mare; maggiore è questa altezza, più lontano la luce potrà essere vista poiché supera più facilmente la curvatura terrestre. L'elevazione dell'occhio dell'osservatore incide direttamente sulla distanza visibile: un osservatore situato più in alto rispetto al livello del mare vedrà la luce del faro da una distanza maggiore. Queste considerazioni di posizione e angolo visuale sono fondamentali nella determinazione della portata geografica.",
@@ -8843,9 +8847,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Da cosa è rappresentata la "fase" di un segnalamento marittimo?',
     answer: 1,
     choiches: [
-      "dall'intervallo di tempo che intercorre tra un ciclo di luce ritmica e uno a luce fissa.",
+      'dalla frequenza della corrente alternata di alimentazione.',
       'da ogni successivo elemento che compone un ciclo di una luce ritmica (lampo, eclissi).',
-      "dall'intervallo di tempo che intercorre tra due cilci successivi (lampo, eclisse).",
+      "dal cavo elettrico che porta la corrente nell'impianto.",
     ],
     description:
       'Nel contesto del segnalamento marittimo, la "fase" rappresenta ogni successivo elemento che compone un ciclo di una luce ritmica. Quando si parla di luci ritmiche, si intende una sequenza di luci e oscurità (lampi ed eclissi) che si ripetono con una determinata frequenza e pattern. Ogni singolo lampo o eclissi costituisce una fase del ciclo completo della luce ritmica. Questo è cruciale per i naviganti, poiché riconoscere e interpretare correttamente il ciclo delle luci permette di identificare con precisione la posizione e la natura dei segnali marittimi, garantendo la sicurezza della navigazione.',
@@ -8855,9 +8859,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Cosa si intende per "boa luminosa"?',
     answer: 1,
     choiches: [
-      'un segnalamento luminoso galleggiante fluttuante sulla superficie del mare.',
+      'un segnalamento sottomarino.',
       'un segnalamento luminoso galleggiante vincolato al fondo marino.',
-      'un segnalamento luminoso galleggiante a rimorchio di un battello pneumatico.',
+      'un segnalamento luminoso alla deriva.',
     ],
     description:
       'Una boa luminosa si intende un segnalamento luminoso galleggiante vincolato al fondo marino. Questo tipo di boa è utilizzato in navigazione per segnalare la presenza di ostacoli, delimitare canali di navigazione o indicare altre informazioni rilevanti per la sicurezza della navigazione. Il fatto che sia vincolato al fondo marino garantisce la sua posizione fissa, che è cruciale per mantenere costantemente indicazioni accurate ai naviganti, soprattutto di notte o in condizioni di scarsa visibilità. Il sistema di ancoraggio assicura che la boa non venga spostata da correnti o altre forze marine, mantenendo invariata la sua funzione di riferimento visivo.',
@@ -8867,9 +8871,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Cosa segnalano, di massima, le boe luminose?',
     answer: 1,
     choiches: [
-      'i limiti delle acque territoriali.',
+      'i limiti delle acque balneabili.',
       'i limiti dei canali navigabili, pericoli afferenti la sicurezza della navigazione e specchi acquei di particolare interesse.',
-      'i limiti delle rade, delle aree di ancoraggio e delle zone riservate alla pesca sportiva.',
+      "i corridoi di lancio delle moto d'acqua.",
     ],
     description:
       'Le boe luminose sono strumenti utilizzati per segnare i limiti dei canali navigabili e avvisare dei pericoli per la sicurezza della navigazione. Questo tipo di boe, tramite luci di vari colori e intermittenze, fornisce indicazioni cruciali per i naviganti, specialmente durante la notte o in condizioni di scarsa visibilità. Esse possono segnalare se ci si trova in presenza di un pericolo come una secca o una roccia affiorante, oppure delineare aree sicure di transito nel canale. Le boe luminose sono parte integrante del sistema di segnalamento marittimo, che include anche boe cardinali e boe laterali, ognuna con specifiche caratteristiche di illuminazione e significati. Le boe cardinali, ad esempio, servono a indicare ai naviganti la posizione dei pericoli in relazione alla direzione cardinale (nord, sud, est, ovest), mentre le boe laterali indicano i lati di un canale navigabile. Tutto ciò contribuisce a una navigazione sicura e ordinata, prevenendo incidenti e facilitando il passaggio attraverso aree marine complesse.',
@@ -8879,20 +8883,20 @@ export const QUIZZES: QuizInterface[] = [
     question: 'La descrizione "Sc.(3)" identifica un segnalamento luminoso:',
     answer: 2,
     choiches: [
-      'a lampi, a gruppi di 3.',
-      'intermittente, a gruppi di 3.',
+      'a luce alternata trifase.',
+      'pericolo, 3 scogli affioranti.',
       'scintillante, a gruppi di 3.',
     ],
     description:
-      'Il segnalamento luminoso marittimo può differenziarsi in diverse categorie basate sulle caratteristiche del segnale: fisso, intermittente, a lampi e scintillante. Nel contesto della domanda, "Sc.(3)" rappresenta una specifica modalità di segnalamento. "Sc." sta per "scintillante", indicando che il segnale è un lampo molto breve che si ripete molto rapidamente con un intervallo di luce più lungo tra un gruppo e l\'altro. Il numero tra parentesi, in questo caso "3", specifica che i lampi sono gruppati in serie di tre scintillii.\n\nL\'opzione "a lampi, a gruppi di 3" non è corretta perché "a lampi" indica lampi di luce con una durata maggiore rispetto ai segnali scintillanti. L\'opzione "intermittente, a gruppi di 3" non è corretta poiché un segnale intermittente ha periodi di luce e oscurità di durata più lunga, non compatibile con il rapidissimo lampeggiare caratteristico del segnale scintillante. Pertanto, "scintillante, a gruppi di 3" è la risposta corretta perché descrive accuratamente un segnale che lampeggia rapidamente in sequenze di tre, seguito da una pausa più lunga prima di ripetere il ciclo.',
+      'Nelle caratteristiche dei fari, "Sc." indica una luce scintillante, cioè lampi molto brevi e ravvicinati (50-80 al minuto), e il numero tra parentesi indica che i lampi sono raggruppati: "Sc.(3)" significa scintillante a gruppi di 3, seguiti da un\'eclisse più lunga. Non si tratta di una luce alternata né di un\'indicazione di scogli affioranti.',
   },
   {
     id: 734,
     question: 'La descrizione "Alt. b.r." identifica un segnalamento luminoso:',
     answer: 2,
     choiches: [
-      'con luce che mostra contemporaneamente i colori bianco e rosso.',
-      'a luce alternata,  che mostra i colori bianco e rosso in cui la durata della luce bianca è doppia rispetto a quella della luce rossa.',
+      'che indica di fermarsi immediatamente.',
+      'a lampi brevi di colore rosso.',
       'a luce alternata, che mostra alternativamente i colori bianco e rosso.',
     ],
     description:
@@ -8904,19 +8908,19 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'intermittente, a gruppi di eclissi di 2.',
-      'scintillante rapida, a gruppi di 2.',
-      'a luce alternata, a gruppi di 2.',
+      'in acque internazionali.',
+      'a luce alternata di due colori diversi.',
     ],
     description:
       '"Int.(2)" si riferisce a un segnalamento luminoso la cui caratteristica è di essere intermittente con gruppi di eclissi di 2. Questo significa che la luce si accende e si spegne in sequenza, formando gruppi di due eclissi ogni volta. Nel contesto dei segnalamenti marittimi, il termine "intermittente" indica che la sorgente luminosa si accende e spegne in modo regolare. "Eclissi" in questo contesto si riferisce ai periodi in cui la luce è spenta, quindi un segnalamento luminoso intermittente a gruppi di eclissi di 2 avrà una sequenza in cui la luce si accende e si spegne due volte prima di ripetere il ciclo. Questo tipo di segnalazione è essenziale per la navigazione marittima poiché permette ai naviganti di riconoscere e identificare con precisione specifici punti di riferimento, facendoli distinguere da altri segnalamenti luminosi che potrebbero avere caratteristiche diverse come periodi di accensione o spegnimento più lunghi o raggruppamenti diversi.',
   },
   {
     id: 736,
-    question: 'Come si può definire un "riflettore radar "?',
+    question: 'Come si può definire un "riflettore radar"?',
     answer: 2,
     choiches: [
-      "un dispositivo radar attivo, sistemato sulla terra ferma, che fornisce esclusivamente il valore del rilevamento sotto l'azione degli impulsi radar\nricevuti.",
-      'un dispositivo radar attivo sistemato sulla terra ferma, che emette un apposito codice di identificazione.',
+      'una luce bianca che identifica una stazione radar costiera.',
+      'un dispositivo radar situato esclusivamente in mare.',
       'un dispositivo, che può essere sistemato anche sui segnalamenti, consentendo di riflettere in maniera passiva gli impulsi emessi dai radar.',
     ],
     description:
@@ -8928,8 +8932,8 @@ export const QUIZZES: QuizInterface[] = [
       "Cosa indica la seguente sigla alfanumerica posta in prossimità del faro di Capo Negro dell'Isola di Zannone Fl(3) 10s 37m 12M?",
     answer: 1,
     choiches: [
-      "che emette una luce lampeggiante a gruppi di 10 lampi ogni 3 secondi, la cui struttura ha un'altezza rispetto al livello medio del",
-      "che emette una luce lampeggiante a gruppi di 3 lampi ogni 10 secondi, la cui struttura ha un'altezza rispetto al livello medio del mare di 37 metri, ed è visibile a una portata nominale di 12 miglia nautiche.",
+      "che emette una luce flebile di intensità 3, la cui struttura ha un'altezza rispetto al livello medio del mare di 10 metri, ed è visibile ad una portata nominale di 37,12 miglia nautiche.",
+      "che emette una luce lampeggiante a gruppi di 3 lampi in 10 secondi, la luce ha un'altezza rispetto al livello medio del mare di 37 metri, ed è visibile ad una portata nominale di 12 miglia nautiche.",
       "che emette una luce fissa di 3 secondi, la cui struttura ha un'altezza rispetto al livello medio del mare di 10 metri, ed è visibile ad una portata nominale di 12 miglia nautiche.",
     ],
     description:
@@ -8941,7 +8945,7 @@ export const QUIZZES: QuizInterface[] = [
       'Con riferimento al sistema di segnalamento AISM-IALA, in quali contesti marittimi è utilizzato il segnale di fianco rappresentato?',
     answer: 1,
     choiches: [
-      'è un segnale che indica la zona di mare in\nsicurezza di un canale navigabile.',
+      'è un segnale che indica la zona di mare in sicurezza di un canale navigabile.',
       'è un "segnale speciale" utilizzato per indicare particolari configurazioni o situazioni della costa non riportate sulla carta nautica.',
       'è un il segnale cardinale che indicala zona posta a sud di un pericolo isolato.',
     ],
@@ -8957,11 +8961,11 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'è un riflettore radar utilizzato in caso di nebbia.',
       'è un radio segnalamento marittimo costituto da una "boa con apparato radar- risponditore".',
-      'è un segnale da nebbia costituito da una "boa con campana azionata dalle onde ".',
+      'è un segnale da nebbia costituito da una "boa con campana azionata dalle onde".',
     ],
     image: '/quiz-base-images/image_row_740.png',
     description:
-      'Il simbolo rappresentato indica un radio segnalamento marittimo costituito da una "boa con apparato radar-risponditore". Questo tipo di boa, conosciuta anche come Racon, è fondamentale per la navigazione moderna perché emette un segnale radar in risposta a una trasmissione radar ricevuta da una nave. Una volta che il radar della nave colpisce la boa, il Racon risponde ritrasmettendo un segnale che appare sullo schermo radar della nave, tipicamente sotto forma di un carattere Morse. Questa funzione è particolarmente utile per confermare la posizione della boa e, di conseguenza, per la navigazione sicura, specialmente in condizioni di visibilità limitata come nebbia o pioggia intensa, dove la visibilità visiva è ridotta e l\'uso del radar è cruciale.',
+      'Il simbolo rappresenta una campana, indicata anche dalla scritta «Bell»: è un segnale da nebbia costituito da una boa con campana che suona azionata dal moto ondoso. Il segnale serve a far riconoscere la boa quando la visibilità è ridotta. Un radar-risponditore (Racon) e un riflettore radar si indicano invece con simboli e sigle diversi, come il cerchio magenta e la sigla «Racon» o «Ra refl».',
   },
   {
     id: 740,
@@ -8970,7 +8974,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 15 lampi ogni 9 secondi, ed è visibile a una portata nominale di 5 miglia nautiche.',
-      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette luci scintillanti a gruppi di 9 ogni 15 secondi, ed è visibile a una portata nominale di 5 miglia\nnautiche.',
+      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette luci scintillanti a gruppi di 9 ogni 15 secondi, ed è visibile a una portata nominale di 5 miglia nautiche.',
       'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 15 lampi ogni 5 minuti, ed è visibile a una portata geografica di 9 miglia nautiche.',
     ],
     image: '/quiz-base-images/image_row_741.png',
@@ -8983,7 +8987,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       'un segnale di acque sicure del sistema di segnalamento marittimo AISM-IALA.',
-      'un segnale cardinale del sistema di segnalamento marittimo AISM- IALA.',
+      'un segnale cardinale del sistema di segnalamento marittimo AISM-IALA.',
       'un segnale di pericolo isolato del sistema di segnalamento marittimo AISM-IALA.',
     ],
     image: '/quiz-base-images/image_row_742.png',
@@ -9028,7 +9032,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_745.png',
     description:
-      'La risposta indicata è “boa sferica luminosa”. La spiegazione precedente la descriveva erroneamente come conica; la figura associata mostra il segnale luminoso riportato nel quesito.',
+      'La figura riporta il simbolo cartografico di una boa sferica con luce, con la caratteristica Fl.(5) Y. 20s 3M: luce gialla a gruppi di 5 lampi ogni 20 secondi, portata 3 miglia. La forma del simbolo (semicerchio) indica la boa sferica; le boe coniche e cilindriche hanno simboli diversi.',
   },
   {
     id: 745,
@@ -9226,7 +9230,7 @@ export const QUIZZES: QuizInterface[] = [
       '3 luci bianche fisse verticali, periodo 10 secondi.',
     ],
     description:
-      'L\'abbreviazione "Fl (3) W 10s" si traduce in: "scintillante, gruppi di 3 lampi bianchi, periodo 10 secondi". \n\nEcco il perché:\n1. "Fl" sta per "Flashing", che in italiano significa "scintillante" o "lampo". Questo indica che il faro emette lampi di luce intermittente.\n2. "(3)" indica che i lampi vengono emessi in gruppi di tre. Questo è un codice specifico per il riconoscimento del faro.\n3. "W" sta per "White", cioè bianco. Indica il colore della luce emessa dai lampi.\n4. "10s" indica il periodo totale del gruppo di lampi, in questo caso 10 secondi. Questo significa che dall\'inizio di un gruppo di 3 lampi all\'inizio del successivo passano esattamente 10 secondi.\n\nTutti questi elementi insieme descrivono specificamente il tipo di segnale luminoso che il faro emette, rendendo possibile identificarlo correttamente tra le diverse opzioni.',
+      "«Fl (3) W 10s» indica una luce a lampi (Flashing) in gruppi di 3, di colore bianco (White), con periodo di 10 secondi: cioè 3 lampi bianchi ogni 10 secondi. «Scintillante» corrisponde a un'altra caratteristica, abbreviata Q (Quick), con lampi molto rapidi e frequenti. Le luci fisse si indicano con F e non hanno lampi, quindi la terza opzione è errata.",
   },
   {
     id: 761,
@@ -9317,7 +9321,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "l'assistenza alle attività di pesca.",
-      'una zona speciale per attività particolari (p.e. presenza di cavi o condutture sottomarine, zone riservate al diporto nautico, presenza di stazioni per raccolta\ndi dati oceanografici etc.).',
+      'una zona speciale per attività particolari (p.e. presenza di cavi o condutture sottomarine, zone riservate al diporto nautico, presenza di stazioni per raccolta di dati oceanografici etc.).',
       "l'assistenza alla navigazione.",
     ],
     description:
@@ -9691,7 +9695,7 @@ export const QUIZZES: QuizInterface[] = [
       'di passare a sud del segnale (il pericolo è a nord).',
     ],
     description:
-      "Le boe cardinali sono utilizzate per indicare i quadranti cardinali (nord, est, sud e ovest) in cui è sicuro navigare rispetto a un pericolo. Una boa con miraglio formato da due coni neri uniti per la base è una boa cardinale est, che segnala di passare a est del segnale poiché il pericolo si trova a ovest. I coni con le punte verso l'alto e verso il basso (ossia uniti per la base) sono distintivi della boa cardinale est. La colorazione a strisce nere e gialle conferma ulteriormente l'identificazione visiva, con le strisce nere in posizione intermedia tra le strisce gialle. I segnali visivi e luminosi delle boe cardinali seguono un codice specifico per facilitare una navigazione sicura e coerente in tutte le condizioni di visibilità.",
+      'Il miraglio formato da due coni neri uniti per la base (uno con la punta in alto e uno in basso) identifica il segnale cardinale Est. Il segnale cardinale indica il lato sicuro: bisogna passare a est della boa, perché il pericolo si trova a ovest. La boa cardinale Est è nera con una banda orizzontale gialla. I due coni uniti per la punta indicano invece la cardinale Ovest, mentre i coni con le punte verso il basso indicano la Sud.',
   },
   {
     id: 799,
@@ -9832,7 +9836,7 @@ export const QUIZZES: QuizInterface[] = [
       'pericolo a est: passare a ovest.',
     ],
     description:
-      'Nella segnaletica nautica, le boe cardinali indicano la direzione sicura rispetto a un pericolo tramite segnali luminosi e forme distintive. Una boa cardinale di notte emette segnali luminosi distinti per rappresentare le direzioni nord, est, sud e ovest. \n\nPer comprendere meglio: \n- La boa cardinale nord emette un segnale continuo rapido o ultra rapido.\n- La boa cardinale sud emette sei lampi seguiti da un lampo lungo.\n- La boa cardinale est emette tre lampi.\n- La boa cardinale ovest emette nove lampi.\n\nPoiché il segnale cardinale che emette tre scintillii notturni corrisponde a quello della boa cardinale est, ciò indica un pericolo a est e quindi suggerisce di passare a ovest del pericolo. La distinzione delle luci intermittenti rispecchia il codice internazionale per evitare mancata chiarezza durante la navigazione notturna e garantire così sicurezza marittima.',
+      'Tre scintillii (rapidi o ultrarapidi) di notte identificano il segnale cardinale Est. Le cardinali indicano il lato su cui passare: la cardinale Est è posta a est del pericolo, quindi il pericolo è a ovest e si deve passare a est. La cardinale Nord ha luce scintillante continua, la Sud sei scintillii seguiti da un lampo lungo, la Ovest nove scintillii.',
   },
   {
     id: 810,
@@ -9878,7 +9882,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'La portata nominale di un faro:',
     answer: 0,
     choiches: [
-      'corrisponde alla portata luminosa di una luce riferita ad una atmosfera omogenea in cui la visibilità meteorologica è pari a 10\nmiglia nautiche.',
+      'corrisponde alla portata luminosa di una luce riferita ad una atmosfera omogenea in cui la visibilità meteorologica è pari a 10 miglia nautiche.',
       "dipende dall'altezza del faro.",
       "dipende dall'altezza dell'occhio dell'osservatore.",
     ],
@@ -9952,7 +9956,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       'con luce che mostra contemporaneamente i colori bianco e rosso.',
-      'a luce alternata,  che mostra i colori bianco e rosso in cui la durata della luce bianca è doppia rispetto a quella della luce rossa.',
+      'a luce alternata, che mostra i colori bianco e rosso in cui la durata della luce bianca è doppia rispetto a quella della luce rossa.',
       'a luce alternata, che mostra alternativamente i colori bianco e rosso.',
     ],
     description:
@@ -9972,10 +9976,10 @@ export const QUIZZES: QuizInterface[] = [
   },
   {
     id: 821,
-    question: 'Come si può definire un "riflettore radar "?',
+    question: 'Come si può definire un "riflettore radar"?',
     answer: 2,
     choiches: [
-      "un dispositivo radar attivo, sistemato sulla terra ferma, che fornisce esclusivamente il valore del rilevamento sotto l'azione degli impulsi radar\nricevuti.",
+      "un dispositivo radar attivo, sistemato sulla terra ferma, che fornisce esclusivamente il valore del rilevamento sotto l'azione degli impulsi radar ricevuti.",
       'un dispositivo radar attivo sistemato sulla terra ferma, che emette un apposito codice di identificazione.',
       'un dispositivo, che può essere sistemato anche sui segnalamenti, consentendo di riflettere in maniera passiva gli impulsi emessi dai radar.',
     ],
@@ -10001,9 +10005,9 @@ export const QUIZZES: QuizInterface[] = [
       "Un'unità navale che si trovi a navigare in prossimità del segnalamento marittimo di fianco indicato, quale precauzione dovrebbe adottare?",
     answer: 1,
     choiches: [
-      "passare indifferentemente a est o a ovest della boa, essendo questa un segnale di allineamento per l'accesso a uno schema di separazione\ndel traffico.",
-      'passare ad ovest della boa, essendo questa un segnale cardinale del sistema AISM-IALA.',
-      'passare a est della boa, essendo questa un segnale cardinale del sistema AISM-IALA.',
+      "passare indifferentemente a est o a ovest della boa, essendo questa un segnale di allineamento per l'accesso a uno schema di separazione del traffico.",
+      'passare ad ovest della boa, essendo questa un segnale cardinale del sistema AISM- IALA.',
+      'passare a est della boa, essendo questa un segnale cardinale del sistema AISM- IALA.',
     ],
     image: '/quiz-base-images/image_row_824.png',
     description:
@@ -10021,7 +10025,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_825.png',
     description:
-      'La risposta corretta è che la luce della boa luminosa facente parte dei segnali cardinali del sistema AISM-IALA ha una colorazione gialla intermittente. Nella navigazione, i segnali cardinali del sistema AISM-IALA utilizzano boe luminose con specifiche caratteristiche per garantire la sicurezza in mare, indicare pericoli e segnalare la via sicura. La sigla alfabetica posta sotto la rappresentazione grafica di una boa luminosa indica la caratteristica della luce emessa dalla boa stessa. Le boe cardinali con luci gialle intermittenti sono progettate per essere facilmente riconoscibili dai naviganti e indicare precise direzioni di pericolo in base alla loro posizione cardinal (Nord, Est, Sud, Ovest). Questo sistema di segnalazione, adottato a livello internazionale, standardizza le indicazioni fornite dalle boe luminose per ridurre il rischio di collisioni e garantire una navigazione sicura.',
+      "Le lettere poste sotto il simbolo indicano i colori della struttura dall'alto verso il basso: g.n.g significa giallo-nero-giallo, cioè una boa gialla con una banda nera, tipica della cardinale Ovest. Le caratteristiche della luce sono riportate a parte, nella sigla accanto al simbolo (qui «Sc.(9) 15s»). La lettera «g» sta per giallo e non per grigio, e la sigla non descrive la luce.",
   },
   {
     id: 825,
@@ -10029,7 +10033,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'un segnale di acque sicure del sistema di segnalamento marittimo AISM-IALA.',
-      'un segnale cardinale del sistema di segnalamento marittimo AISM- IALA.',
+      'un segnale cardinale del sistema di segnalamento marittimo AISM-IALA.',
       'un segnale di pericolo isolato del sistema di segnalamento marittimo AISM-IALA.',
     ],
     image: '/quiz-base-images/image_row_826.png',
@@ -10044,7 +10048,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'boa luminosa ad asta indicante un segnale speciale del sistema di segnalamento marittimo AISM-IALA.',
       'boa luminosa ad asta indicante un segnale di acque sicure del sistema di segnalamento marittimo AISM-IALA.',
-      'boa luminosa ad asta indicante un segnale cardinale del sistema di segnalamento marittimo AISM- IALA.',
+      'boa luminosa ad asta indicante un segnale cardinale del sistema di segnalamento marittimo AISM-IALA.',
     ],
     image: '/quiz-base-images/image_row_827.png',
     description:
@@ -10080,9 +10084,9 @@ export const QUIZZES: QuizInterface[] = [
       'Con riferimento alle caratteristiche dei segnalamenti marittimi riportate in una carta nautica, cosa indica la sigla alfanumerica posta lateralmente alla boa luminosa di fianco rappresentata?',
     answer: 1,
     choiches: [
-      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 10 lampi ogni 3 secondi, ed è visibile a una portata\nnominale di 5 miglia nautiche.',
-      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette luci scintillanti a gruppi di 3 ogni 10 secondi, ed è visibile a una\nportata nominale di 5 miglia',
-      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 10 lampi ogni 5 minuti , ed è visibile ad una portata geografica di 3 miglia nautiche.',
+      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 10 lampi ogni 3 secondi, ed è visibile a una portata nominale di 5 miglia nautiche.',
+      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette luci scintillanti a gruppi di 3 ogni 10 secondi, ed è visibile a una portata nominale di 5 miglia nautiche.',
+      'che la boa luminosa, facente parte dei segnali cardinali del sistema AISM-IALA, emette 10 lampi ogni 5 minuti, ed è visibile ad una portata geografica di 3 miglia nautiche.',
     ],
     image: '/quiz-base-images/image_row_830.png',
     description:
@@ -10183,7 +10187,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_837.png',
     description:
-      'Il segnale raffigurato nella figura è noto come "segnale di dritta (zona A)". Questo tipo di segnalazione è utilizzato nelle acque interne e nei canali per guidare la navigazione sicura delle imbarcazioni. Nel sistema di segnalazione marittima IALA (International Association of Lighthouse Authorities), usato nella zona A (che include Europa, Africa ed Asia), i segnali di dritta sono generalmente di colore rosso e portano un cono con punta verso l\'alto. In Italia e negli altri paesi della zona A, questi segnali indicano il lato destro (dritta) del canale quando un\'imbarcazione sta entrando in un porto o navigando in direzione del fiume. Questo sistema di segnalazione aiuta i naviganti a evitare ostacoli e a seguire percorsi sicuri, prevenendo incidenti e collisioni in acque ad alto traffico.',
+      "In zona A (che comprende l'Europa e quindi l'Italia), il segnale di colore rosso con miraglio cilindrico rosso è il segnale laterale di sinistra, da lasciare alla propria sinistra entrando nei porti o nei canali. Il segnale di dritta è verde con miraglio conico a punta in su. Il segnale di pericolo isolato è nero con una o più fasce rosse e due sfere nere sovrapposte come miraglio.",
   },
   {
     id: 837,
@@ -10204,7 +10208,7 @@ export const QUIZZES: QuizInterface[] = [
       'Navigazione fluviale; il segnale rappresentato in figura a fianco indica:',
     answer: 0,
     choiches: [
-      'segnale di chiamata e rimando; dirigersi verso la sponda dove si trova il segnale e abbandonarla immediatamente dopo averla\nraggiunta.',
+      'segnale di chiamata e rimando; dirigersi verso la sponda dove si trova il segnale e abbandonarla immediatamente dopo averla raggiunta.',
       'segnale di chiamata e rimando; dobbiamo proseguire lungo la sponda dove si trova il segnale sino ad avviso successivo.',
       "segnale di chiamata e rimando; l'unità deve dirigersi verso la sponda e fare marcia indietro.",
     ],
@@ -10223,7 +10227,7 @@ export const QUIZZES: QuizInterface[] = [
       'quella che naviga controcorrente.',
     ],
     description:
-      "Nella navigazione fluviale, la precedenza è data all'imbarcazione che naviga controcorrente. Ciò avviene per diversi motivi legati sia alla sicurezza sia alla manovrabilità delle imbarcazioni. Quando un'imbarcazione naviga controcorrente, ha una maggiore capacità di controllo e manovra rispetto a un'imbarcazione che naviga a favore di corrente. La corrente tende a spingere l'imbarcazione che si trova a navigare con la corrente a favore, riducendo la sua capacità di reagire prontamente alle manovre. D'altra parte, chi naviga controcorrente ha una maggiore visibilità e consapevolezza dei propri movimenti, poiché sta affrontando la forza della corrente, il che gli consente di prendere decisioni più accurate e tempestive. Inoltre, navigare controcorrente significa generalmente avanzare più lentamente, aumentando il tempo per le operazioni di cambiamento di rotta o altre manovre di sicurezza. Pertanto, al fine di evitare collisioni e garantire una navigazione sicura, le regole della navigazione fluviale stabiliscono che l'imbarcazione che naviga controcorrente ha la precedenza.",
+      "Nella navigazione fluviale ha la precedenza l'unità che naviga con la corrente a favore, perché, spinta dalla corrente, ha meno capacità di fermarsi e di manovrare. L'unità che risale controcorrente governa meglio e può rallentare o fermarsi più facilmente, quindi è lei a dover dare strada. Le dimensioni dell'unità non sono il criterio previsto.",
   },
   {
     id: 840,
@@ -10317,7 +10321,7 @@ export const QUIZZES: QuizInterface[] = [
       'la cassetta di pronto soccorso.',
     ],
     description:
-      "La navigazione fluviale presenta delle sfide e delle necessità specifiche che differiscono da quelle della navigazione marittima. Tra le dotazioni di bordo necessarie in contesti fluviali, la cassetta di pronto soccorso è fondamentale. Questo è dovuto principalmente al fatto che, indipendentemente dal tipo di navigazione, la cassetta di pronto soccorso è un requisito di sicurezza universale, progettato per fornire assistenza immediata in caso di infortuni o malori. Nei fiumi, dove l'accessibilità ai servizi medici può essere limitata, avere una cassetta di pronto soccorso a bordo può fare la differenza nel gestire emergenze sanitarie. Inoltre, le normative di sicurezza sia nazionali che internazionali, spesso rendono obbligatoria la presenza di tali dispositivi a bordo di qualsiasi unità di navigazione per garantire una risposta immediata a piccoli incidenti o malesseri che potrebbero verificarsi lontano dal supporto sanitario immediato.\n\nLe altre attrezzature menzionate, come il faro anabbagliante orientabile e lo specchietto retrovisore convesso, seppur utili in altre circostanze, non sono considerate indispensabili per garantire la sicurezza e non sono espressamente richieste dalla normativa per la navigazione fluviale. Il faro anabbagliante orientabile è maggiormente rilevante per la navigazione notturna o in condizioni di scarsa visibilità, mentre lo specchietto retrovisore convesso può essere più utile in manovre precise, ma non risponde direttamente a una necessità di pronto soccorso o emergenza sanitaria, che è prioritaria.",
+      'Per la navigazione fluviale tra le dotazioni di bordo è richiesto un faro anabbagliante orientabile, utile per illuminare argini, ostacoli e altre unità durante la navigazione notturna senza abbagliare chi si incrocia. Lo specchietto retrovisore convesso non è una dotazione prevista, e la cassetta di pronto soccorso non è la dotazione specifica richiesta per la navigazione fluviale in questo quesito.',
   },
   {
     id: 847,
@@ -10505,8 +10509,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quando si ha un fronte caldo?',
     answer: 0,
     choiches: [
-      "quando una massa d'aria calda (quindi anche più umida) si avvicina a una relativamente più fredda (e meno umida), scorrendovi\nsopra.",
-      "quando una massa d'aria fredda (quindi meno umida ma più densa) si avvicina e si incunea sotto a una massa relativamente più calda (più umida e più\nleggera), facendola salire.",
+      "quando una massa d'aria calda (quindi anche più umida) si avvicina a una relativamente più fredda (e meno umida), scorrendovi sopra.",
+      "quando una massa d'aria fredda (quindi meno umida ma più densa) si avvicina e si incunea sotto a una massa relativamente più calda (più umida e più leggera), facendola salire.",
       "quando una massa d'aria si interseca con la superficie terrestre.",
     ],
     description:
@@ -10517,7 +10521,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quando un fronte si definisce freddo?',
     answer: 0,
     choiches: [
-      "quando una massa d'aria fredda (quindi meno umida ma più densa) si avvicina e si incunea sotto a una massa relativamente più calda (più umida e più leggera), facendola salire e determinando un raffreddamento della regione",
+      "quando una massa d'aria fredda (quindi meno umida ma più densa) si avvicina e si incunea sotto a una massa relativamente più calda (più umida e più leggera), facendola salire e determinando un raffreddamento della regione in cui transita.",
       "quando una massa d'aria più calda (quindi anche più umida) si avvicina a una relativamente più fredda (e meno umida), scorrendovi sopra.",
       "quando una massa d'aria si interseca con la superficie terrestre.",
     ],
@@ -10529,7 +10533,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Come può definirsi un fronte stazionario?',
     answer: 0,
     choiches: [
-      "un fronte che non presenta alcun movimento, ossia nessuna delle masse d'aria interessate invade sensibilmente la zona\noccupata dall'altra.",
+      "un fronte che non presenta alcun movimento, ossia nessuna delle masse d'aria interessate invade sensibilmente la zona occupata dall'altra.",
       'la sovrapposizione di un fronte caldo e un fronte freddo.',
       'un fronte che presenta un movimento verticale, tale da generare nubi denominate cirri.',
     ],
@@ -10579,7 +10583,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "il valore dell'altezza delle onde di marea rispetto allo zero idrografico (in inglese chart datum).",
       "il valore dell'altezza media delle più alte onde di marea rispetto allo zero idrografico (in inglese chart datum).",
-      "il valore dell'altezza dell'alta marea o della bassa marea rispetto allo zero idrografico (in inglese chart datum ).",
+      "il valore dell'altezza dell'alta marea o della bassa marea rispetto allo zero idrografico (in inglese chart datum).",
     ],
     description:
       "L'altezza della marea si riferisce alla misura del livello del mare durante un evento di marea, sia esso alta marea o bassa marea, confrontato con un punto di riferimento fisico noto come zero idrografico (chart datum). Lo zero idrografico è una data fissa di riferimento al di sotto della quale il livello dell'acqua non scende mai a causa della marea. Esistono vari strumenti e metodi per misurare questa altezza, ma il concetto chiave è che essa tiene conto delle variazioni periodiche del livello del mare causate principalmente dall'attrazione gravitazionale della luna e del sole. Pertanto, l'altezza della marea è espressa rispetto allo zero idrografico per fornire una misura standardizzata che può essere utilizzata per la navigazione e altre attività marittime. Questo consente ai marinai di pianificare le loro attività in base alle previsioni di marea, riducendo il rischio di secche o altre difficoltà legate al livello dell'acqua.",
@@ -10603,7 +10607,7 @@ export const QUIZZES: QuizInterface[] = [
       'Cosa sono gli "avvisi" meteorologici sono messaggi che contengono:',
     answer: 2,
     choiches: [
-      'utili informazioni  afferenti fenomeni di improvvisi innalzamenti di maree sigiziali.',
+      'utili informazioni afferenti fenomeni di improvvisi innalzamenti di maree sigiziali.',
       'utili informazioni afferenti fenomeni di improvvisi cambi di direzione delle correnti marine.',
       'utili informazioni afferenti fenomeni meteorologici pericolosi per la navigazione marittima.',
     ],
@@ -10681,8 +10685,8 @@ export const QUIZZES: QuizInterface[] = [
       "Nell'ambito delle previsioni locali, quali segni premonitori possono indicare la possibile formazione di nebbia?",
     answer: 1,
     choiches: [
-      "movimento di un flusso di aria fredda e secca da una regione oceanica più calda ad una più fredda, presenza di acqua molto più calda rispetto all'aria sovrastante e\npresenza di vento teso.",
-      "movimento di un flusso di aria calda e umida da una regione oceanica più calda a una più fredda, presenza di acqua molto più fredda rispetto all'aria sovrastante e presenza di vento\ndebole.",
+      "movimento di un flusso di aria fredda e secca da una regione oceanica più calda ad una più fredda, presenza di acqua molto più calda rispetto all'aria sovrastante e presenza di vento teso.",
+      "movimento di un flusso di aria calda e umida da una regione oceanica più calda a una più fredda, presenza di acqua molto più fredda rispetto all'aria sovrastante e presenza di vento debole.",
       'oscuramento del cielo durante le ore serali, presenza di aria secca e vento regolare.',
     ],
     description:
@@ -10725,7 +10729,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: ['fronte freddo.', 'fronte stazionario.', 'fronte caldo.'],
     image: '/quiz-base-images/image_row_881.png',
     description:
-      "La figura rappresenta un fronte freddo, che è uno degli elementi fondamentali nel campo della meteorologia marittima. Un fronte freddo si verifica quando una massa di aria fredda, che è più densa e ha un maggior peso specifico, avanza in una zona occupata da una massa di aria più calda e meno densa. La caratteristica principale di questo tipo di fronte è il modo in cui la massa d'aria fredda spinge sotto quella calda, sollevandola rapidamente. Questo sollevamento causa una rapida condensazione del vapore acqueo presente nell'aria calda, portando alla formazione di nubi cumulonembi e a una probabile instabilità atmosferica.\n\nVisivamente, un fronte freddo viene rappresentato con una linea blu con triangoli rivolti nella direzione di movimento del fronte, indicando la direzione in cui l'aria fredda sta avanzando. I segni triangolari sono posti sulla linea frontale per indicare con esattezza la posizione del fronte stesso. \n\nQuesta configurazione meteorologica è associata a un rapido cambiamento delle condizioni atmosferiche, come un improvviso abbassamento della temperatura, aumento del vento, e talvolta forti precipitazioni e temporali. La comprensione e l'identificazione dei fronti freddi sono essenziali per la navigazione in quanto permettono ai marinai di prevedere questi cambiamenti e prepararsi adeguatamente per affrontarli.",
+      "Nella figura la linea porta triangoli da un lato e semicerchi dal lato opposto: è il simbolo del fronte stazionario, in cui né la massa d'aria fredda né quella calda prevalgono e il fronte si sposta poco. Il fronte freddo ha solo triangoli, tutti dallo stesso lato e rivolti verso la direzione di avanzamento. Il fronte caldo ha solo semicerchi, anch'essi dallo stesso lato.",
   },
   {
     id: 881,
@@ -10758,7 +10762,7 @@ export const QUIZZES: QuizInterface[] = [
       'Ponente, Maestrale e Tramontana.',
     ],
     description:
-      "Nel sistema di navigazione e meteorologia marina, la rosa dei venti è uno strumento fondamentale che divide l'orizzonte in 360 gradi, assegnando a ciascun settore un vento predominante. La rosa dei venti è suddivisa in quattro quadranti, ciascuno dei quali comprende 90 gradi e identifica i venti che soffiano da specifiche direzioni geografiche. Il secondo quadrante si trova tra i 90 gradi e i 180 gradi, ovvero copre le direzioni comprese tra Est (90°) e Sud (180°).\n\nLevante, Scirocco e Mezzogiorno sono i venti che soffiano rispettivamente da Est (90°), Sud-Est (135°) e Sud (180°). Levante è il vento che proviene dai 90 gradi, si dice che soffia da Est. Scirocco è un vento caldo che soffia da Sud-Est, ovvero da circa 135 gradi. Mezzogiorno o Ostro è il vento che proviene da Sud, ovvero da 180 gradi. Questi venti sono caratteristici del secondo quadrante della rosa dei venti, quindi la risposta indicata è corretta.",
+      'La rosa dei venti è divisa in quattro quadranti di 90°. Il II quadrante va da Est (90°) a Sud (180°) e comprende Levante (Est), Scirocco (Sud-Est) e Mezzogiorno o Ostro (Sud). Libeccio e Ponente appartengono al III quadrante, Maestrale e Tramontana al IV.',
   },
   {
     id: 884,
@@ -10918,7 +10922,7 @@ export const QUIZZES: QuizInterface[] = [
       'è valido sino alle ore 00:00 UTC di domani.',
     ],
     description:
-      'Secondo la chiave, il Meteomar emesso alle 12:00 UTC è valido fino alle 00:00 UTC del giorno successivo. La spiegazione precedente indicava erroneamente le 12:00 del giorno seguente.',
+      "Il bollettino Meteomar emesso alle 12:00 UTC è valido fino alle 00:00 UTC del giorno successivo, cioè per le 12 ore seguenti. Per le ore successive bisogna consultare l'emissione più recente.",
   },
   {
     id: 899,
@@ -11251,7 +11255,7 @@ export const QUIZZES: QuizInterface[] = [
       'Quali sono i valori minimi e massimi delle scale del vento e del mare?',
     answer: 1,
     choiches: [
-      'vento da 0 a 14, mare da 0 a\n10.',
+      'vento da 0 a 14, mare da 0 a 10.',
       'vento da 0 a 12, mare da 0 a 9.',
       'vento da 1 a 10, mare da 1 a 9.',
     ],
@@ -11372,7 +11376,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il "fetch minimo" è:',
     answer: 0,
     choiches: [
-      'il tratto di mare, privo di ostacoli, sul quale soffia un vento per un certo periodo, oltre il quale tratto di mare le onde raggiungeranno la\nmassima altezza per quel dato vento.',
+      'il tratto di mare, privo di ostacoli, sul quale soffia un vento per un certo periodo, oltre il quale tratto di mare le onde raggiungeranno la massima altezza per quel dato vento.',
       'una condizione del mare caratterizzata da onde corte e ripide.',
       'un vento caldo e secco discendente da una catena montuosa.',
     ],
@@ -11512,7 +11516,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il vento è a raffiche quando:',
     answer: 0,
     choiches: [
-      'la direzione media rimane costante mentre la velocità media presenta improvvisi picchi con valori di almeno 10 nodi oltre la media e di durata\ninferiore al minuto.',
+      'la direzione media rimane costante mentre la velocità media presenta improvvisi picchi con valori di almeno 10 nodi oltre la media e di durata inferiore al minuto.',
       'quando la direzione media muta continuamente mentre la velocità media rimane costante per un certo periodo di tempo.',
       'quando direzione e velocità medie non variano, come accade nel corso di temporali.',
     ],
@@ -11596,7 +11600,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Cosa si intende per "mare vivo"?',
     answer: 1,
     choiches: [
-      "quando l'onda proviene per propagazione da una zona lontana, rispetto all'osservatore, dove agisce un vento che lo sta\ngenerando.",
+      "quando l'onda proviene per propagazione da una zona lontana, rispetto all'osservatore, dove agisce un vento che lo sta generando.",
       "è generato da un vento che agisce sul posto dove si trova l'osservatore.",
       'è una zona ricca di pesce.',
     ],
@@ -11665,7 +11669,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quali sono gli effetti di un fronte caldo?',
     answer: 1,
     choiches: [
-      'il rapido sollevamento dell’aria calda genera nubi di tipo cumulonembo generando fenomeni meteorologici  anche violenti come rovesci,\ntemporali e vento forte.',
+      'il rapido sollevamento dell’aria calda genera nubi di tipo cumulonembo generando fenomeni meteorologici anche violenti come rovesci, temporali e vento forte.',
       "l'aria calda, raffreddandosi, causa piogge leggere al passaggio del fronte.",
       'nebbia da irraggiamento.',
     ],
@@ -11677,7 +11681,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quali sono gli effetti di un fronte freddo?',
     answer: 0,
     choiches: [
-      'il rapido sollevamento dell’aria calda genera nubi di tipo cumulonembo, generando fenomeni meteorologici  anche violenti come rovesci,\ntemporali e vento forte.',
+      'il rapido sollevamento dell’aria calda genera nubi di tipo cumulonembo, generando fenomeni meteorologici anche violenti come rovesci, temporali e vento forte.',
       "l'aria calda, raffreddandosi, causa piogge leggere al passaggio del fronte.",
       'nebbia da irraggiamento.',
     ],
@@ -11690,7 +11694,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'nessuna.',
-      'entrambe riducono la visibilità, ma si ha la nebbia quando la visibilità  viene ridotta a valori inferiori a 1 km.',
+      'entrambe riducono la visibilità, ma si ha la nebbia quando la visibilità viene ridotta a valori inferiori a 1 km.',
       'entrambe riducono la visibilità, ma si ha la foschia quando la visibilità viene ridotta a valori inferiori a 1 km.',
     ],
     description:
@@ -11837,7 +11841,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "è l'unità di misura angolare, pari alla 360^ parte di un angolo giro; si divide in 60' (minuti d'arco) ed ogni primo in 60\" (secondi d'arco).",
       "è l'unità di misura angolare, pari alla 60^ parte di un angolo giro; si divide in 100' (minuti d'arco) ed ogni primo in 60\" (secondi d'arco).",
-      "è l'unità di misura angolare, pari alla 100^ parte di un angolo giro; si divide in 100' (minuti d'arco) ed  ogni primo in 100\" (secondi d'arco).",
+      "è l'unità di misura angolare, pari alla 100^ parte di un angolo giro; si divide in 100' (minuti d'arco) ed ogni primo in 100\" (secondi d'arco).",
     ],
     description:
       "Il grado è l'unità di misura angolare e rappresenta la 360esima parte di un angolo giro. Un angolo giro è un angolo completo di 360 gradi, il che significa che un grado corrisponde a dividere questo angolo completo in 360 parti uguali. Ogni grado è ulteriormente suddiviso in 60 minuti d'arco (indicati con il simbolo '), e ogni minuto d'arco è a sua volta suddiviso in 60 secondi d'arco (indicati con il simbolo \"). Questa suddivisione deriva dall'antica tradizione babilonese, che utilizzava un sistema sessagesimale (di base 60). Pertanto, la corretta unità di misura angolare comprende gradi, minuti e secondi d'arco in questa specifica suddivisione.",
@@ -11845,7 +11849,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 978,
     question:
-      "L'arco di parallelo compreso tra il meridiano fondamentale ed il meridiano passante per il punto esprime:",
+      "L'arco di equatore compreso tra il meridiano fondamentale ed il meridiano passante per il punto esprime:",
     answer: 1,
     choiches: [
       "l'arco di meridiano inferiore a 90 gradi compreso fra i due punti.",
@@ -11963,7 +11967,7 @@ export const QUIZZES: QuizInterface[] = [
   },
   {
     id: 988,
-    question: 'Usualmente, la lettera greca “λ ” (lambda) è utilizzata:',
+    question: 'Usualmente, la lettera greca “λ” (lambda) è utilizzata:',
     answer: 1,
     choiches: [
       'per indicare la latitudine.',
@@ -11995,7 +11999,7 @@ export const QUIZZES: QuizInterface[] = [
   },
   {
     id: 991,
-    question: 'Usualmente, la lettera greca “ϕ ”  (fi) è utilizzata:',
+    question: 'Usualmente, la lettera greca “ϕ” (fi) è utilizzata:',
     answer: 0,
     choiches: [
       'per indicare la latitudine.',
@@ -12137,9 +12141,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Per convenzione si dice che i paralleli sono:',
     answer: 2,
     choiches: [
-      '181',
+      '181.',
       'tanti quanti sono i meridiani.',
-      "180, di cui 90 contati di grado in grado dall'equatore (zero gradi) al polo Nord e altrettanti 90 contati di grado in grado dall'equatore (zero gradi) al polo Sud, però possiamo\ntracciarne infiniti.",
+      "180, di cui 90 contati di grado in grado dall'equatore (zero gradi) al polo Nord e altrettanti 90 contati di grado in grado dall'equatore (zero gradi) al polo Sud, però possiamo tracciarne infiniti.",
     ],
     description:
       "I paralleli sono definiti come circoli immaginari che corrono parallelamente all'equatore. L'equatore stesso è considerato il parallelo a 0 gradi di latitudine, e la latitudine aumenta fino a 90 gradi ai Poli Nord e Sud. Quindi, convenzionalmente, si contano 180 paralleli: 90 dall'equatore al Polo Nord e altri 90 dall'equatore al Polo Sud. Tuttavia, in teoria, è possibile tracciare infiniti paralleli poiché frazionare l'angolo in unità infinitesimali è sempre possibile, ma per scopi pratici e per navigazione, si utilizzano specifici paralleli in base ai gradi interi. Questa convenzione permette di standardizzare le mappe e le coordinate geografiche necessarie per la navigazione e altri calcoli geodetici.",
@@ -12149,9 +12153,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Per convenzione si dice che i meridiani sono:',
     answer: 2,
     choiches: [
-      '361',
+      '361.',
       'tanti quanti sono i paralleli.',
-      '360, di cui 180 contati di grado in grado a partire dal meridiano di Greenwich verso Est ed altrettanti 180 contati di grado in grado a partire dal meridiano di Greenwich verso Ovest, però possiamo\ntracciarne infiniti.',
+      '360, di cui 180 contati di grado in grado a partire dal meridiano di Greenwich verso Est ed altrettanti 180 contati di grado in grado a partire dal meridiano di Greenwich verso Ovest, però possiamo tracciarne infiniti.',
     ],
     description:
       'I meridiani sono le semicirconferenze immaginarie che connettono i poli Nord e Sud e vengono misurati a partire dal primo meridiano, il meridiano di Greenwich, situato a 0 gradi di longitudine. Per la convenzione della geodetica globale, ci sono 360 meridiani, ognuno rappresentando un grado di longitudine. Si contano 180 meridiani verso Est e 180 verso Ovest a partire dal meridiano di Greenwich. Tuttavia, in una concezione matematica e teorica, è possibile tracciare infinite linee che connettono i poli, ciò nonostante, per praticità e standardizzazione, si utilizzano i 360 meridiani ben definiti. Questo sistema è necessario per facilitare la navigazione, la cartografia e la localizzazione precisa su mappa terrestre.',
@@ -12241,10 +12245,10 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'ai mari ed alle coste nazionali italiane.',
       'a tutti i mari del mondo.',
-      "ai mari ed alle coste nazionali italiane nonché a quelle del Mar Mediterraneo, del Mar d'Azov e del Mar Nero.",
+      'ai mari ed alle coste nazionali italiane nonché a quelle del Mar Mediterraneo.',
     ],
     description:
-      "Le carte e pubblicazioni nautiche edite dall'Istituto Idrografico della Marina Militare (I.I.M.M.) coprono non solo i mari e le coste nazionali italiane, ma anche quelle delle aree marittime del Mar Mediterraneo, del Mar d'Azov e del Mar Nero. Questo avviene perché l'I.I.M.M. produce documentazione a supporto della navigazione non limitata esclusivamente al territorio nazionale, ma estesa a zone marittime di rilevanza strategica e storica per l'Italia e la sua attività marina. Il Mar Mediterraneo è particolarmente importante per l'Italia data la sua posizione geografica e l'alto traffico marittimo. Il Mar d'Azov e il Mar Nero sono inclusi per completare la copertura delle aree di interesse storico e operativo per la Marina Militare Italiana. Queste carte e pubblicazioni sono necessarie per supportare la sicurezza della navigazione, fornendo informazioni dettagliate su coste, fondali, correnti, e ostacoli alla navigazione.",
+      "L'Istituto Idrografico della Marina Militare (I.I.M.M.) pubblica carte e documenti nautici relativi ai mari e alle coste nazionali italiane e a quelle del Mar Mediterraneo. Non copre tutti i mari del mondo.",
   },
   {
     id: 1013,
@@ -12306,7 +12310,7 @@ export const QUIZZES: QuizInterface[] = [
       '1:300.000 e inferiore.',
     ],
     description:
-      "La scala delle carte nautiche generali è 1:300.000 e inferiore. Questa categorizzazione delle carte nautiche è basata sulla scala della mappa, che rappresenta il rapporto tra una distanza sulla carta e la corrispondente distanza reale sulla superficie terrestre. Le carte nautiche generali coprono aree molto ampie, quindi utilizzano scale relativamente piccole (dove il denominatore è grande). Ad esempio, una scala di 1:300.000 significa che un'unità di misura sulla carta rappresenta 300.000 delle stesse unità sul terreno. Questo tipo di carta viene utilizzato per la navigazione su lunghe distanze e per pianificare rotte su vasta scala, dove non è necessario un elevato livello di dettaglio ma piuttosto una visione d'insieme delle acque e delle coste. Le carte con scale ancora minori, come 1:1.000.000, sono utilizzate per la navigazione oceanica, dove i dettagli locali sono meno rilevanti rispetto alla consapevolezza della posizione su grandi tratti di mare.",
+      "Le carte nautiche generali sono quelle a scala 1:3.000.000 e inferiore: rappresentano zone molto vaste, come interi oceani, con pochi dettagli e servono alla pianificazione delle grandi traversate. Le scale 1:300.000 e 1:100.000 sono più grandi e appartengono a carte più dettagliate, usate per la navigazione costiera e per l'atterraggio, non alle carte generali.",
   },
   {
     id: 1018,
@@ -12314,7 +12318,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'carte utilizzate dal navigante durante la navigazione svolta nei bacini portuali.',
-      "carte utilizzate dal navigante principalmente durante la fase prossima all'atterraggio e che rappresentano in modo particolarmente dettagliato\nelementi afferenti le batimetriche",
+      "carte utilizzate dal navigante principalmente durante la fase prossima all'atterraggio e che rappresentano in modo particolarmente dettagliato elementi afferenti le batimetriche ed il segnalamento marittimo.",
       'carte utilizzate dalle Stazioni Radio Costiere.',
     ],
     description:
@@ -12658,7 +12662,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'non annulla la precedente edizione.',
-      "è l'edizione di una rappresentazione già esistente che contiene modifiche essenziali per la sicurezza della navigazione ovvero qualunque altra modifica non apportabile mediante aggiornamento tramite Avvisi ai",
+      "è l'edizione di una rappresentazione già esistente che contiene modifiche essenziali per la sicurezza della navigazione ovvero qualunque altra modifica non apportabile mediante aggiornamento tramite Avvisi ai Naviganti (AA.NN.).",
       'è una carta a copertura di una zona mai rappresentata.',
     ],
     description:
@@ -12670,7 +12674,7 @@ export const QUIZZES: QuizInterface[] = [
       'Come si esegue sulla scala della carta nautica, la misura della distanza?',
     answer: 2,
     choiches: [
-      'si esegue con il compasso aperto pari alla distanza da misurare, ci si muove in orizzontale (lungo un parallelo preso a riferimento) soltanto verso la scala di destra delle\nlatitudini.',
+      'si esegue con il compasso aperto pari alla distanza da misurare, ci si muove in orizzontale (lungo un parallelo preso a riferimento) soltanto verso la scala di destra delle latitudini.',
       'si esegue con il compasso aperto pari alla distanza da misurare, ci si muove in orizzontale (lungo un parallelo preso a riferimento) soltanto verso la scala di sinistra delle latitudini.',
       'si esegue con il compasso aperto pari alla distanza da misurare, ci si muove in orizzontale (lungo un parallelo preso a riferimento) indifferentemente verso la scala di destra o di sinistra delle latitudini.',
     ],
@@ -12728,7 +12732,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1053.png',
     description:
-      'Il simbolo rappresentato nella figura è caratteristico per indicare la presenza di un campanile su una carta nautica. Nella simbologia delle carte nautiche, un segno grafico di questo tipo viene utilizzato per contrassegnare una struttura alta e ben visibile, come un campanile. I campanili sono punti di riferimento molto utili per la navigazione costiera perché sono generalmente visibili da lunga distanza, il che li rende ottimi per determinare la posizione esatta della nave rispetto alla costa. Questo è particolarmente utile per la navigazione a vista quando non si dispone di strumenti elettronici, ma è utile anche come controllo incrociato delle informazioni di navigazione elettronica. Differisce da altri simboli che potrebbero indicare pericoli come scogli affioranti, i quali solitamente sono rappresentati con simboli diversi e più evidenti per avvisare immediatamente il navigante del pericolo alla navigazione.',
+      "Il simbolo a croce con quattro punti negli angoli indica sulla carta nautica uno scoglio affiorante, cioè una roccia che emerge o si trova a pelo d'acqua e costituisce un pericolo per la navigazione. Un punto cospicuo è indicato con la sigla della sua natura o con un simbolo di riferimento, mentre il campanile ha un simbolo proprio a forma di croce su un cerchio.",
   },
   {
     id: 1053,
@@ -12782,7 +12786,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1057.png',
     description:
-      "Il simbolo raffigurato indica un'area in cui è probabile che l'ancora s'incastri sul fondo. Questo avvertimento è essenziale per evitare situazioni in cui l'ancora diventa difficile da recuperare, potenzialmente danneggiando sia l'ancora stessa che il fondo marino. Inoltre, l'incastro dell'ancora può causare problemi di sicurezza e manovrabilità della nave. Questo è particolarmente rilevante in aree con fondali rocciosi o corallini, dove è più comune che un'ancora rimanga bloccata tra rocce o altre strutture sottomarine. L'avviso permette ai naviganti di prendere precauzioni, come scegliere un ancoraggio alternativo o utilizzare tecniche specifiche per ridurre il rischio di incastro.",
+      "Il simbolo dell'ancora con una sola marra indica sulle carte nautiche un'area in cui è possibile l'ancoraggio di piccole navi o imbarcazioni. Il simbolo non riguarda il tipo di ancora da usare. Le zone in cui l'ancora rischia di incastrarsi sul fondo (fondale sporco) si indicano con un simbolo diverso, ad esempio la sigla «Foul» o un'ancora barrata.",
   },
   {
     id: 1057,
@@ -12823,7 +12827,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'carte utilizzate nella navigazione fra isole distanti tra loro per non più di 12 miglia nautiche.',
       'carte utilizzate per la navigazione tra stati costieri confinanti.',
-      "carte aventi una scala superiore rispetto a quella delle carte costiere, realizzate per rappresentare in modo più dettagliato particolari  zone di interesse  come l'accesso ai\nporti e zone relative a stretti e",
+      "carte aventi una scala superiore rispetto a quella delle carte costiere, realizzate per rappresentare in modo più dettagliato particolari zone di interesse come l'accesso ai porti e zone relative a stretti e passaggi.",
     ],
     description:
       "Le carte dei litorali sono progettate per rappresentare in modo estremamente dettagliato particolari aree di interesse come l'accesso ai porti e le zone relative a stretti e passaggi. Queste carte nautiche sono specificamente realizzate con una scala superiore rispetto alle carte costiere per permettere una navigazione precisa in aree complicate e congestionate. La maggiore risoluzione consente ai navigatori di identificare con esattezza i dettagli importanti come secche, scogli e infrastrutture portuali, fornendo informazioni essenziali per evitare pericoli e garantire manovre sicure in spazi ristretti.",
@@ -12865,7 +12869,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1064.png',
     description:
-      "Il simbolo rappresentato in figura è standardizzato dall'Organizzazione Marittima Internazionale (IMO) e dai regolamenti locali di navigazione per indicare specifici pericoli e oggetti rilevanti per la sicurezza della navigazione. La presenza di una boa di ormeggio è segnalata da una specifica boa di colore giallo, spesso accompagnata da un simbolo che rappresenta un anello. Questo simbolo è per facilitare l'ormeggio delle imbarcazioni in aree designate, evitando di danneggiare i fondali marini o di occupare zone di traffico intenso. La corretta interpretazione dei segnali nautici è essenziale per evitare collisioni, arenamenti e altri incidenti marittimi, garantendo una navigazione sicura e responsabile.",
+      'Il simbolo raffigura la sagoma di uno scafo inclinato che sporge da una linea con un piccolo cerchio: sulla carta nautica indica un relitto in parte emergente, di cui una porzione dello scafo o delle sovrastrutture è visibile sopra il livello del mare. Non rappresenta una boa di ormeggio, che ha un simbolo a forma di boa, né un relitto appoppato, espressione che non corrisponde a una categoria cartografica.',
   },
   {
     id: 1064,
@@ -12878,7 +12882,7 @@ export const QUIZZES: QuizInterface[] = [
     ],
     image: '/quiz-base-images/image_row_1065.png',
     description:
-      "Il simbolo mostrato, che consiste di una singola linea con delle crocette sopra, rappresenta un cavo elettrico sottomarino. Questo simbolo è utilizzato nelle carte nautiche per avvisare i naviganti della presenza di cavidotti sul fondale marino, che possono costituire un pericolo per l'ancoraggio o altre operazioni subacquee. La corretta identificazione dei simboli sulle carte è cruciale per evitare danni ai cavi stessi e per garantire la sicurezza della navigazione, prevenendo problemi di corrente elettrica causati da danni ai cavi sottomarini. Rispetto agli altri tipi di condotte o cavi su carta nautica, i cavi telefonici sottomarini e altre condotte sottomarine hanno rappresentazioni differenti, specificamente progettate per evitare confusione e garantire l'accurata interpretazione dei dati.",
+      'Il simbolo, una linea magenta interrotta da pallini, indica sulle carte nautiche una condotta sottomarina non specificata. I cavi sottomarini, sia elettrici sia telefonici, sono rappresentati invece da una linea magenta ondulata, con eventuali indicazioni del tipo di cavo. Anche in presenza di condotte occorre evitare di ancorare o pescare a strascico nella zona.',
   },
   {
     id: 1065,
@@ -12920,10 +12924,10 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1068,
     question:
-      'Per quale finalità è stata creata la funzione MOB (Man Over Board ) sui dispositivi GPS?',
+      'Per quale finalità è stata creata la funzione MOB (Man Over Board) sui dispositivi GPS?',
     answer: 0,
     choiches: [
-      'conoscere in ogni istante la distanza rispetto al punto in cui è caduto un uomo in mare e determinare la relativa rotta necessaria per tentarne il\nrecupero.',
+      'conoscere in ogni istante la distanza rispetto al punto in cui è caduto un uomo in mare e determinare la relativa rotta necessaria per tentarne il recupero.',
       "la funzione MOB, attivata manualmente quando l'uomo cade in mare, emette onde magnetiche a bassa frequenza.",
       "attivare automaticamente un sistema di localizzazione radiogoniometrico per determinare il rilevamento rispetto alla posizione dell'uomo caduto in mare.",
     ],
@@ -12935,8 +12939,8 @@ export const QUIZZES: QuizInterface[] = [
     question: 'In cosa consiste il sistema GPS?',
     answer: 1,
     choiches: [
-      'è un trasmettitore in grado di determinare il proprio rilevamento vero rispetto a un complesso di stazioni riceventi, poste in prossimità\ndei poli.',
-      'è un ricevitore in grado di determinare la propria distanza rispetto a ciascuno dei satelliti che costituiscono la relativa rete orbitante, e quindi il punto nave,\ncon un esiguo margine di errore.',
+      'è un trasmettitore in grado di determinare il proprio rilevamento vero rispetto a un complesso di stazioni riceventi, poste in prossimità dei poli.',
+      'è un ricevitore in grado di determinare la propria distanza rispetto a ciascuno dei satelliti che costituiscono la relativa rete orbitante, e quindi il punto nave, con un esiguo margine di errore.',
       'è un trasmettitore in grado di determinare il proprio rilevamento geosatellitare inerziale rispetto a un complesso di stazioni gravitazionali.',
     ],
     description:
@@ -12947,9 +12951,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quali sono le principali informazioni fornite dal sistema GPS?',
     answer: 2,
     choiches: [
-      'altitudine e parallasse, distanza e rotta necessarie per raggiungere un waypoint, prora vera e velocità propulsiva e ora stimata del\npunto di partenza.',
+      'altitudine e parallasse, distanza e rotta necessarie per raggiungere un waypoint, prora vera e velocità propulsiva e ora stimata del punto di partenza.',
       'latitudine e longitudine, direzione ed intensità del vento e della corrente e altezza media delle onde del mare.',
-      'Latitudine e longitudine, distanza e rotta necessarie per raggiungere un waypoint, velocità e rotta rispetto al fondo marino (Ve e Rv) e ora stimata di arrivo al punto di\ndestinazione.',
+      'Latitudine e longitudine, distanza e rotta necessarie per raggiungere un waypoint, velocità e rotta rispetto al fondo marino (Ve e Rv) e ora stimata di arrivo al punto di destinazione.',
     ],
     description:
       "Il GPS (Global Positioning System) è un sistema di navigazione satellitare che fornisce informazioni precise sulla posizione e sulla navigazione. Le principali informazioni fornite dal GPS includono:\n\n1. **Latitudine e Longitudine**: Questi sono i dati di base che determinano la posizione esatta su un punto della superficie terrestre, con latitudine che indica la posizione nord-sud e longitudine la posizione est-ovest.\n\n2. **Distanza e Rotta Necessarie per Raggiungere un Waypoint**: Un waypoint è un punto di riferimento o destinazione sulla rotta di navigazione. Il GPS calcola la distanza attuale e la rotta (direzione) necessaria per raggiungere questo punto di riferimento, facilitando la pianificazione e l'esecuzione del viaggio.\n\n3. **Velocità e Rotta Rispetto al Fondo Marino (Ve e Rv)**: La velocità (Ve) riguarda la velocità effettiva della barca rispetto al fondo del mare, non solo attraverso l’acqua, considerando anche fattori come corrente e marea. La rotta rispetto al fondo (Rv) dà la direzione effettiva di avanzamento rispetto al fondo marino, fondamentale per la navigazione accurata.\n\n4. **Ora Stimata di Arrivo (ETA - Estimated Time of Arrival)**: Questo parametro è calcolato sulla base della velocità attuale e della distanza rimanente al punto di destinazione. Il GPS fornisce costantemente aggiornamenti sull’ETA, permettendo una gestione migliore del viaggio e delle risorse.\n\nQueste informazioni combinate offrono una visione completa e dettagliata essenziale per una navigazione sicura e precisa, confermando perché la risposta scelta è quella corretta.",
@@ -12959,9 +12963,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Quale tra queste affermazioni è corretta?',
     answer: 1,
     choiches: [
-      "le unità da diporto con lunghezza superiore a 15 metri devono essere dotate sia di apparati GPS fissi, alimentati dall'impianto elettrico di bordo, nonché di apparati GPS  portatili, alimentati da batterie",
+      "le unità da diporto con lunghezza superiore a 15 metri devono essere dotate sia di apparati GPS fissi, alimentati dall'impianto elettrico di bordo, nonché di apparati GPS portatili, alimentati da batterie alcaline.",
       "le unità da diporto possono essere dotate sia di apparati GPS fissi, alimentati dall'impianto elettrico di bordo, nonché di apparati GPS portatili, alimentati da batterie alcaline.",
-      "le unità  da diporto in navigazione, effettuata ad una distanza dalla costa superiore a 12 miglia nautiche, devono essere dotate sia di apparati GPS fissi, alimentati dall'impianto elettrico di bordo, nonché di apparati GPS portatili, alimentati da batterie nichel-",
+      "le unità da diporto in navigazione, effettuata ad una distanza dalla costa superiore a 12 miglia nautiche, devono essere dotate sia di apparati GPS fissi, alimentati dall'impianto elettrico di bordo, nonché di apparati GPS portatili, alimentati da batterie nichel- cadmio.",
     ],
     description:
       "Le unità da diporto possono essere dotate di apparati GPS sia fissi che portatili, ma non è obbligatorio. La dotazione degli apparati GPS non è regolamentata in maniera stringente da misure specifiche relative alla lunghezza dell'imbarcazione, né vi sono requisiti obbligatori per i tipi di batteria utilizzati nei dispositivi portatili. I GPS fissi e portatili migliorano la sicurezza e l'accuratezza della navigazione, ma la scelta di quali tipi e quanti apparati montare è a discrezione dell'armatore, salvo disposizioni specifiche per alcuni tipi di navigazione o in certi contesti operativi.",
@@ -12996,7 +13000,7 @@ export const QUIZZES: QuizInterface[] = [
       'nella navigazione oltre le 12 miglia.',
     ],
     description:
-      "La chiave indica l’obbligo del GPS per la navigazione oltre 12 miglia. La spiegazione precedente, che lo definiva sempre facoltativo, era errata; le dotazioni dipendono dalla categoria di navigazione prevista dalla tabella vigente.",
+      'Secondo la tabella delle dotazioni di sicurezza, il GPS (o un altro sistema di posizionamento satellitare) è obbligatorio per la navigazione oltre le 12 miglia dalla costa. Entro tale distanza è consigliato ma non obbligatorio.',
   },
   {
     id: 1075,
@@ -13029,7 +13033,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'la funzione del GPS che traccia il punto di caduta dell’uomo a mare e il rilevamento per tornarci.',
-      'la funzione del GPS  che avvisa della navigazione in acque poco profonde.',
+      'la funzione del GPS che avvisa della navigazione in acque poco profonde.',
       'la funzione del GPS per allertare la Capitaneria di porto.',
     ],
     description:
@@ -13042,7 +13046,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'effettua sempre automaticamente il calcolo della rotta tenendo conto di ostacoli, pericoli e morfologia della costa.',
       'legge solamente gli ostacoli.',
-      'se non di ultimissima generazione, non tiene conto di ostacoli, pericoli e morfologia della costa, è quindi necessario impostare delle rotte spezzate; comunque, anche in caso di rotta automatica, l’esito va\ncomunque sempre verificato.',
+      'se non di ultimissima generazione, non tiene conto di ostacoli, pericoli e morfologia della costa, è quindi necessario impostare delle rotte spezzate; comunque, anche in caso di rotta automatica, l’esito va comunque sempre verificato.',
     ],
     description:
       "I GPS tradizionali per la navigazione marittima calcolano la rotta per il WAY-POINT impostato basandosi principalmente sulla posizione geografica e non tengono conto automaticamente di ostacoli, pericoli e morfologia della costa. Questo significa che, a meno che il dispositivo non sia di ultimissima generazione e dotato di funzionalità avanzate per la rilevazione dei suddetti ostacoli, è necessario che il navigatore verifichi manualmente la rotta proposta e, se necessario, imposti delle rotte spezzate per evitare pericoli. La sicurezza della navigazione richiede sempre una verifica umana dell'esito del calcolo automatico, poiché anche i sistemi più avanzati possono commettere errori o non rilevare alcuni pericoli specifici.",
@@ -13054,7 +13058,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'navigazione stimata.',
       'navigazione costiera.',
-      'navigazione per WAY-POINT.',
+      'navigazione per WAY- POINT.',
     ],
     description:
       "Il G.P.S. (Global Positioning System) è un sistema di navigazione satellitare che consente di determinare la posizione geografica di un oggetto sulla Terra con estrema precisione. La navigazione per WAY-POINT si riferisce all'uso di specifici punti di riferimento (detti waypoints) lungo una rotta. Questi punti vengono pre-programmati nel dispositivo GPS e l'unità guida l'utente da un waypoint all'altro, calcolando continuamente la posizione attuale e dando indicazioni su come correggere la rotta per raggiungere il prossimo waypoint. Questo tipo di navigazione è molto efficiente in mare aperto, dove i riferimenti visivi sono scarsi. La navigazione stimata, invece, si basa su dati di velocità, tempo e direzione del moto, mentre la navigazione costiera utilizza punti di riferimento visibili sulla costa. Pertanto, la navigazione effettuata con il GPS è chiamata navigazione per WAY-POINT.",
@@ -13064,7 +13068,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il GPS cartografico indica:',
     answer: 0,
     choiches: [
-      'la propria rotta, il fuori rotta, il tempo stimato di arrivo, il tempo di percorrenza, la distanza, lo scarto in gradi rispetto al luogo impostato come arrivo, la data e l’ora, la velocità, ed infine la freccia che mostra in ogni momento la direzione che dovremmo seguire per arrivare a',
+      'la propria rotta, il fuori rotta, il tempo stimato di arrivo, il tempo di percorrenza, la distanza, lo scarto in gradi rispetto al luogo impostato come arrivo, la data e l’ora, la velocità, ed infine la freccia che mostra in ogni momento la direzione che dovremmo seguire per arrivare a destinazione.',
       'solo il punto nave.',
       'la presenza di altre unità in navigazione.',
     ],
@@ -13074,7 +13078,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1081,
     question:
-      "I 360 gradi dell'orizzonte sono divisi in quattro quadranti:  1 NE; 2 SE; 3 SW; 4 NW. La direzione (Rv o Rlv) 157° in quale quadrante si dirige?",
+      "I 360 gradi dell'orizzonte sono divisi in quattro quadranti: 1 NE; 2 SE; 3 SW; 4 NW. La direzione (Rv o Rlv) 157° in quale quadrante si dirige?",
     answer: 1,
     choiches: ['quarto quadrante.', 'secondo quadrante.', 'primo quadrante.'],
     description:
@@ -13157,7 +13161,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'Nord (N), Sud (S), Est (E) e Ovest (W).',
-      'NE (Nord-Est), SE (Sud-Est), SW (Sud-Ovest) e NW (Nord-Ovest).',
+      'NE (Nord-Est), SE (Sud-Est), SW (Sud-Ovest) e NW (Nord- Ovest).',
       '45°, 135°, 225° e 315°.',
     ],
     description:
@@ -13181,7 +13185,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       '90°, 180°, 270° e 360°.',
-      'NE (Nord-Est), SE (Sud-Est), SW (Sud-Ovest) e NW (Nord-Ovest).',
+      'NE (Nord-Est), SE (Sud-Est), SW (Sud-Ovest) e NW (Nord- Ovest).',
       'Nord (N), Sud (S), Est (E) e Ovest (W).',
     ],
     description:
@@ -13192,13 +13196,9 @@ export const QUIZZES: QuizInterface[] = [
     question:
       "Verso quale direzione si orientano gli aghi di una bussola magnetica a bordo dell'unità?",
     answer: 0,
-    choiches: [
-      'Nord bussola (meridiano bussola).',
-      'Nord vero (meridiano geografico).',
-      'Nord magnetico (meridiano magnetico).',
-    ],
+    choiches: ['Nord bussola.', 'Nord vero.', 'Nord magnetico.'],
     description:
-      'La bussola magnetica sfrutta il campo magnetico terrestre per orientarsi. Gli aghi della bussola sono magnetizzati e tendono ad allinearsi con le linee di forza del campo magnetico terrestre. Questo significa che essi puntano verso il nord magnetico, che non coincide con il nord geografico (vero), a causa della declinazione magnetica, che è la differenza angolare tra il meridiano magnetico e il meridiano geografico. La declinazione varia in base alla posizione geografica e può cambiare nel tempo. Pertanto, su una nave, gli aghi della bussola magnetica si orientano verso il nord magnetico.',
+      'Gli aghi di una bussola magnetica installata a bordo si orientano verso il Nord bussola, cioè lungo il meridiano bussola. Questo differisce dal Nord magnetico per la deviazione, causata dai materiali ferrosi e dagli apparati elettrici di bordo, e dal Nord vero per la variazione (declinazione più deviazione).',
   },
   {
     id: 1093,
@@ -13230,7 +13230,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "Cos'è una bussola magnetica di bordo?",
     answer: 0,
     choiches: [
-      'lo strumento di bordo utilizzato per la navigazione stimata, basato sulle proprietà del campo magnetico terrestre, in grado\ndi  orientarsi verso il Nord',
+      'lo strumento di bordo utilizzato per la navigazione stimata, basato sulle proprietà del campo magnetico terrestre, in grado di orientarsi verso il Nord bussola.',
       'lo strumento di bordo utilizzato per la navigazione stimata, basato sulle proprietà del campo magnetico terrestre, in grado di orientarsi verso il Nord vero.',
       'lo strumento di bordo utilizzato per la navigazione stimata, basato sulle proprietà del campo magnetico terrestre, in grado di orientarsi verso il Nord magnetico.',
     ],
@@ -13467,11 +13467,11 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1115,
     question:
-      'Da un punto di vista teorico, in quale particolare caso  la bussola magnetica di bordo si orienta esattamente verso il nord magnetico?',
+      'Da un punto di vista teorico, in quale particolare caso la bussola magnetica di bordo si orienta esattamente verso il nord magnetico?',
     answer: 1,
     choiches: [
       'in nessun caso.',
-      'nel caso a bordo non ci sia alcuna influenza magnetica, come su una barca in legno in cui non sono presenti elementi ferrosi e apparecchiature\nelettriche di qualsiasi genere.',
+      'nel caso a bordo non ci sia alcuna influenza magnetica, come su una barca in legno in cui non sono presenti elementi ferrosi e apparecchiature elettriche di qualsiasi genere.',
       'in nessun caso, in quanto tutti i materiali, prima o poi, risentono del campo magnetico terrestre.',
     ],
     description:
@@ -13616,7 +13616,7 @@ export const QUIZZES: QuizInterface[] = [
       'La "variazione magnetica" della bussola magnetica è uguale alla declinazione magnetica se:',
     answer: 0,
     choiches: [
-      "la bussola predetta è a bordo di un'unità in legno o vetroresina, in assenza di masse ferrose ed apparecchiature elettriche\nnelle vicinanze della stessa.",
+      "la bussola predetta è a bordo di un'unità in legno o vetroresina, in assenza di masse ferrose ed apparecchiature elettriche nelle vicinanze della stessa.",
       'la declinazione magnetica "assorbe" la deviazione magnetica.',
       'il nord vero si orienta verso il nord magnetico.',
     ],
@@ -13638,7 +13638,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 2,
     choiches: [
       "consente di mantenere la linea di fede parallela all'asse longitudinale dell'unità.",
-      'è il  collegamento tra il perno di sospensione e la rosa graduata.',
+      'è il collegamento tra il perno di sospensione e la rosa graduata.',
       'consente di mantenere detta bussola parallela al piano orizzontale.',
     ],
     description:
@@ -13662,7 +13662,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Relativamente alla navigazione stimata, si può affermare che:',
     answer: 0,
     choiches: [
-      'solitamente i problemi di navigazione stimata sono risolti attraverso il metodo grafico, utilizzando le carte nautiche, le squadrette e il\ncompasso.',
+      'solitamente i problemi di navigazione stimata sono risolti attraverso il metodo grafico, utilizzando le carte nautiche, le squadrette e il compasso.',
       "i problemi di navigazione stimata sono risolti solo attraverso l'ausilio del GPS.",
       'solitamente i problemi di navigazione stimata sono risolti attraverso il punto nave astronomico.',
     ],
@@ -13675,7 +13675,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'può essere effettuata per intervalli di tempo non superiori alle sei ore.',
-      "se effettuata per un lungo intervallo temporale può determinare lo spostamento della posizione stimata dell'unità di svariate miglia nautiche rispetto\nalla sua posizione reale.",
+      "se effettuata per un lungo intervallo temporale può determinare lo spostamento della posizione stimata dell'unità di svariate miglia nautiche rispetto alla sua posizione reale.",
       'in presenza di foschia non può essere effettuata per un intervallo di tempo superiore a tre ore.',
     ],
     description:
@@ -13689,7 +13689,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "mantenere l'unità navale lontana da potenziali pericoli sia di natura antropica che di natura astronomica.",
       "mantenere l'unità lontana da potenziali pericoli sia di natura idrografica che di natura meteorologica.",
-      "mantenere l'unità lontana da potenziali pericoli sia di natura radio- elettrica che di natura termo- dinamica.",
+      "mantenere l'unità lontana da potenziali pericoli sia di natura radio-elettrica che di natura termo-dinamica.",
     ],
     description:
       "L'adozione del criterio di sicurezza nell'ambito della pianificazione di una navigazione stimata implica mantenere l'unità navale lontana da potenziali pericoli sia di natura idrografica che di natura meteorologica. La natura idrografica riguarda le caratteristiche fisiche e geografiche del mare e delle acque, come secche, scogli affioranti, bassi fondali e correnti pericolose, che possono rappresentare un rischio per la navigazione. La natura meteorologica comprende le condizioni atmosferiche, come tempeste, venti forti, nebbia e altre condizioni climatiche avverse, che possono influenzare la sicurezza della navigazione. Pianificare il percorso evitando queste potenziali minacce assicura una navigazione più sicura, riducendo il rischio di incidenti e garantendo la protezione dell'equipaggio e del mezzo nautico.",
@@ -13725,9 +13725,9 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Relativamente alla navigazione stimata, si può affermare che:',
     answer: 2,
     choiches: [
-      'la corretta conoscenza e valutazione della distribuzione dei pesi a bordo consentono al navigante di acquisire una velocità superiore a quella prevista dalla casa\ncostruttrice.',
+      'la corretta conoscenza e valutazione della distribuzione dei pesi a bordo consentono al navigante di acquisire una velocità superiore a quella prevista dalla casa costruttrice.',
       'la corretta conoscenza e valutazione della distribuzione dei pesi a bordo consentono al navigante di acquisire una velocità inferiore a quella di crociera.',
-      'la corretta conoscenza e valutazione degli effetti causati dal vento e dalla corrente consentono, di contrastarne le conseguenze, modificando adeguatamente la direzione della prua e della velocità\npropulsiva della propria unità.',
+      'la corretta conoscenza e valutazione degli effetti causati dal vento e dalla corrente consentono, di contrastarne le conseguenze, modificando adeguatamente la direzione della prua e della velocità propulsiva della propria unità.',
     ],
     description:
       "La navigazione stimata è una tecnica utilizzata per determinare la posizione di un'imbarcazione in mare basandosi su calcoli della rotta percorsa, della velocità e del tempo trascorso. Un elemento cruciale di questa tecnica è la valutazione degli effetti ambientali, come il vento e le correnti marine, che possono influenzare significativamente la traiettoria e la velocità dell'imbarcazione.\n\nUna corretta conoscenza di questi effetti consente al navigante di apportare le opportune correzioni alla direzione della prua e alla velocità propulsiva per mantenere la rotta desiderata e raggiungere la destinazione prevista. Senza queste correzioni, l'imbarcazione potrebbe deviare dalla rotta a causa delle forze esercitate dal vento e dalle correnti, aumentando il rischio di disorientamento o ritardi.\n\nContrariamente, la distribuzione dei pesi a bordo, pur essendo importante per stabilità e sicurezza, non ha un impatto diretto sulla tecnica della navigazione stimata, per quanto riguarda la gestione degli effetti del vento e della corrente. Invece, la correzione manuale della rotta e della velocità rappresenta la risposta adeguata alla compensazione degli effetti ambientali, determinando così la direzione e la velocità propulsiva ideali per contrastare tali influenze e mantenere un percorso accurato.",
@@ -13739,7 +13739,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'la navigazione stimata consente al navigante esperto di effettuare delle comunicazioni radio più nitide.',
-      "l'esperienza marinaresca maturata nella condotta della navigazione contribuisce a far sì che il navigante possa conoscere, in ogni istante, la più probabile posizione raggiunta con\nla propria unità navale.",
+      "l'esperienza marinaresca maturata nella condotta della navigazione contribuisce a far sì che il navigante possa conoscere, in ogni istante, la più probabile posizione raggiunta con la propria unità navale.",
       'la navigazione stimata consente al navigante esperto di effettuare dei punti nave costieri più accurati.',
     ],
     description:
@@ -14005,7 +14005,7 @@ export const QUIZZES: QuizInterface[] = [
       'moto proprio, deriva, scarroccio.',
     ],
     description:
-      "Per determinare il punto stimato è necessario avere tutte le informazioni che consentano di calcolare la posizione corrente a partire da una posizione iniziale nota. La rotta vera (Rv) indica la direzione effettiva in cui sta viaggiando l’imbarcazione rispetto al Nord geografico, mentre la velocità effettiva è la velocità reale dell'imbarcazione tenendo conto di tutte le influenze, come il vento e la corrente. La posizione iniziale è il punto di partenza da cui si fa partire il calcolo. Avendo queste tre informazioni, si può stimare la distanza percorsa lungo la rotta specificata e quindi determinare il punto stimato. Senza uno di questi elementi, il calcolo non sarebbe completo o accurato.",
+      'Il punto stimato si ottiene partendo dalla posizione iniziale nota e riportando sulla carta la distanza percorsa lungo la prora vera. La distanza si calcola moltiplicando la velocità propria per il tempo trascorso, quindi servono prora vera, velocità propria, posizione iniziale e tempo trascorso. La rotta vera e la velocità effettiva tengono conto di corrente e vento e servono per il punto stimato corretto, non per quello semplice. Moto proprio, deriva e scarroccio, senza posizione iniziale e tempo, non bastano per trovare un punto.',
   },
   {
     id: 1160,
@@ -14104,7 +14104,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "Il luogo di posizione di egual differenza d'azimuth:",
     answer: 0,
     choiches: [
-      'è quel luogo formato da una circonferenza i cui punti vedono due punti cospicui sulla costa sempre con lo stesso angolo e quindi con la\nstessa differenza di azimuth.',
+      'è quel luogo formato da una circonferenza i cui punti vedono due punti cospicui sulla costa sempre con lo stesso angolo e quindi con la stessa differenza di azimuth.',
       'è quel luogo formato da una circonferenza i cui punti vedono un punto cospicuo sulla costa sempre con lo stesso angolo.',
       'è quel luogo che, per essere attendibile deve essere utilizzato necessariamente con altro luogo di posizione.',
     ],
@@ -14247,7 +14247,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1183,
     question:
-      'Applicata  la  formula  T = S : V (tempo = spazio diviso la velocità), si ricava 4,4. Ciò significa che la navigazione durerà:',
+      'Applicata la formula T = S: V (tempo = spazio diviso la velocità), si ricava 4,4. Ciò significa che la navigazione durerà:',
     answer: 1,
     choiches: [
       '4 ore e 40 minuti.',
@@ -14399,7 +14399,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1199,
     question:
-      'Una nave in navigazione a 7,5 nodi e mezzo effettivi, in 20 minuti percorrerà:',
+      'Una nave in navigazione a 7,5 nodi effettivi, in 20 minuti percorrerà:',
     answer: 0,
     choiches: ['2,50 miglia.', '2,25 miglia.', '2,75 miglia.'],
     description:
@@ -14408,7 +14408,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1200,
     question:
-      'Una nave in navigazione a 12,5 nodi e mezzo effettivi, in 30 minuti percorrerà:',
+      'Una nave in navigazione a 12,5 nodi effettivi, in 30 minuti percorrerà:',
     answer: 2,
     choiches: ['6,50 miglia.', '6,75 miglia.', '6,25 miglia.'],
     description:
@@ -14484,11 +14484,11 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'la navigazione costiera costituisce un tipo di navigazione piuttosto facile considerato il suo sviluppo lungo la fascia costiera.',
-      'la navigazione costiera costituisce un tipo di navigazione impegnativa perché si svolge vicino alla costa, dove sono presenti pericoli e punti cospicui da identificare.',
+      'la navigazione costiera costituisce un tipo di navigazione molto impegnativa, in quanto effettuata in prossimità della costa, ove sono presenti molto spesso punti cospicui sconosciuti, che non risultano facilmente identificabili provenendo dal largo.',
       'la navigazione costiera costituisce un tipo di navigazione molto facile in quanto agevolata dalla presenza di numerosissimi punti cospicui presenti lungo la fascia costiera.',
     ],
     description:
-      'La navigazione costiera richiede attenzione per la vicinanza a pericoli, bassi fondali e traffico, e controlli frequenti della posizione. I punti cospicui aiutano solo se sono noti e riconoscibili. La formulazione della risposta selezionata (“punti cospicui sconosciuti”) è anomala e non va presa alla lettera.',
+      'La navigazione costiera è impegnativa: si svolge vicino alla costa, dove ci sono pericoli e bassi fondali, e richiede di riconoscere i punti cospicui, che arrivando dal largo possono essere sconosciuti e difficili da identificare. Le altre due affermazioni la descrivono invece come facile.',
   },
   {
     id: 1207,
@@ -14496,7 +14496,7 @@ export const QUIZZES: QuizInterface[] = [
       'Avuto riguardo alla navigazione costiera, quale tra queste affermazioni è corretta?',
     answer: 0,
     choiches: [
-      "il punto nave costiero risulta tanto più preciso quanto più affidabili sono gli strumenti utilizzati per la sua determinazione, nonché il metodo impiegato e l'esperienza marinaresca del",
+      "il punto nave costiero risulta tanto più preciso quanto più affidabili sono gli strumenti utilizzati per la sua determinazione, nonché il metodo impiegato e l'esperienza marinaresca del navigante.",
       "navigazione costiera è subordinata alla conoscenza degli elementi del moto dell'unità.",
       "il punto nave ottenuto mediante la navigazione costiera è tanto più preciso quanto più veloce è l'unità navale.",
     ],
@@ -14550,7 +14550,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "il Nord bussola e la congiungente unità-oggetto osservato, contato da 000° a 180° verso dritta o sinistra dell'unità stessa.",
       "il Nord vero e la congiungente unità-oggetto osservato, contato da 000° a 180° verso dritta o sinistra dell'unità stessa.",
-      "l'asse longitudinale dell'unità e la congiungente unità-oggetto osservato, contato da 000° a 180° verso dritta o sinistra dell'unità stessa.",
+      "l'asse longitudinale dell'unità e la congiungente unità- oggetto osservato, contato da 000° a 180° verso dritta o sinistra dell'unità stessa.",
     ],
     description:
       "Il rilevamento polare semicircolare è un sistema di misurazione angolare utilizzato in navigazione per determinare la posizione di un oggetto rispetto all'asse longitudinale di un'imbarcazione. Questo rilevamento considera l'angolo formato tra la direzione di prua della nave (asse longitudinale) e la linea di mira verso l'oggetto osservato. La misurazione da 000° a 180° viene effettuata sia verso la dritta (destra) sia verso la sinistra (babordo) dell'imbarcazione, a seconda della posizione dell'oggetto rispetto alla nave. Tale approccio facilita la navigazione, poiché permette di ottenere un'indicazione chiara e diretta di dove si trova l'oggetto rispetto alla direzione in cui l'imbarcazione sta navigando, eliminando la necessità di riferirsi al nord (bussola o vero) e semplificando il processo di rilevamento e comunicazione della posizione.",
@@ -14596,9 +14596,9 @@ export const QUIZZES: QuizInterface[] = [
       'Avuto riguardo ai luoghi di posizione, cosa si intende per "cerchio capace"?',
     answer: 1,
     choiches: [
-      "è il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, ad intervalli temporali di 10 minuti l'uno dall'altro, misurano la stessa differenza di distanza di due distinti",
+      "è il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, ad intervalli temporali di 10 minuti l'uno dall'altro, misurano la stessa differenza di distanza di due distinti punti cospicui sulla costa.",
       'è il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, nel medesimo istante, misurano la stessa differenza di rilevamento di due distinti punti cospicui sulla costa.',
-      "è il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, ad intervalli temporali di 20 minuti l'uno  dall'altro, misurano la stessa  somma di rilevamento di due distinti punti cospicui sulla costa.",
+      "è il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, ad intervalli temporali di 20 minuti l'uno dall'altro, misurano la stessa somma di rilevamento di due distinti punti cospicui sulla costa.",
     ],
     description:
       "Il \"cerchio capace\" è un importante concetto nella navigazione e nella cartografia nautica, e si riferisce ad una tecnica utilizzata per determinare la posizione di un'imbarcazione rispetto a due punti cospicui o distinti sulla costa.\n\nLa risposta corretta è quella che descrive il cerchio capace come \"il luogo di posizione rappresentato da una circonferenza lungo la quale tutti gli osservatori, nel medesimo istante, misurano la stessa differenza di rilevamento di due distinti punti cospicui sulla costa.\"\n\nQuesta definizione è corretta perché il cerchio capace è basato sulla differenza di rilevamento. Nella pratica, se un osservatore sulla barca misura i rilevamenti di due punti noti sulla costa (ad esempio, due fari) e calcola la differenza angolare tra questi rilevamenti, troverà che questa differenza rimane costante lungo l'intera circonferenza del cerchio capace. Questo accade perché, da qualsiasi punto sulla circonferenza, gli angoli formati tra la posizione attuale dell'osservatore e i due punti cospicui sulla costa rimangono invariati.\n\nLa chiave di questa tecnica sta nel fatto che permette di utilizzare due punti di riferimento fissi per ottenere una determinazione precisa della propria posizione sulla carta nautica. L'osservatore dovrebbe tracciare la differenza di rilevamento misurata sulla mappa e individuare il punto sulla circonferenza del cerchio capace corrispondente a tale differenza. Questa posizione aiuta a confermare o correggere la traiettoria della nave, migliorando la sicurezza e l'accuratezza della navigazione.",
@@ -14669,7 +14669,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: ['315 gradi.', '135 gradi.', '235 gradi.'],
     description:
-      "Quando si dice di essere a Sud-Est di un faro, significa che una persona si trova in una posizione che forma un angolo di 135 gradi rispetto al faro, considerando il Nord come riferimento. In altre parole, se immaginiamo il faro come il centro di un cerchio con il Nord a 0 gradi, il Sud a 180 gradi, l'Est a 90 gradi e l'Ovest a 270 gradi, la direzione di 135 gradi corrisponde al Sud-Est. Pertanto, quando si è a Sud-Est di un punto di riferimento, si può determinare tale posizione tracciando una linea a 135 gradi in senso orario a partire dal Nord.",
+      'Il rilevamento è la direzione in cui vedo il faro dalla mia posizione. Se mi trovo a Sud-Est del faro, il faro si trova a Nord-Ovest rispetto a me, quindi lo rilevo per 315°. 135° è la direzione in cui mi trovo io visto dal faro, cioè il rilevamento opposto, mentre 235° non corrisponde a nessuna delle due direzioni.',
   },
   {
     id: 1222,
@@ -14682,7 +14682,7 @@ export const QUIZZES: QuizInterface[] = [
       'a Sud-Est del faro, distanza 6 miglia.',
     ],
     description:
-      'La locuzione "Rlvm" si riferisce alla rotta vera (Rv) della nave rispetto al faro. Il termine "Rlv Sud-Ovest" indica una rotta con un\'angolazione di 225° rispetto al Nord. Pertanto, essere a "6 miglia sul Rlv Sud-Ovest del Faro della Meloria" significa che la mia posizione sta seguendo una direzione inclinata di 225° dal faro verso l\'esterno. \n\nIn altre parole, immaginando un sistema di coordinate cartesiane dove il Nord è a 0° e si procede in senso orario, il Sud-Ovest (225°) è in direzione di un angolo compreso tra Sud (180°) e Ovest (270°). Questo orientamento implica che mi trovo nella direzione opposta rispetto al faro, non verso di esso. \n\nDi conseguenza, partendo dal Faro della Meloria e muovendomi esattamente nella direzione del Sud-Ovest per 6 miglia, raggiungo una posizione a Nord-Est del punto di partenza (il faro). Questa configurazione è coerente con l\'opzione che indica "a Nord-Est del faro, distanza 6 miglia," in quanto è la collocazione finale dopo aver percorso la rotta indicata.',
+      'Il rilevamento (Rlv) è la direzione in cui io vedo il faro dalla mia posizione. Se vedo il faro della Meloria verso Sud-Ovest, significa che mi trovo dalla parte opposta rispetto al faro, cioè a Nord-Est di esso, a 6 miglia di distanza. Le opzioni Nord-Ovest e Sud-Est non corrispondono alla direzione opposta a Sud-Ovest.',
   },
   {
     id: 1223,
@@ -14801,7 +14801,7 @@ export const QUIZZES: QuizInterface[] = [
       'non vi sono elementi sufficienti per dirlo.',
     ],
     description:
-      'Essere a Sud-Est dello Scoglio Africa implica una relazione direzionale specifica con questo riferimento geografico. Immaginandosi di guardare verso il nord, con la bussola inclinata a 0 gradi in avanti, il Sud-Est corrisponde a un angolo di 135 gradi rispetto al Nord (che è sempre riferimento standard nelle relazioni direzionali). Questo perché il Sud-Est si posiziona esattamente a metà strada tra Sud (180 gradi) ed Est (90 gradi). Pertanto, se ci si trova a Sud-Est di un oggetto e si rileva l\'oggetto, lo si farà con un angolo inverso di 135 gradi rispetto alla direzione di sud-est in cui ci si trova. Quindi, la risposta "135 gradi" è corretta perché riflette l\'azimut della direzione SE (Sud-Est) rispetto al Nord.',
+      'Se mi trovo a Sud-Est dello Scoglio Africa, lo scoglio si trova rispetto a me nella direzione opposta, cioè a Nord-Ovest: lo rilevo quindi per 315°. Il valore di 135° indica la direzione Sud-Est, cioè la mia posizione vista dallo scoglio e non il rilevamento dello scoglio da bordo. Gli elementi sono sufficienti, perché basta invertire la direzione di 180°.',
   },
   {
     id: 1233,
@@ -14863,7 +14863,7 @@ export const QUIZZES: QuizInterface[] = [
       'a Sud-Sud Est del faro.',
     ],
     description:
-      "L'angolo di rilevamento (Rlv) rappresenta la direzione di un oggetto rispetto alla prua di una nave, misurato in gradi da 0 a 360° in senso orario. In campo nautico, un rilevamento di 157,5° significa che l'oggetto in questione si trova verso Sud-Sud Est rispetto alla posizione corrente della nave. Se la nave si trova a 157,5° dal faro, significa che rispetto alla posizione del faro, la nave è localizzata lungo la direzione Sud-Sud Est. Questo perché l'angolo indica la direzione in cui guardare dalla posizione dell'osservatore per vedere il faro. Pertanto, la nave si trova a Nord-Nord Ovest del faro.",
+      'Il rilevamento di 157,5 gradi corrisponde alla direzione Sud-Sud Est ed è la direzione in cui io vedo il faro dalla mia posizione. Se il faro si trova a Sud-Sud Est rispetto a me, io mi trovo nella direzione opposta rispetto al faro: 157,5 + 180 = 337,5 gradi, cioè Nord-Nord Ovest. «A Sud-Sud Est del faro» confonde la direzione del faro con la mia posizione, mentre Ovest-Nord Ovest corrisponde a 292,5 gradi.',
   },
   {
     id: 1239,
@@ -14883,7 +14883,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Un luogo di posizione:',
     answer: 0,
     choiches: [
-      'è un insieme di punti che godono tutti di una determinata proprietà nello stesso istante e che tale proprietà deve essere\nmisurabile.',
+      'è un insieme di punti che godono tutti di una determinata proprietà nello stesso istante e che tale proprietà deve essere misurabile.',
       "è la posizione in cui si trova l'unità in un dato preciso istante.",
       'è un insieme di tutti i riferimenti facilmente individuabili sia sulla carta sia in mare durante la navigazione.',
     ],
@@ -15127,7 +15127,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'dalle azioni combinate dei propulsori-eliche, del vento e della corrente.',
-      'dalla sola azione dei propulsori- eliche.',
+      'dalla sola azione dei propulsori-eliche.',
       'dalle azioni combinate dei propulsori-eliche e del vento.',
     ],
     description:
@@ -15193,7 +15193,7 @@ export const QUIZZES: QuizInterface[] = [
       "è indifferente e non dipende dal tipo di scafo o esposizione dell'opera morta.",
     ],
     description:
-      "La deriva è l'effetto che un corpo in movimento subisce a causa di una corrente che agisce lateralmente rispetto alla sua direzione di avanzamento. Quando uno scafo ha un'alta opera morta, ossia una parte consistente della superficie dello scafo si trova sopra la linea di galleggiamento, questo significa che una maggiore area sarà esposta all'azione del vento e delle onde. Poiché la corrente può influenzare significativamente la parte emersa dello scafo, la deriva sarà maggiore. Un’altra caratteristica correlata è il baricentro dell'attrito che si sposta verso l’alto con una maggiore opera morta, alterando così la resistenza laterale al movimento. Quindi, uno scafo con un'alta opera morta è più soggetto alla deriva.",
+      "La deriva è lo spostamento causato dalla corrente, che trascina l'intera massa d'acqua e con essa qualsiasi unità che vi galleggia: a parità di corrente, l'effetto è lo stesso indipendentemente dal tipo di scafo o da quanto è esposta l'opera morta. Un'opera morta alta aumenta invece lo scarroccio, cioè lo spostamento dovuto al vento, che non va confuso con la deriva. Anche l'immersione dello scafo non cambia la velocità con cui la corrente sposta l'unità.",
   },
   {
     id: 1267,
@@ -15304,7 +15304,7 @@ export const QUIZZES: QuizInterface[] = [
       "l’effetto perturbatore prodotto dal vento sull'opera morta dell'unità.",
     ],
     description:
-      "La deriva è l’effetto perturbatore prodotto dal vento sull'opera morta dell'unità. Questo avviene perché l'opera morta è la parte della nave che si trova sopra la linea di galleggiamento, esposta quindi all'azione del vento. Quando il vento colpisce questa parte, può deviare la rotta dell'imbarcazione rispetto al percorso prefissato, causando uno spostamento laterale non voluto. La corrente marina, invece, influisce sull'intera massa dell'imbarcazione sotto la linea di galleggiamento e non provoca direttamente la deriva. La somma degli effetti prodotti dal vento sul moto dell'unità influenzerà anche la rotta, ma non specificamente causa la deriva, che è direttamente legata all'azione del vento sull'opera morta.",
+      "La deriva è lo spostamento dell'unità causato dalla corrente marina, che sposta l'intera massa d'acqua in cui l'unità naviga. L'effetto del vento sull'opera morta si chiama invece scarroccio. Anche la seconda opzione non è corretta, perché anche l'insieme degli effetti del vento è lo scarroccio e non la deriva.",
   },
   {
     id: 1276,
@@ -15328,7 +15328,7 @@ export const QUIZZES: QuizInterface[] = [
       "all'azione del vento.",
     ],
     description:
-      "La deriva è dovuta all'azione del vento. In termini nautici, la deriva si riferisce allo spostamento laterale di una barca rispetto alla sua rotta prevista a causa della forza del vento che agisce sulle strutture emerse e il corpo della barca stessa. A differenza della corrente, che provoca uno spostamento dell'intera massa d'acqua e della barca che vi galleggia, il vento esercita una forza direttamente sulla vela e sullo scafo emergente, generando un movimento trasversale. Questo può richiedere correzioni nella conduzione della barca per mantenere la traiettoria pianificata. La comprensione di questo concetto è essenziale per una navigazione precisa, specialmente in presenza di venti forti dove l'effetto della deriva può essere significativo.",
+      "Nella terminologia nautica la deriva è lo spostamento dell'unità dovuto all'effetto della corrente, che trascina tutta la massa d'acqua in cui l'unità galleggia. Lo spostamento dovuto all'azione del vento si chiama invece scarroccio. Per questo non sono corrette né l'opzione del solo vento né quella dell'azione combinata di vento e corrente.",
   },
   {
     id: 1278,
@@ -15401,7 +15401,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'è riprodotta a seguito di esaurimento scorte.',
       "annulla l'edizione in vigore.",
-      "è una nuova tiratura dell'edizione in vigore di una carta sulla quale non è stata incorporata alcuna modifica importante fatta eccezione di quelle derivanti da eventuali Avvisi ai\nNaviganti (AA.NN.) emessi nel",
+      "è una nuova tiratura dell'edizione in vigore di una carta sulla quale non è stata incorporata alcuna modifica importante fatta eccezione di quelle derivanti da eventuali Avvisi ai Naviganti (AA.NN.) emessi nel tempo.",
     ],
     description:
       'La "ristampa" di una carta nautica edita dall\'I.I.M.M. (Istituto Idrografico della Marina Militare) è una nuova tiratura dell\'edizione in vigore di una carta nautica sulla quale non è stata incorporata alcuna modifica importante, ad eccezione di quelle derivanti da eventuali Avvisi ai Naviganti (AA.NN.). Gli Avvisi ai Naviganti sono comunicazioni ufficiali che forniscono aggiornamenti e variazioni sulle informazioni presenti nelle carte nautiche, garantendo la sicurezza della navigazione. In assenza di modifiche significative che richiedono una nuova edizione, la ristampa consente di mantenere le carte disponibili senza esaurire le scorte, assicurando che i navigatori abbiano accesso a materiali aggiornati secondo gli avvisi più recenti.',
@@ -15436,7 +15436,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "L'Elenco dei Fari e Segnali da Nebbia è:",
     answer: 0,
     choiches: [
-      'una pubblicazione che riporta ubicazione, descrizione e caratteristiche dei\nsegnali luminosi e sonori delle coste del Mediterraneo',
+      'una pubblicazione che riporta ubicazione, descrizione e caratteristiche dei segnali luminosi e sonori delle coste del Mediterraneo',
       'un documento che fornisce notizie al navigante come descrizione della costa, pericoli, aspetto dei fari, fanali, servizi portuali, boe.',
       "un fascicolo periodico contenente dati, inserti e pagine sostitutive per l'aggiornamento delle carte e pubblicazioni nautiche.",
     ],
@@ -15470,7 +15470,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1289,
     question:
-      "Quando  il comandante di un'unità navale è tenuto a presentare la denuncia di evento straordinario all'Autorità Marittima?",
+      "Quando il comandante di un'unità navale è tenuto a presentare la denuncia di evento straordinario all'Autorità Marittima?",
     answer: 1,
     choiches: [
       "entro e non oltre il giorno successivo all'arrivo in porto.",
@@ -15478,12 +15478,12 @@ export const QUIZZES: QuizInterface[] = [
       "entro 24 ore dall'arrivo in porto.",
     ],
     description:
-      'La risposta indicata è entro tre giorni dall’arrivo in porto. La precedente spiegazione che indicava 24 ore era in contraddizione con la chiave.',
+      "Il comandante che durante la navigazione ha avuto un evento straordinario (sinistro, avaria grave, persone cadute in mare) deve presentare la denuncia all'Autorità marittima entro tre giorni dall'arrivo in porto.",
   },
   {
     id: 1290,
     question:
-      "Ai sensi del  Codice della Nautica da diporto, all'estero qual è l'Autorità a cui va presentata la denuncia di evento straordinario?",
+      "Ai sensi del Codice della Nautica da diporto, all'estero qual è l'Autorità a cui va presentata la denuncia di evento straordinario?",
     answer: 2,
     choiches: [
       'non sussiste obbligo di denuncia.',
@@ -15512,8 +15512,8 @@ export const QUIZZES: QuizInterface[] = [
       "Il comandante dell'unità navale che in caso di urto non dia nei limiti del possibile alle altre unità le notizie necessarie per l'identificazione della propria imbarcazione:",
     answer: 2,
     choiches: [
-      'è punito con la reclusione da uno a due mesi.',
-      "è punito con il pagamento di un'ammenda fino a 206,00 Euro.",
+      'è punito con la revoca della patente nautica.',
+      'è punito con la sanzione amministrativa del pagamento di 206,00 Euro.',
       'è punito con la sanzione amministrativa del pagamento di una somma da 1.032,00 Euro a 6.197,00 Euro.',
     ],
     description:
@@ -15525,9 +15525,9 @@ export const QUIZZES: QuizInterface[] = [
       'Ai sensi del Codice della Navigazione, cosa si intende per denuncia di avvenimenti straordinari?',
     answer: 0,
     choiches: [
-      "la dichiarazione che il comandante dell'unità è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando, durante il viaggio, si siano verificati eventi straordinari relativi all'unità. navale o alle",
+      "la dichiarazione che il comandante dell'unità è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando, durante il viaggio, si siano verificati eventi straordinari relativi all'unità. navale o alle persone presenti a bordo.",
       "la dichiarazione che il comandante dell'unità è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando, durante il viaggio si siano avvistati cetacei di particolari dimensioni.",
-      "la dichiarazione che il comandante dell'unità  è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando durante il viaggio siano state incontrate perturbazioni meteorologiche di fortissima entità.",
+      "la dichiarazione che il comandante dell'unità è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando durante il viaggio siano state incontrate perturbazioni meteorologiche di fortissima entità.",
     ],
     description:
       "La denuncia di avvenimenti straordinari è una dichiarazione che il comandante dell'unità è tenuto a presentare al Comandante del porto o all'Autorità consolare del porto di scalo quando, durante il viaggio, si siano verificati eventi straordinari relativi all'unità navale o alle persone a bordo. Secondo il Codice della Navigazione, essa ha lo scopo di informare le autorità competenti di qualsiasi incidente o situazione anomala che possa aver compromesso la sicurezza della navigazione, l'integrità dell'unità o la salute delle persone a bordo. Questa denuncia è obbligatoria per garantire un tempestivo intervento e per permettere alle autorità di intraprendere le misure necessarie per indagare sugli eventi, valutare i danni e prevenire futuri incidenti di simile natura. Non è specificamente legata all'avvistamento di cetacei o a perturbazioni meteorologiche, sebbene tali eventi possano rientrare nella categoria di avvenimenti straordinari se comportano rischi significativi.",
@@ -15539,7 +15539,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       "la direzione dell'armamento delle vele prodiere senza la prevista abilitazione.",
-      "l'assunzione del comando o della condotta ovvero la direzione nautica di un'unità da diporto senza la prescritta abilitazione, perché non conseguita o revocata o non convalidata per mancanza dei requisiti, ovvero",
+      "l'assunzione del comando o della condotta ovvero la direzione nautica di un'unità da diporto senza la prescritta abilitazione, perché non conseguita o revocata o non convalidata per mancanza dei requisiti, ovvero sospesa o ritirata.",
       "omettere di cooperare con i mezzi di cui si dispone, al soccorso di un'altra unità navale.",
     ],
     description:
@@ -15565,7 +15565,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'il comandante di ciascuna, è tenuto a prestare soccorso esclusivamente a quella più vicina, al suo equipaggio.',
       "il comandante dell'unità navale più grande, è tenuto a prestare soccorso a tutte le altre, al loro equipaggio.",
-      'il comandante di ciascuna è tenuto a prestare soccorso alle altre, al loro equipaggio ed ai loro passeggeri, qualora ciò non comporti grave pericolo per la sua unità navale e\nper le persone che sono a bordo.',
+      'il comandante di ciascuna è tenuto a prestare soccorso alle altre, al loro equipaggio ed ai loro passeggeri, qualora ciò non comporti grave pericolo per la sua unità navale e per le persone che sono a bordo.',
     ],
     description:
       "In caso di urto tra unità navali, i comandanti di ciascuna unità hanno il dovere di prestare soccorso alle altre unità coinvolte, ai loro equipaggi e passeggeri, a meno che farlo non comporti un grave pericolo per la propria unità e per le persone a bordo. Questo principio si basa sulle norme di diritto marittimo internazionale, che pongono l'obbligo di assistenza come prioritario per garantire la sicurezza in mare. Tale regolamento sottolinea la responsabilità collettiva e umanitaria dei comandanti nel prestare aiuto in situazioni di emergenza, senza però mettere ulteriormente a rischio la sicurezza della propria nave e delle persone a bordo. La scelta di prestare soccorso è quindi bilanciata tra l'obbligo di assistenza e la valutazione dei rischi immediati.",
@@ -15602,9 +15602,9 @@ export const QUIZZES: QuizInterface[] = [
       'Quale tra queste condotte costituisce un illecito amministrativo?',
     answer: 1,
     choiches: [
-      "non ottemperare agli ordini impartiti dalla competente Autorità marittima, ai sensi dell'art. 70 Codice della Navigazione, omettendo di cooperare con i mezzi di cui si dispone, al soccorso di",
+      "non ottemperare agli ordini impartiti dalla competente Autorità marittima, ai sensi dell'art. 70 Codice della Navigazione, omettendo di cooperare con i mezzi di cui si dispone, al soccorso di un'altra unità navale.",
       "salvo che il fatto costituisca violazione della normativa sulle aree marine protette, l'utilizzo di un'unità da diporto non osservando una disposizione di legge o di regolamento in materia di sicurezza della navigazione.",
-      "tentare il salvataggio nei confronti di un'altra unità navale in pericolo di perdersi qualora non comporti  grave rischio per l'unità soccorritrice.",
+      "tentare il salvataggio nei confronti di un'altra unità navale in pericolo di perdersi qualora non comporti grave rischio per l'unità soccorritrice.",
     ],
     description:
       "L'utilizzo di un'unità da diporto non osservando una disposizione di legge o di regolamento in materia di sicurezza della navigazione costituisce un illecito amministrativo. Questo perché le normative sulla sicurezza della navigazione sono vincolanti e la loro violazione, anche se non sempre comporta gravi conseguenze immediate, rappresenta un'infrazione al sistema regolamentare che governa il traffico marittimo. Le regole di sicurezza sono fondamentali per prevenire incidenti e garantire l'incolumità di persone e mezzi in mare. Pertanto, ignorare tali normative comporta sanzioni amministrative in quanto equivale a un comportamento negligente o imprudente che potenzialmente mette a rischio la sicurezza collettiva.",
@@ -15615,9 +15615,9 @@ export const QUIZZES: QuizInterface[] = [
       'I limiti di navigazione delle unità munite di marcatura "CE" sono definiti:',
     answer: 1,
     choiches: [
-      "dall'omologazione dell'organo tecnico.",
+      'dal Registro Italiano Navale',
       "dall'altezza significativa delle onde e dalla forza del vento.",
-      'dalla distanza dalla costa.',
+      'dalla vetustà dello scafo.',
     ],
     description:
       'Le unità munite di marcatura "CE" sono classificate secondo categorie di progettazione che determinano i limiti di navigazione basati principalmente su condizioni ambientali specifiche, come l\'altezza significativa delle onde e la forza del vento.\n\nQueste categorie, denominate A, B, C e D, definiscono le capacità di navigazione delle imbarcazioni in diverse condizioni di mare e vento:\n- Categoria A: per mare aperto con onde oltre i 4 metri e venti superiori ai 20 nodi.\n- Categoria B: per mare al largo con onde fino a 4 metri e venti fino a 20 nodi.\n- Categoria C: per acque costiere con onde fino a 2 metri e venti fino a 13 nodi.\n- Categoria D: per acque protette con onde fino a 0,5 metri e venti fino a 4 nodi.\n\nLa marcatura "CE" assicura che l\'imbarcazione sia progettata e costruita per affrontare condizioni specifiche di onde e vento, quindi gli armatori devono rispettare tali limiti per garantire la sicurezza in navigazione. Di conseguenza, la corretta interpretazione dei limiti di navigazione per queste unità considera sia l\'altezza delle onde che la forza del vento, poiché questi fattori influenzano direttamente la stabilità e la manovrabilità dell\'imbarcazione.',
@@ -15776,7 +15776,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'soltanto le unità destinate alla navigazione da diporto "lusoria" (uso privato).',
       'soltanto le unità a motore destinate alla navigazione da diporto.',
-      'qualsiasi costruzione di qualunque tipo e con qualunque mezzo di propulsione, che sia destinata alla navigazione da diporto, che può essere di natura "lusoria" (privata)\noppure "commerciale".',
+      'qualsiasi costruzione di qualunque tipo e con qualunque mezzo di propulsione, che sia destinata alla navigazione da diporto, che può essere di natura "lusoria" (privata) oppure "commerciale".',
     ],
     description:
       'Nell\'ambito della normativa nautica, per "unità da diporto" si intende qualsiasi costruzione destinata alla navigazione da diporto, indipendentemente dal tipo di propulsione e dall\'uso previsto (privato o commerciale). La definizione comprende sia le unità a motore sia quelle a vela, e si riferisce sia agli usi privati, chiamati "lusoria", sia agli usi commerciali come il noleggio o altre attività con scopo di lucro. Questo è conforme alla legislazione in vigore che regolamenta e distingue le modalità d\'uso senza limitarsi al tipo di propulsione.',
@@ -15811,7 +15811,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Per unità da diporto adibita a uso commerciale si intende:',
     answer: 1,
     choiches: [
-      "quella utilizzata per l'attività di collegamento di  linea a orari prestabiliti  tra due o più località predefinite.",
+      "quella utilizzata per l'attività di collegamento di linea a orari prestabiliti tra due o più località predefinite.",
       "quella utilizzata per le attività previste dal codice della nautica, tra cui l'assistenza alle attività subacquee e l'insegnamento professionale.",
       'quella utilizzata per la pesca.',
     ],
@@ -15875,9 +15875,9 @@ export const QUIZZES: QuizInterface[] = [
       "Le disposizioni sull'obbligo di assicurazione per responsabilità civile (decreto legislativo 7 settembre 2005, n. 209, e successive modificazioni):",
     answer: 0,
     choiches: [
-      'si applicano anche ai motori muniti di certificato di uso straniero o di altro documento equivalente emesso  all’estero, se impiegati nelle\nacque territoriali nazionali.',
+      'si applicano anche ai motori muniti di certificato di uso straniero o di altro documento equivalente emesso all’estero, se impiegati nelle acque territoriali nazionali.',
       'non si applicano ai motori muniti di certificato di uso straniero o di altro documento equivalente emesso all’estero.',
-      'si applicano ai motori muniti di certificato di uso straniero o di altro documento equivalente emesso all’estero, solo se impiegati nelle acque territoriali nazionali oltre 3\nmiglia dalla costa.',
+      'si applicano ai motori muniti di certificato di uso straniero o di altro documento equivalente emesso all’estero, solo se impiegati nelle acque territoriali nazionali oltre 3 miglia dalla costa.',
     ],
     description:
       "Le disposizioni sull'obbligo di assicurazione per responsabilità civile stabiliscono che tutti i motori, inclusi quelli muniti di certificato di uso straniero o di altro documento equivalente emesso all'estero, devono essere assicurati se utilizzati nelle acque territoriali nazionali. Questa norma mira a garantire che qualsiasi imbarcazione in navigazione nelle acque territoriali italiane, indipendentemente dall'origine del motore o dell'imbarcazione stessa, sia coperta da una polizza assicurativa che possa risarcire eventuali danni causati a terzi. Questo approccio serve a tutelare i cittadini e l'ambiente marino italiano, fornendo una protezione uniforme e riducendo al minimo i rischi di contenziosi legali complessi in caso di incidenti marittimi. Inoltre, tale obbligo riflette il principio di reciprocità e conformità internazionale, dimostrando che l'Italia si allinea alle pratiche comuni che regolano la navigazione e la responsabilità civile a livello mondiale.",
@@ -15913,8 +15913,8 @@ export const QUIZZES: QuizInterface[] = [
     question: "L'attività di assistenza e traino:",
     answer: 0,
     choiches: [
-      'è consentita con riferimento a imbarcazioni e natanti, previa sottoscrizione di una polizza assicurativa e comunicazione alla Capitaneria di porto\ncompetente.',
-      'è consentita con riferimento ai soli natanti, previa  comunicazione alla Capitaneria di porto competente.',
+      'è consentita con riferimento a imbarcazioni e natanti, previa sottoscrizione di una polizza assicurativa e comunicazione alla Capitaneria di porto competente.',
+      'è consentita con riferimento ai soli natanti, previa comunicazione alla Capitaneria di porto competente.',
       'non è consentita.',
     ],
     description:
@@ -15927,7 +15927,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: [
       'è soggetto alla sanzione da 2.775 a 11.017 euro.',
-      'è soggetto alla sanzione da 276 a\n1.377 euro.',
+      'è soggetto alla sanzione da 276 a 1.377 euro.',
       'è soggetto a diffida.',
     ],
     description:
@@ -15976,7 +15976,7 @@ export const QUIZZES: QuizInterface[] = [
       "L'esercizio abusivo di attività commerciali con unità da diporto è punito:",
     answer: 1,
     choiches: [
-      'con la sanzione amministrativa da 250 euro a\n1.100 euro.',
+      'con la sanzione amministrativa da 250 euro a 1.100 euro.',
       'con la sanzione amministrativa da 2.755 euro a 11.017 euro.',
       'con la sanzione amministrativa da 557 euro a 2.507 euro.',
     ],
@@ -16027,7 +16027,7 @@ export const QUIZZES: QuizInterface[] = [
       "Quali sono gli obblighi a cui deve adempiere il conduttore di un'unità navale da diporto locata?",
     answer: 2,
     choiches: [
-      "impiegare l'unità navale da diporto secondo le caratteristiche tecniche risultanti dal certificato di stabilità e in conformità alle\nfinalità di diporto.",
+      "impiegare l'unità navale da diporto secondo le caratteristiche tecniche risultanti dal certificato di stabilità e in conformità alle finalità di diporto.",
       "impiegare l'unità da diporto secondo le caratteristiche tecniche risultanti dal certificato di classe e in conformità alle finalità di diporto.",
       "impiegare l'unità da diporto secondo le caratteristiche tecniche risultanti dalla licenza di navigazione e in conformità alle finalità di diporto.",
     ],
@@ -16089,7 +16089,7 @@ export const QUIZZES: QuizInterface[] = [
     question: "L'atto di autorizzazione alla navigazione temporanea",
     answer: 0,
     choiches: [
-      "vale come documento di bordo e abilita alla navigazione nei limiti consentiti dalle caratteristiche di costruzione dell'unità da diporto, nonché alla navigazione in acque territoriali straniere per il periodo di tempo necessario alla partecipazione a fiere,",
+      "vale come documento di bordo e abilita alla navigazione nei limiti consentiti dalle caratteristiche di costruzione dell'unità da diporto, nonché alla navigazione in acque territoriali straniere per il periodo di tempo necessario alla partecipazione a fiere, saloni e altri eventi espositivi.",
       'vale come documento di bordo straordinario ed abilita alla navigazione senza alcun limite dalla costa, nonché in navigazione in acque internazionali.',
       'non vale come documento di bordo ed abilita esclusivamente alla navigazione da e per il cantiere di costruzione e/o manutenzione.',
     ],
@@ -16104,7 +16104,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'il contratto è redatto per iscritto a pena di nullità e deve essere tenuto a bordo in originale o copia conforme.',
       "il contratto è redatto per iscritto a pena di nullità ed è conservato in originale presso l'Ufficio di iscrizione.",
-      "il contratto  è redatto per iscritto a pena di nullità ed è conservato in originale presso la Direzione Marittima di giurisdizione ove è iscrittà l'unità.",
+      "il contratto è redatto per iscritto a pena di nullità ed è conservato in originale presso la Direzione Marittima di giurisdizione ove è iscrittà l'unità.",
     ],
     description:
       "La normativa relativa al noleggio delle unità da diporto prevede che il contratto di noleggio debba essere redatto per iscritto, pena la nullità. Questa formalità è necessaria per garantire la chiarezza e la validità contrattuale, assicurando che tutte le parti coinvolte abbiano un riferimento chiaro e definitivo dei termini e delle condizioni concordate.\n\nIn aggiunta, per favorire il controllo e la trasparenza, il contratto deve essere tenuto a bordo dell'unità durante il noleggio, in originale o in copia conforme. Questo requisito consente alle autorità marittime di verificare immediatamente la legittimità dell'attività di noleggio e garantisce che sia facilmente accessibile in caso di ispezioni o verifiche. L'alternativa di conservare il contratto solo presso l'Ufficio di iscrizione o presso la Direzione Marittima di giurisdizione sarebbe meno pratica e meno efficace per le verifiche immediate sul posto.\n\nIn conclusione, la necessità di tenere il contratto a bordo in originale o copia conforme assicura la semplicità di controllo e un immediato accesso alle informazioni rilevanti, rendendo questa opzione la più funzionale e conforme ai requisiti legali.",
@@ -16125,7 +16125,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1341,
     question:
-      'A che distanza dalla costa possono navigare le unità a remi (pedalò, sandolini ecc.) ?',
+      'A che distanza dalla costa possono navigare le unità a remi (pedalò, sandolini ecc.)?',
     answer: 0,
     choiches: [
       'entro 1 miglio dalla costa.',
@@ -16142,7 +16142,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       "si può essere ammessi esclusivamente all'esame per il rilascio della patente nautica entro 12 miglia dalla costa.",
       "si può essere ammessi all'esame per il rilascio della patente nautica anche senza limiti dalla costa.",
-      'si può assumere il comando e la condotta di natanti a motore e natanti a vela con motore ausiliario e motovelieri, purchè non sia prescritto il possesso della patente\nnautica.',
+      'si può assumere il comando e la condotta di natanti a motore e natanti a vela con motore ausiliario e motovelieri, purchè non sia prescritto il possesso della patente nautica.',
     ],
     description:
       "Al compimento dei 16 anni, si può assumere il comando e la condotta di natanti a motore e natanti a vela con motore ausiliario e motovelieri, purché non sia prescritto il possesso della patente nautica. Questa è la risposta corretta perché la normativa vigente in Italia stabilisce che i minori di 16 anni non possono conseguire la patente nautica. Tuttavia, a partire dai 16 anni, si possono comandare natanti a motore con potenza non superiore a 30 kW (40,8 CV), natanti a vela con motore ausiliario e motovelieri, sempre che non sia obbligatorio avere una patente nautica. Questo tipo di attività è consentito perché tali imbarcazioni, per le loro dimensioni o potenza, sono considerate meno complesse da gestire e quindi non richiedono la stessa preparazione che si impone per yacht più grandi o imbarcazioni più performanti, il cui comando richiede competenze approfondite e l'obbligo del possesso della patente nautica.",
@@ -16251,7 +16251,7 @@ export const QUIZZES: QuizInterface[] = [
       'soltanto dalle navi e dalle imbarcazioni da diporto se abilitate alla navigazione oltre le 12 miglia di distanza dalla costa.',
     ],
     description:
-      "La bandiera nazionale deve essere esposta da tutte le unità da diporto, siano esse navi o imbarcazioni. Questo include qualsiasi mezzo galleggiante da diporto indipendentemente dalle sue dimensioni o dalla distanza dalla costa a cui è abilitato a navigare. La bandiera nazionale identifica la nazionalità dell'unità e certifica che questa rispetta le leggi e le norme del paese di appartenenza. Inoltre, rispondere a specifici regolamenti internazionali che richiedono l’identificazione della provenienza delle unità navali in navigazione, soprattutto per ragioni di sicurezza, controllo e coordinamento marittimo, non è limitato a un certo tipo di unità o a specifiche condizioni operative.",
+      "L'obbligo di esporre la bandiera nazionale riguarda le navi e le imbarcazioni da diporto, cioè le unità iscritte nei registri. I natanti non sono immatricolati, quindi non sono tenuti a esporla nella normale navigazione: per questo non è corretto dire «tutte le unità da diporto». L'obbligo non dipende dall'abilitazione alla navigazione oltre le 12 miglia. Nella pratica la bandiera va esposta anche dai natanti che navigano in acque straniere.",
   },
   {
     id: 1352,
@@ -16307,7 +16307,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1356,
     question:
-      "Occorre la patente nautica per il comando o condotta di un'imbarcazione da\ndiporto entro 6 miglia dalla costa, quando a bordo sia installato un motore di\npotenza di 29 Kw e cilindrata 750 centimetri cubici?",
+      "Occorre la patente nautica per il comando o condotta di un'imbarcazione da diporto entro 6 miglia dalla costa, quando a bordo sia installato un motore di potenza di 29 Kw e cilindrata 750 centimetri cubici?",
     answer: 0,
     choiches: [
       'no, in questo caso è richiesto solo di aver compiuto 18 anni.',
@@ -16315,7 +16315,7 @@ export const QUIZZES: QuizInterface[] = [
       'sì, solo se minorenne.',
     ],
     description:
-      "Per comprendere perché in questo caso sussista l'obbligo di patente nautica, è necessario fare riferimento alle normative italiane che regolano la conduzione di imbarcazioni da diporto. La normativa stabilisce che la patente nautica è obbligatoria quando il motore installato supera una potenza di 30 kW (40,8 CV) oppure una cilindrata superiore a 750 cc se a due tempi, o 1000 cc se a quattro tempi o diesel.\n\nNel caso specifico, l'imbarcazione è equipaggiata con un motore di 29 kW e una cilindrata di 750 cc. Nonostante la potenza del motore sia inferiore al limite dei 30 kW, la cilindrata raggiunge esattamente il limite dei 750 cc. Per i motori a due tempi con cilindrata esattamente di 750 cc, la legge richiede la patente nautica anche se la potenza è inferiore al limite di 30 kW, per garantire la sicurezza nella navigazione.\n\nQuindi, anche se la potenza del motore non richiede di per sé una patente, la cilindrata che raggiunge i 750 cc impone l'obbligo di possedere una patente nautica per la conduzione dell'imbarcazione entro 6 miglia dalla costa.",
+      "Entro 6 miglia dalla costa la patente nautica è obbligatoria solo se il motore supera i limiti di legge, cioè una potenza superiore a 30 kW (40,8 CV) oppure una cilindrata superiore a 750 cc per i motori a carburazione a due tempi (o i limiti più alti previsti per gli altri tipi di motore). Un motore di 29 kW e 750 cc non supera alcuno di questi limiti, quindi la patente non serve ed è sufficiente aver compiuto 18 anni. Sono quindi errate sia l'opzione che impone la patente sia quella che la lega alla minore età: il requisito per condurre senza patente è proprio la maggiore età.",
   },
   {
     id: 1357,
@@ -16403,7 +16403,7 @@ export const QUIZZES: QuizInterface[] = [
       "l'arresto.",
     ],
     description:
-      'La spiegazione precedente che affermava l’arresto è errata: la patente scaduta non comporta automaticamente l’arresto. La disciplina prevede una sanzione amministrativa per la condotta senza abilitazione valida; importo e applicazione dipendono dal testo vigente e dalla fattispecie.',
+      "Assumere il comando o la condotta di un'unità con la patente nautica scaduta comporta una sanzione amministrativa pecuniaria. Non sono previsti l'arresto né, di per sé, il sequestro dell'unità.",
   },
   {
     id: 1364,
@@ -16493,7 +16493,7 @@ export const QUIZZES: QuizInterface[] = [
       'Quale tra le seguenti affermazioni sul noleggio di unità da diporto è corretta?',
     answer: 0,
     choiches: [
-      "l'unità noleggiata rimane nella disponibilità del proprietario/armatore (noleggiante), alle cui dipendenze resta anche\nl'equipaggio.",
+      "l'unità noleggiata rimane nella disponibilità del proprietario/armatore (noleggiante), alle cui dipendenze resta anche l'equipaggio.",
       "il cliente (noleggiatore) dell'unità ne esercita la navigazione, assumendosene le responsabilità e i rischi.",
       'noleggio e locazione sono sinonimi.',
     ],
@@ -16506,7 +16506,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 1,
     choiches: [
       'è una attività professionale svolta in maniera non continuativa.',
-      "la facoltà del proprietario di una imbarcazione di noleggiare la propria unità per un massimo di 42 giorni l'anno previa comunicazione di ogni singolo contratto all'Agenzia delle Entrate e all'Autorità marittima. Non costituisce un'attività\nprofessionale.",
+      "la facoltà del proprietario di una imbarcazione di noleggiare la propria unità per un massimo di 42 giorni l'anno previa comunicazione di ogni singolo contratto all'Agenzia delle Entrate e all'Autorità marittima. Non costituisce un'attività professionale.",
       'è un sinonimo di locazione.',
     ],
     description:
@@ -16518,7 +16518,7 @@ export const QUIZZES: QuizInterface[] = [
       'Quale tra le seguenti affermazioni sul contratto di noleggio di unità da diporto è corretta?',
     answer: 0,
     choiches: [
-      'può prevedere anche più clienti "noleggiatori a cabina"; salva  diversa  volontà  delle parti, sono stipulati più contratti di noleggio per quanti  sono i noleggiatori di ogni cabina o gruppo di cabine.',
+      'può prevedere anche più clienti "noleggiatori a cabina"; salva diversa volontà delle parti, sono stipulati più contratti di noleggio per quanti sono i noleggiatori di ogni cabina o gruppo di cabine.',
       'può essere intestato sempre e solo a una persona fisica.',
       "può essere concluso anche in forma orale se alla presenza di un ufficiale dell'Autorità marittima.",
     ],
@@ -16575,7 +16575,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1378,
     question:
-      "Assumere il comando di un'unità senza aver conseguito la prescritta\nabilitazione, comporta:",
+      "Assumere il comando di un'unità senza aver conseguito la prescritta abilitazione, comporta:",
     answer: 0,
     choiches: [
       'la sanzione amministrativa che va da 2.755 a 11.017 euro e la sospensione della licenza di navigazione per 30 giorni.',
@@ -16614,7 +16614,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1381,
     question:
-      "Il battello di servizio (tender) non ha l'obbligo delle dotazioni di sicurezza e dei mezzi di salvataggio, fatti  salvi  i  mezzi  di salvataggio individuali, se naviga:",
+      "Il battello di servizio (tender) non ha l'obbligo delle dotazioni di sicurezza e dei mezzi di salvataggio, fatti salvi i mezzi di salvataggio individuali, se naviga:",
     answer: 1,
     choiches: [
       "entro 500 metri dalla costa o dall'unità madre.",
@@ -16622,7 +16622,7 @@ export const QUIZZES: QuizInterface[] = [
       "entro due miglia dalla costa o dall'unità madre.",
     ],
     description:
-      "Il battello di servizio (tender), che viene utilizzato per il trasporto di persone o merci da una nave ancorata o ormeggiata verso la terraferma o un'altra imbarcazione, non ha l'obbligo delle dotazioni di sicurezza e dei mezzi di salvataggio se naviga entro 500 metri dalla costa o dall'unità madre. Questo limite di distanza è determinato dal fatto che un tender che opera entro questa zona è considerato in prossimità della costa o dell'unità principale, il che consente una rapida assistenza in caso di emergenza. La distanza di 500 metri è ritenuta sufficientemente breve per garantire un ritorno veloce all'imbarcazione principale o alla riva, riducendo così la necessità di dotazioni di sicurezza elaborate normalmente richieste per la navigazione in acque più lontane. Questo approccio equilibrato tra sicurezza e praticità riflette la natura operativa del tender, che spesso effettua tragitti brevi e frequenti.",
+      "Il tender, cioè il battello di servizio dell'unità madre, è esentato dalle dotazioni di sicurezza e dai mezzi di salvataggio collettivi, ma non dai mezzi di salvataggio individuali, se naviga entro un miglio dalla costa o dall'unità madre. I limiti di 500 metri e di due miglia non corrispondono a quanto previsto dalla normativa.",
   },
   {
     id: 1382,
@@ -16678,15 +16678,15 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1386,
     question:
-      'Tutte le unità a motore hanno l’obbligo di tenere a bordo la dichiarazione di\npotenza del motore (o il certificato d’uso motore)?',
-    answer: 0,
+      'Tutte le unità a motore hanno l’obbligo di tenere a bordo la dichiarazione di potenza del motore (o il certificato d’uso motore)?',
+    answer: 1,
     choiches: [
       "si, tutte le unità da diporto a motore hanno l'obbligo a prescindere che siano o non siano iscritte nei registri navali.",
       "no, oltre ai natanti da diporto, hanno l'obbligo solo le imbarcazioni da diporto dotate di motore fuoribordo.",
       "no, hanno l'obbligo solo le navi da diporto.",
     ],
     description:
-      'La risposta indicata è che tutte le unità da diporto a motore devono tenere a bordo la dichiarazione di potenza o il certificato d’uso motore. La spiegazione precedente descriveva questa opzione ma contraddiceva la chiave.',
+      "La dichiarazione di potenza (o certificato d'uso del motore) va tenuta a bordo dei natanti e delle imbarcazioni con motore fuoribordo. Per le imbarcazioni con motore entrobordo e per le navi da diporto i dati del motore sono riportati nella licenza di navigazione, quindi l'obbligo non riguarda tutte le unità a motore.",
   },
   {
     id: 1387,
@@ -16787,7 +16787,7 @@ export const QUIZZES: QuizInterface[] = [
       "sì, in questo caso sussiste l'obbligo di patente nautica.",
     ],
     description:
-      'La risposta registrata è “sì, sussiste l’obbligo”. La spiegazione precedente la negava applicando il limite dei motori a quattro tempi senza che il quesito specificasse il ciclo. Il testo va completato indicando il ciclo del motore per rendere verificabile la soglia di cilindrata.',
+      'Senza patente nautica si possono condurre unità con motori fino a 30 kW (40,8 CV) e cilindrata entro precisi limiti: 750 cc per i due tempi a carburazione, 1.000 cc per i due tempi a iniezione diretta, 1.300 cc per i quattro tempi. Un fuoribordo a iniezione diretta da 1.299 cc supera il limite di 1.000 cc, quindi la patente è obbligatoria.',
   },
   {
     id: 1395,
@@ -16879,7 +16879,7 @@ export const QUIZZES: QuizInterface[] = [
       "Chi regge il timone di un'imbarcazione da diporto deve essere necessariamente munito di patente nautica?",
     answer: 0,
     choiches: [
-      'no, purchè vi sia a bordo altra persona regolarmente abilitata per il tipo di navigazione in atto che si assuma la responsabilità del\ncomando e della condotta.',
+      'no, purchè vi sia a bordo altra persona regolarmente abilitata per il tipo di navigazione in atto che si assuma la responsabilità del comando e della condotta.',
       'no, purchè abbia delega scritta ed età non inferiore ad anni 14.',
       'si, sempre perché tenere il timone significa determinare la direzione della navigazione in atto.',
     ],
@@ -16936,7 +16936,7 @@ export const QUIZZES: QuizInterface[] = [
       'sì, solo se minorenne.',
     ],
     description:
-      "Per rispondere alla domanda sull'obbligo della patente nautica per la navigazione con un natante da diporto entro 6 miglia dalla costa, bisogna considerare diversi fattori definiti dalla normativa italiana. Secondo il Codice della Nautica da Diporto, la patente nautica è obbligatoria per condurre natanti quando si supera uno dei seguenti limiti:\n\n1. **Potenza del motore**: Se la potenza del motore supera i 30 kW (equivalente a circa 40,8 cavalli vapore - CV), è necessaria la patente nautica. Nel caso specifico, il motore ha una potenza di 29 kW, che è inferiore al limite di 30 kW.\n  \n2. **Cilindrata del motore**: Per i motori a carburazione a quattro tempi fuori bordo, come in questo caso, la patente nautica è obbligatoria se la cilindrata supera i 750 centimetri cubici (cc). Tuttavia, per motori con cilindrate comprese tra 401 e 1000 cc e potenze inferiori ai 30 kW, è sufficientemente garantita la sicurezza della navigazione senza patente, a condizione che il conducente abbia almeno 16 anni di età.\n\nNel caso in esame, il motore di 29 kW rientra nel limite di potenza che non richiede patente, ma la cilindrata di 998 cc supererebbe il limite solo nel caso che fosse maggiore di 1000 cc. Inoltre, poiché il motore rientra nella categoria di cilindrate comprese tra 401 cc e 1000 cc e ha una potenza inferiore a 30 kW, non è necessaria la patente nautica, a condizione che chi guida abbia compiuto 16 anni.\n\nPertanto, la risposta corretta è che non è obbligatoria la patente nautica in questo caso specifico, a patto che l'operatore sia maggiorenne.",
+      "Per i natanti entro 6 miglia la patente è obbligatoria se il motore supera i 30 kW (40,8 CV) oppure, per i fuoribordo a quattro tempi a carburazione, i 1000 cm³ di cilindrata. Il motore della domanda ha 29 kW e 998 cm³, quindi resta sotto entrambi i limiti e la patente non serve. Basta aver compiuto 16 anni. L'obbligo di patente non sussiste, né per gli adulti né per i minorenni che abbiano almeno 16 anni.",
   },
   {
     id: 1407,
@@ -16996,7 +16996,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'no.',
       'si, sempre.',
-      'solo se  la potenza del motore supera i 40,8 CV (30 Kw).',
+      'solo se la potenza del motore supera i 40,8 CV (30 Kw).',
     ],
     description:
       "La patente nautica è obbligatoria per l'uso della moto d'acqua, indipendentemente dalla potenza del motore, a differenza di altre imbarcazioni dove potrebbe essere richiesta solo oltre una certa soglia di potenza. Le moto d'acqua sono considerate unità da diporto veloci e possono raggiungere alte velocità, il che può rendere il loro utilizzo pericoloso senza una formazione adeguata. Pertanto, le norme che regolano l'uso delle moto d'acqua prevedono che il conducente debba possedere una patente nautica, che garantisce una conoscenza adeguata delle regole di navigazione, della sicurezza in mare e dell'uso corretto del mezzo. Questa regolamentazione è volta a prevenire incidenti e garantire una navigazione sicura sia per il conducente della moto d'acqua sia per altri utenti del mare.",
@@ -17018,7 +17018,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il comandante è responsabile:',
     answer: 0,
     choiches: [
-      "della sostituzione dei mezzi di salvataggio e delle dotazioni di sicurezza che presentino deterioramento o deficienze tali da comprometterne\nl'efficienza.",
+      "della sostituzione dei mezzi di salvataggio e delle dotazioni di sicurezza che presentino deterioramento o deficienze tali da comprometterne l'efficienza.",
       'del rilascio del certificato di sicurezza.',
       'del rilascio della dichiarazione di potenza.',
     ],
@@ -17040,7 +17040,7 @@ export const QUIZZES: QuizInterface[] = [
   },
   {
     id: 1415,
-    question: 'La pratica dello sci nautico quale dotazione prevede.',
+    question: 'La pratica dello sci nautico quale dotazione prevede?',
     answer: 1,
     choiches: [
       'la boetta di segnalazione di colore arancione munita di sagola galleggiante di lunghezza non inferiore a 180 metri.',
@@ -17082,7 +17082,7 @@ export const QUIZZES: QuizInterface[] = [
       'Avuto riguardo alla disciplina dello sci nautico, quale tra queste affermazioni è corretta?',
     choiches: [
       'è consentito a qualsiasi unità navale a motore seguire altre unità navali trainanti sciatori, purchè distanti oltre i 15 metri dallo sciatore stesso.',
-      'è vietato a qualsiasi unità navale a motore seguire, nella scia o a distanza inferiore a quella di sicurezza, altre unità navali trainanti sciatori oppure attraversarne la scia in velocità a vicinanza tale da poter investire\ngli sciatori in caso di caduta.',
+      'è vietato a qualsiasi unità navale a motore seguire, nella scia o a distanza inferiore a quella di sicurezza, altre unità navali trainanti sciatori oppure attraversarne la scia in velocità a vicinanza tale da poter investire gli sciatori in caso di caduta.',
       'è vietato a qualsiasi unità navale a motore superare altre unità navali trainanti sciatori oppure attraversarne la scia a velocità superiore a 15 nodi.',
     ],
     answer: 1,
@@ -17139,7 +17139,7 @@ export const QUIZZES: QuizInterface[] = [
       'nessun altro.',
     ],
     description:
-      "Per l'esercizio dello sci nautico, devono trovarsi a bordo, oltre al conduttore, una persona esperta nello sci nautico. Questo è necessario per garantire la sicurezza dell'attività, poiché questa persona può sorvegliare chi sta sciando, fornire assistenza in caso di caduta o difficoltà e comunicare con il conduttore per regolare la velocità e la rotta del natante. La normativa richiede la presenza di un osservatore esperto in modo da avere un controllo costante su chi è in acqua e assicurare interventi rapidi se necessario, riducendo il rischio di incidenti. Inoltre, l'esperienza specifica nello sci nautico dell'osservatore è fondamentale per comprendere meglio le esigenze e i pericoli associati a questa attività.",
+      'Per trainare uno sciatore nautico, a bordo deve trovarsi oltre al conduttore una seconda persona esperta nel nuoto, che sorvegli lo sciatore e sia in grado di soccorrerlo in acqua in caso di caduta. La normativa non richiede che questa persona sia esperta di sci nautico, e la presenza del solo conduttore non è sufficiente.',
   },
   {
     id: 1423,
@@ -17184,7 +17184,7 @@ export const QUIZZES: QuizInterface[] = [
       'può essere qualsiasi tipo di unità da diporto.',
     ],
     description:
-      'La risposta indicata è “può essere qualsiasi tipo di unità da diporto”. L’obbligo generalizzato di immatricolazione affermato nella spiegazione precedente non è giustificato dal quesito; restano da rispettare i requisiti di sicurezza e di idoneità al traino.',
+      "Lo sci nautico può essere praticato con qualsiasi unità da diporto, purché idonea al traino e dotata dei requisiti di sicurezza previsti (per esempio motore adeguato, specchio retrovisore e persona a bordo addetta alla sorveglianza dello sciatore). Non è richiesto che l'unità sia omologata CE o immatricolata.",
   },
   {
     id: 1427,
@@ -17231,7 +17231,7 @@ export const QUIZZES: QuizInterface[] = [
     answer: 0,
     choiches: ['100 metri.', '200 metri.', '400 metri.'],
     description:
-      "La distanza minima per fare sci nautico dalle coste cadenti a picco sul mare è stabilita in 200 metri per garantire la sicurezza sia dei bagnanti che degli sciatori. Questo tipo di coste è caratterizzato da una rapida profondità dell'acqua e dalla presenza di correnti e risacche, che possono presentare rischi aggiuntivi. Inoltre, la maggiore distanza permette di ridurre il rischio di collisioni con eventuali ostacoli sommersi e dà più spazio agli sciatori per manovrare. Le normative marittime sono studiate per minimizzare i rischi associati a tali attività, considerando la particolare conformazione del fondale e le correnti presenti in queste aree specifiche.",
+      'In linea generale lo sci nautico è vietato a meno di 100 metri dalle coste a picco sul mare, dove non ci sono bagnanti. Dalle spiagge frequentate la distanza minima è invece maggiore, di regola 200 metri, quindi questo valore non vale per le coste a picco. 400 metri non corrisponde a nessun limite generale. Nella pratica le ordinanze delle singole Capitanerie possono stabilire distanze diverse.',
   },
   {
     id: 1431,
@@ -17244,7 +17244,7 @@ export const QUIZZES: QuizInterface[] = [
       'la Capitaneria di porto.',
     ],
     description:
-      "La Motorizzazione civile è responsabile di certificare l'idoneità del gancio di traino e dello specchietto retrovisore necessari per la pratica dello sci nautico. Questo controllo si inquadra nelle sue competenze generali relative alla circolazione su strada e alla sicurezza dei veicoli motorizzati, compresi quelli utilizzati in contesti marittimi per attività specifiche. La verifica da parte della Motorizzazione civile assicura che gli equipaggiamenti siano conformi alle normative di sicurezza e idonei all'uso previsto. La Capitaneria di porto, invece, sovrintende principalmente aspetti relativi alla navigazione e alla sicurezza in mare, mentre gli enti tecnici autorizzati non hanno competenza specifica su questo tipo di attrezzature per uso nautico.",
+      "L'idoneità del gancio di traino e dello specchietto retrovisore dell'unità che traina lo sciatore è riconosciuta dalla Capitaneria di porto, l'autorità marittima competente per la sicurezza della navigazione e per la disciplina dello sci nautico nelle acque di sua giurisdizione. La Motorizzazione civile si occupa dei veicoli stradali e non delle dotazioni delle unità da diporto per lo sci nautico, e la risposta «ente tecnico autorizzato» non è quella prevista per questo riconoscimento.",
   },
   {
     id: 1432,
@@ -17283,7 +17283,7 @@ export const QUIZZES: QuizInterface[] = [
       'dotato di invertitore di marcia e di dispositivo per la messa in folle.',
     ],
     description:
-      "Per poter effettuare lo sci nautico in sicurezza, è fondamentale che il motore dell’unità trainante sia di potenza necessaria per trainare lo sciatore in maniera adeguata. La potenza del motore deve essere sufficiente per mantenere lo sciatore a una velocità appropriata e costante, garantendo al contempo la capacità di accelerare rapidamente per far uscire lo sciatore dall'acqua durante la partenza.\n\nInoltre, la potenza necessaria deve essere in grado di fronteggiare eventuali correnti e condizioni atmosferiche. Insufficiente potenza potrebbe compromettere la sicurezza dello sciatore e rendere difficile mantenere il controllo dell'unità, aumentando il rischio di cadute e incidenti. Le altre opzioni non sono direttamente collegate alla capacità di trainare efficacemente lo sciatore e quindi non sono rilevanti per questa specifica esigenza.",
+      "Per lo sci nautico il motore dell'unità trainante deve essere dotato di invertitore di marcia e di dispositivo per la messa in folle: in caso di caduta dello sciatore il conduttore deve poter fermare subito l'elica e manovrare in retromarcia per avvicinarsi in sicurezza. Il tipo di motore (entrofuoribordo o altro) non è prescritto, e la semplice potenza sufficiente al traino non è il requisito previsto dalla norma.",
   },
   {
     id: 1435,
@@ -17474,7 +17474,7 @@ export const QUIZZES: QuizInterface[] = [
     choiches: [
       'a scopo ricreativo o agonistico. Sono vietati, sotto qualsiasi forma, la vendita ed il commercio dei prodotti di tale tipo di pesca.',
       'a scopo ricreativo e propedeutico alla successiva vendita e commercio dei prodotti catturati.',
-      'scopo ricreativo o agonistico. Sono consentiti la vendita ed il commercio dei prodotti di tale tipo di pesca solo per quantitativi inferiori, per ciascuna specie, a 5\nKg.',
+      'scopo ricreativo o agonistico. Sono consentiti la vendita ed il commercio dei prodotti di tale tipo di pesca solo per quantitativi inferiori, per ciascuna specie, a 5 Kg.',
     ],
     description:
       "La pesca sportiva è un'attività svolta principalmente per divertimento, relax o competizione, non per scopi commerciali. La normativa italiana, e in molti altri paesi, vieta rigorosamente la vendita e il commercio dei prodotti derivanti dalla pesca sportiva per preservare le risorse ittiche e garantire che queste attività non abbiano un impatto negativo sugli ecosistemi marini. La regolamentazione assicura che chi pesca per hobby non entri in competizione con i pescatori commerciali, il cui lavoro si basa sul rispetto di quote regolamentate e sostenibili. In questo modo, si mantiene un equilibrio ecologico e una gestione sostenibile delle risorse marine.",
@@ -17482,7 +17482,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1451,
     question:
-      "Le lenze fisse consentite nell'ambito della pesca sportiva sono :",
+      "Le lenze fisse consentite nell'ambito della pesca sportiva sono:",
     answer: 1,
     choiches: [
       'solo i bolentini a tre ami.',
@@ -17509,7 +17509,7 @@ export const QUIZZES: QuizInterface[] = [
     question: 'Il pescatore sportivo giornalmente non può catturare:',
     answer: 0,
     choiches: [
-      "pesci, molluschi e crostacei in quantità superiore a 5 kg complessivi salvo il caso di pesce singolo di peso superiore e non può catturare giornalmente piu' di un\nesemplare di cernia.",
+      "pesci, molluschi e crostacei in quantità superiore a 5 kg complessivi salvo il caso di pesce singolo di peso superiore e non può catturare giornalmente piu' di un esemplare di cernia.",
       'pesci, molluschi e crostacei in quantità superiore a 8 kg complessivi salvo il caso di pesce singolo di peso superiore e non può catturare giornalmente più di due esemplari di cernia.',
       'molluschi e crostacei in quantità superiore a 10 kg.',
     ],
@@ -17567,7 +17567,7 @@ export const QUIZZES: QuizInterface[] = [
   {
     id: 1458,
     question:
-      "Chiunque navighi a motore  all'interno di un'area marina protetta non adeguatamente segnalata dalle previste boe perimetrali, non essendo a conoscenza dei vincoli relativi al tale area è.",
+      "Chiunque navighi a motore all'interno di un'area marina protetta non adeguatamente segnalata dalle previste boe perimetrali, non essendo a conoscenza dei vincoli relativi al tale area è.",
     answer: 2,
     choiches: [
       'soggetto ad ammonizione.',
@@ -17596,7 +17596,7 @@ export const QUIZZES: QuizInterface[] = [
       'Gli enti gestori delle Aree marine protette possono, nelle zone "B" (di riserva generale) o "C" (di riserva parziale) di una Area marina protetta, istituire:',
     answer: 0,
     choiches: [
-      'istituire, nelle zone "B" (di riserva generale) o "C" (di riserva parziale), campi boa e campi di ormeggio attrezzati, anche con l\'impiego di tecnologie informatiche e\ntelematiche.',
+      'istituire, nelle zone "B" (di riserva generale) o "C" (di riserva parziale), campi boa e campi di ormeggio attrezzati, anche con l\'impiego di tecnologie informatiche e telematiche.',
       'istituire, nelle zone "A", gare di pesca.',
       'istituire, nelle zone "A", gare di motonautica.',
     ],
@@ -17824,7 +17824,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 9,
     question:
-      "Quando l'unità a vela si muove a favore di vento, il vento apparente,  corrisponde alla somma tra il vento reale e quello di velocità dell'unità navale",
+      "Quando l'unità a vela si muove a favore di vento, il vento apparente, corrisponde alla somma tra il vento reale e quello di velocità dell'unità navale",
     answer: 0,
     description:
       "Il vento apparente è il vento che si percepisce su un'imbarcazione in movimento, risultante dalla combinazione del vento reale e dalla velocità dell'imbarcazione stessa. Quando un'unità a vela si muove a favore di vento, ossia ha il vento che soffia direttamente da poppa, il vento apparente è la differenza tra il vento reale e la velocità di navigazione dell'imbarcazione, non la somma. Questo perché il vento reale e la velocità di navigazione dell'imbarcazione sono in direzioni opposte: il vento soffia verso poppa mentre l'imbarcazione avanza. Se si sommasse il vento reale e quello di velocità, si otterrebbe un risultato erroneo. Ad esempio, se il vento reale soffia a 10 nodi e l'imbarcazione avanza a 5 nodi, il vento apparente sarà percepito come un vento di 5 nodi (10 nodi di vento reale meno 5 nodi di velocità dell'imbarcazione).",
@@ -18008,7 +18008,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 32,
     question:
-      'In condizioni di timone al centro, quando il centro velico è allineato con il centro di deriva, l\'unità  a vela si definisce "neutra" (né poggiera né orziera).',
+      'In condizioni di timone al centro, quando il centro velico è allineato con il centro di deriva, l\'unità a vela si definisce "neutra" (né poggiera né orziera).',
     answer: 1,
     description:
       "Nel contesto della navigazione a vela, il centro velico rappresenta il punto di applicazione della risultante delle forze aerodinamiche generate dalle vele, mentre il centro di deriva è il punto di applicazione della risultante delle forze idrodinamiche generate dalla carena e dal timone che agiscono lateralmente su uno scafo. Quando il centro velico è perfettamente allineato con il centro di deriva e il timone è mantenuto al centro, i momenti generati dalle due forze sono equilibrati. Questo significa che non c'è nessuna tendenza a far ruotare l'imbarcazione né verso il vento (orzare) né in direzione opposta (poggiare), rendendo l'unità a vela neutra dal punto di vista del comportamento alla conduzione. Il bilanciamento ottenuto semplifica il mantenimento della rotta senza necessitare di correzioni continue con il timone.",
@@ -18080,7 +18080,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 41,
     question:
-      "l'albero di un'unità a vela  inclinato verso poppa rende la stessa tendenzialmente orziera.",
+      "l'albero di un'unità a vela inclinato verso poppa rende la stessa tendenzialmente orziera.",
     answer: 1,
     description:
       "L'inclinazione dell'albero di un'unità a vela verso poppa influenza la manovrabilità della barca, rendendola tendenzialmente orziera. Questo effetto si verifica perché un albero inclinato all'indietro sposta il centro velico, ovvero il punto in cui si esercita la forza del vento sulle vele, verso poppa. Quando il centro velico si trova più a poppa rispetto al centro di deriva, cioè il punto in cui le resistenze idrodinamiche della deriva e della chiglia si concentrano, si crea un momento di forza che tende a fare orzare la barca. \"Orzare\" significa che la prua della barca tende a puntare verso il vento, rendendo necessaria una continua correzione del timone per mantenere la rotta desiderata. Questa configurazione aumenta così la necessità di azioni correttive da parte del timoniere.",
@@ -18088,7 +18088,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 42,
     question:
-      "L'albero di un'unità a vela  inclinato verso prua rende la stessa tendenzialmente poggiera.",
+      "L'albero di un'unità a vela inclinato verso prua rende la stessa tendenzialmente poggiera.",
     answer: 1,
     description:
       "L'albero di un'unità a vela inclinato verso prua, una situazione conosciuta come \"rake negativo,\" influisce sul comportamento dell'imbarcazione. Nella nautica, il \"rake\" è l'inclinazione dell'albero rispetto ad un asse verticale immaginario. Normalmente, un lieve rake negativo (inclinazione verso prua) può causare una variazione nell'equilibrio della barca, influendo su come il vento interagisce con le vele e il loro centro velico.\n\nQuando l'albero è inclinato verso prua, il centro velico, che è il punto dove si può considerare che agisca la forza del vento sulle vele, si sposta verso prua rispetto al centro di deriva, che è il punto in cui agiscono le forze idrodinamiche opposte a quelle del vento. Questa nuova disposizione fa sì che l'equilibrio della barca cambi, generando un momento convesso che tende a ruotare la prua della barca sopravvento.\n\nQuesto effetto fa sì che la barca abbia una naturale tendenza a girare verso il vento, una condizione nota come \"poggiere\" in termini nautici. Un'imbarcazione poggiera è generalmente più facile da manovrare perché tende automaticamente a correggere la rotta verso il vento in caso di vento in aumento, ma può richiedere una maggiore attenzione per mantenere una rotta precisa sotto certe condizioni.\n\nDal punto di vista dell'esame per la patente nautica, è importante comprendere come le forze aerodinamiche e idrodinamiche si bilanciano e come le variazioni nell'assetto dell'albero influenzano il comportamento dell'imbarcazione. L'inclinazione dell'albero è pertanto un elemento cruciale nella gestione e nella regolazione della barca a vela.",
@@ -18144,7 +18144,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 49,
     question:
-      "Per andatura si intende la direzione verso cui procede un'unità  a vela rispetto alla direzione di provenienza del vento.",
+      "Per andatura si intende la direzione verso cui procede un'unità a vela rispetto alla direzione di provenienza del vento.",
     answer: 1,
     description:
       'Il termine "andatura" si riferisce specificamente alla direzione che un\'imbarcazione a vela prende rispetto alla direzione di provenienza del vento. In pratica, questo concetto aiuta a determinare l\'angolo formato tra la direzione del vento e la prua della barca. Esistono diverse andature, ciascuna con caratteristiche e tecniche di navigazione proprie, che vanno dal "vento in poppa" (vento proveniente da dietro l\'imbarcazione) fino alla "bolina stretta" (vento proveniente quasi di fronte), passando per intermedie come il traverso e il lasco. Comprendere le andature è fondamentale per una navigazione efficace e sicura, poiché influisce direttamente sulla velocità e sulla stabilità della barca, nonché sulla gestione delle vele e del timone.',
@@ -18160,7 +18160,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 51,
     question:
-      'Si chiama "lasco" l\'andatura in cui l\'unità  a vela procede con una direzione di rotta che forma un angolo di circa 135° rispetto alla direzione del vento reale.',
+      'Si chiama "lasco" l\'andatura in cui l\'unità a vela procede con una direzione di rotta che forma un angolo di circa 135° rispetto alla direzione del vento reale.',
     answer: 1,
     description:
       "Il termine \"lasco\" si riferisce a una specifica andatura della barca a vela in cui il vento proviene da una direzione che forma un angolo compreso tra 120° e 150° rispetto alla prua della barca. Questo significa che la barca procede con il vento a poppa, ma non direttamente alle sue spalle; piuttosto, il vento soffia da un angolo compreso tra la traversa e la poppa. La definizione fornita nella domanda, ossia un angolo di circa 135°, rientra esattamente in questo intervallo, giustificando pertanto la correttezza della risposta.\n\nNel dettaglio, il lasco è considerato un'andatura relativamente comoda e stabile perché le vele possono essere issate con un angolo ampio, riducendo le forze laterali che tenderebbero a inclinare la barca. Questo angolo di vento permette alle vele di sfruttare al meglio la portanza e la trazione risultante è efficace sia per avanzare che per mantenere una buona stabilità. Le andature comprese tra i 120° e i 180° rispetto alla direzione del vento includono il lasco, gran lasco e la poppa, con il gran lasco che è l'andatura più vicina al lasco, ma con un angolo poco più ampio rispetto al lasco stretto.\n\nComprendere le andature e i relativi angoli rispetto alla direzione del vento è fondamentale per la navigazione a vela, poiché permette di ottimizzare la velocità e la rotta dell'imbarcazione attraverso l'uso appropriato delle vele e delle manovre.",
@@ -18168,7 +18168,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 52,
     question:
-      'Si chiama "traverso" l\'andatura in cui l\'unità  a vela procede con una direzione di rotta che forma un angolo di 90° rispetto alla direzione del vento reale.',
+      'Si chiama "traverso" l\'andatura in cui l\'unità a vela procede con una direzione di rotta che forma un angolo di 90° rispetto alla direzione del vento reale.',
     answer: 1,
     description:
       "Il \"traverso\" rappresenta una delle andature fondamentali nella navigazione a vela e si verifica quando l'imbarcazione si muove perpendicolarmente rispetto alla direzione del vento. In termini più tecnici, l'angolo tra la rotta dell'imbarcazione e la direzione del vento reale è di 90°. \n\nQuesta andatura è notevolmente importante perché si distingue per un equilibrio tra forza del vento e capacità di controllo della vela, permettendo di sfruttare al meglio la potenza del vento senza eccessivo sbandamento dell’imbarcazione. A differenza di altre andature come il lasco o la bolina, il traverso generalmente offre una navigazione veloce e stabile, sfruttando efficacemente l'energia eolica. La terminologia e gli angoli di incidenza del vento sono aspetti fondamentali della teoria della vela, poiché determinano le prestazioni e le modalità di navigazione che un velista deve conoscere per condurre l'imbarcazione in modo efficiente e sicuro.",
@@ -18176,7 +18176,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 53,
     question:
-      'Si chiama "lasco" l\'andatura in cui l\'unità  a vela procede con una direzione di rotta che forma un angolo di circa 90° rispetto alla direzione del vento reale.',
+      'Si chiama "lasco" l\'andatura in cui l\'unità a vela procede con una direzione di rotta che forma un angolo di circa 90° rispetto alla direzione del vento reale.',
     answer: 0,
     description:
       "La risposta è corretta perché in navigazione a vela, l'andatura al lasco si riferisce a una rotta che forma un angolo tra 110° e 160° rispetto alla direzione del vento. Quando un'unità a vela procede con una direzione di rotta che forma un angolo di circa 90° rispetto al vento, si dice che sta navigando al traverso. Nell'andatura al traverso, il vento colpisce la barca perpendicolarmente al lato, permettendo generalmente una navigazione più veloce e stabile. L'andatura al lasco invece comporta un angolo maggiore rispetto al traverso, con il vento che spira più da poppa rispetto alla barca, rendendo la navigazione più confortevole e meno soggetta a sbandamenti. Essere precisi nelle definizioni delle andature è cruciale per la navigazione sicura ed efficiente, poiché influisce sul controllo della barca, sulla velocità e sulla stabilità.",
@@ -18328,7 +18328,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 72,
     question:
-      "Il piano velico è l'organizzazione delle vele di un'imbarcazione come da progetto ed è essenzialmente caratterizzato dal numero di alberi e dal tipo di vele a disposizione.",
+      "Il piano velico è l'organizzazione delle vele di un'unità come da progetto ed è essenzialmente caratterizzato dal numero di alberi e dal tipo di vele a disposizione.",
     answer: 1,
     description:
       "Il piano velico di un'imbarcazione rappresenta l'insieme delle vele e la loro disposizione secondo il progetto dell'imbarcazione stessa. Questo piano è determinato da due elementi principali: il numero di alberi presenti e il tipo di vele utilizzate. \n\nIl numero di alberi è un elemento fondamentale perché ogni albero può supportare uno o più tipi di vele (ad esempio, rande, fiocchi, gennaker, ecc.). Il tipo di vele determina come viene suddivisa la superficie velica tra le varie vele e come queste sono configurate per ottimizzare le prestazioni della barca in diverse condizioni di vento. \n\nIl progetto del piano velico deve bilanciare vari fattori, tra cui la stabilità dell'imbarcazione, la facilità di manovra e l'efficienza nella navigazione. Questo include considerazioni sul centro velico, che è il punto teorico dove si concentra la forza aerodinamica esercitata dal vento sulle vele, e il centro di deriva, che è il punto dove si applica la resistenza dell'acqua sulla carena e sulle appendici.\n\nPertanto, il piano velico non solo definisce l'aspetto e la disposizione delle vele, ma influisce direttamente sulle performance dell'imbarcazione e sul modo in cui deve essere gestita durante la navigazione.",
@@ -18352,7 +18352,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 75,
     question:
-      'Per "straorza" si intende l\'improvviso cambio di prua verso la direzione di provenienza del vento, causato da una raffica  o da un\'onda particolarmente intensa.',
+      'Per "straorza" si intende l\'improvviso cambio di prua verso la direzione di provenienza del vento, causato da una raffica o da un\'onda particolarmente intensa.',
     answer: 1,
     description:
       "Il termine \"straorza\" definisce una condizione critica nella navigazione a vela in cui l'imbarcazione subisce un'improvvisa deviazione della prua verso la direzione da cui proviene il vento. Questo fenomeno è innescato da eventi esterni, come raffiche di vento improvvise o onde di particolare intensità, che agiscono sulla stabilità della barca. La straorza può verificarsi quando il timoniere perde temporaneamente il controllo sulla rotta a causa della forza esterna che spinge l'imbarcazione verso il vento, rendendo più difficile mantenere la navigazione desiderata e aumentando il rischio di virate incontrollate. Questo evento può comportare seri problemi di sicurezza, richiedendo manovre correttive e pronte reazioni da parte dell'equipaggio per ristabilire l'assetto e la rotta. La profonda comprensione di questi fenomeni e la capacità di gestirli rapidamente sono essenziali per garantire la sicurezza e il controllo dell'imbarcazione in mare.",
@@ -18424,10 +18424,10 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 84,
     question:
-      'La forza di scarroccio e la forza di propulsione danno origine alla forza risultante generata dal vento sulla superificie velica.',
+      'La forza di scarroccio e la forza di propulsione hanno origine dalla forza risultante generata dal vento sulla superificie velica.',
     answer: 1,
     description:
-      "Quando si parla di scarroccio, ci si riferisce alla forza laterale generata dal vento che spinge lateralmente una barca a vela. La propulsione, invece, è la forza in avanti che la vela riceve dal vento. Queste due forze non agiscono in modo indipendente; piuttosto, si combinano per formare una forza risultante. Questa forza risultante è una combinazione vettoriale di entrambe le componenti di scarroccio e di propulsione. La forza risultante è ciò che effettivamente determina il movimento della barca sotto l'azione del vento, tenendo conto della direzione e della componente di ciascuna forza. Questo concetto è fondamentale nella navigazione a vela poiché permette di comprendere come ottimizzare l'assetto delle vele per navigare in maniera efficiente rispetto alla direzione del vento. Quindi, affermare che la forza di scarroccio e la forza di propulsione originano la forza risultante è corretto perché rappresentano le componenti principali che, combinate vettorialmente, determinano il comportamento della barca rispetto al vento.",
+      "Il vento che agisce sulla superficie velica genera una forza risultante, che si scompone in due componenti: la forza di propulsione, che spinge l'unità in avanti, e la forza di scarroccio (o sbandante), che la spinge lateralmente. Sono quindi le due componenti ad avere origine dalla risultante, e l'affermazione è vera.",
   },
   {
     id: 85,
@@ -18448,10 +18448,10 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 87,
     question:
-      "Lo spostamento del peso dell'equipaggio a bordo durante la navigazione a vela può servire a contrastare l'azione sbandante generata dallo scarroccio e dalla forza propulsiva.",
-    answer: 0,
+      "Lo spostamento del peso dell'equipaggio a bordo durante la navigazione a vela può servire a contrastare l'azione sbandante generata dal vento sulla superficie velica.",
+    answer: 1,
     description:
-      "Spostare il peso dell'equipaggio a bordo durante la navigazione a vela è una tecnica utilizzata principalmente per contrastare l'azione sbandante generata dalla forza propulsiva del vento sulle vele, non dallo scarroccio. Lo sbandamento è l'inclinazione della barca sotto la spinta del vento, e il posizionamento del peso dell'equipaggio in toeloop aumenta la stabilità riducendo questa inclinazione.\n\nLo scarroccio, d'altra parte, è un fenomeno diverso: rappresenta la deviazione laterale della barca rispetto alla sua rotta ideale a causa della spinta laterale del vento e dell'azione della corrente. Per contrastare lo scarroccio, si agisce prevalentemente sull'orientamento delle vele e della deriva, non sul peso dell'equipaggio. Quindi, la risposta corretta è \"falso\" perché lo spostamento del peso dell’equipaggio non ha diretta influenza sullo scarroccio ma piuttosto sull’inclinazione (sbandamento) dovuta alla forza propulsiva del vento.",
+      "La forza generata dal vento sulle vele ha una componente laterale che fa sbandare l'unità. Spostando il peso dell'equipaggio sopravento si crea un momento raddrizzante che contrasta lo sbandamento. L'affermazione è vera.",
   },
   {
     id: 88,
@@ -18473,9 +18473,9 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
     id: 90,
     question:
       "E' meglio evitare un'impostazione troppo poggera di un'unità perché tale impostazione limita notevolmente l'azione del timone.",
-    answer: 0,
+    answer: 1,
     description:
-      'Un’impostazione troppo poggera di un’unità si riferisce a un assetto con la prua troppo sottovento, causato da un eccesso di lasco nelle vele. In questa situazione, il centro velico si sposta troppo verso poppa rispetto al centro di deriva, causando sbilanciamento e una tendenza della barca ad orzare spontaneamente.\n\nQuesto sbilanciamento non necessariamente limita l’azione del timone. In realtà, un’impostazione troppo poggera può rendere la barca difficile da manovrare perché il timone deve lavorare costantemente per correggere la rotta e contrastare la tendenza ad orzare. Il timone rimane comunque efficace, ma necessita di correzioni continue che possono rendere la conduzione stancante e meno efficiente.\n\nQuindi, affermare che un\'impostazione troppo poggera limita "notevolmente" l\'azione del timone è incorretto. Il vero problema è che rende la barca più difficile da governare e può comportare una navigazione meno efficiente e più faticosa.',
+      "Un'unità troppo poggera tende ad allontanare la prua dal vento e obbliga a tenere il timone costantemente angolato per mantenere la rotta. Così il timone frena l'unità e ha poco margine residuo per manovrare, quindi la sua azione risulta limitata. Per questo un'impostazione troppo poggera va evitata, e l'affermazione è vera.",
   },
   {
     id: 91,
@@ -18488,7 +18488,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 92,
     question:
-      "E' meglio preferire un'impostazione orziera di un'unità a vela perché tale impostazione favorisce le prestazioni.",
+      "E' meglio preferire un'impostazione leggermente orziera di un'unità a vela perché tale impostazione favorisce le prestazioni e la sicurezza a bordo.",
     answer: 1,
     description:
       "In navigazione a vela, l'impostazione orziera dell'unità, ovvero il posizionamento della barca con la prua rivolta verso il vento, è spesso preferibile per ottimizzare le prestazioni. Questo perché navigare con un angolo di bolina (ossia con il vento proveniente da prua) permette di raggiungere una maggiore velocità di avanzamento rispetto ad altre andature. Inoltre, in tale configurazione, le vele sono più tese e la portanza generata è maggiore, migliorando l'efficienza aerodinamica.\n\nIn condizioni ottimali, una barca ben orzata avrà un equilibrio migliore tra forza propulsiva e resistenza, permettendo un controllo più preciso della direzione e una stabilità superiore. Questa impostazione è cruciale nelle regate, dove la velocità e la manovrabilità sono fattori determinanti per il successo. La capacità di risalire il vento efficacemente riduce anche la necessità di compiere lunghi bordi controvento, rendendo la navigazione complessivamente più efficiente.",
@@ -18512,7 +18512,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 95,
     question:
-      "Lascare la drizza e la base della randa aumenta la concavità della vela (grasso) e le fa  assumere una configurazione adatta all'andatura in fil di ruota.",
+      "Lascare la drizza e la base della randa aumenta la concavità della vela (grasso) e le fa assumere una configurazione adatta all'andatura in fil di ruota.",
     answer: 1,
     description:
       'Lascare la drizza e la base della randa significa allentare le cime che tendono la vela dall\'alto (drizza) e dalla parte inferiore (base o inferitura). Questa azione permette alla vela di avere più libertà e quindi di gonfiarsi maggiormente, aumentando la sua concavità o "grasso". Una vela con maggiore concavità è più efficiente per andature con il vento in poppa, come nel caso dell\'andatura in fil di ruota, perché riesce a catturare e sfruttare meglio il flusso del vento che proviene direttamente da poppa, generando una maggiore spinta propulsiva.',
@@ -18584,7 +18584,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 104,
     question:
-      "Le crocette garantiscono  un'adeguato punto di forza e ritenuta delle scotte sul piano di coperta.",
+      "Le crocette garantiscono un'adeguato punto di forza e ritenuta delle scotte sul piano di coperta.",
     answer: 0,
     description:
       "Le crocette non hanno alcuna relazione diretta con le scotte. Esse sono strutture montate sui lati dell'albero di una barca a vela che sporgono trasversalmente e hanno la funzione di fornire supporto aggiuntivo e aumentare la stabilità dell'albero allungando il punto di attacco delle sartie (cavi di sostegno laterali). Le scotte, invece, sono cime usate per regolare la posizione delle vele. L'adeguata ritenuta delle scotte sul piano di coperta è garantita da sistemi come winch, stopper e bozzelli. Pertanto, attribuire alle crocette la funzione di supporto delle scotte è errato.",
@@ -18616,7 +18616,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 108,
     question:
-      "La  balumina è il lato più corto della randa, che si introduce all'interno della canaletta del boma.",
+      "La balumina è il lato più corto della randa, che si introduce all'interno della canaletta del boma.",
     answer: 0,
     description:
       "La balumina è effettivamente una parte della randa, ma non è il lato che si introduce nella canaletta del boma. La balumina è il lato posteriore (o libera) della randa, che corre dall'angolo di penna all'angolo di scotta. Questo lato è caratterizzato da una forma spesso leggermente curva per ottimizzare l'aerodinamica della vela. Il lato della randa che si introduce nella canaletta del boma è chiamato inferitura. Questa è la parte inferiore della vela, che corre dall'angolo di mura all'angolo di scotta e che serve a fissare la vela al boma, consentendo di regolare e mantenere la corretta tensione e forma della vela.",
@@ -18696,7 +18696,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 118,
     question:
-      "Il genoa (o genova) oltrepassa l'albero verso poppa fino a una lunghezza generalmente pari al 50% della distanza fra l'albero e il punto di mura .",
+      "Il genoa (o genova) oltrepassa l'albero verso poppa fino a una lunghezza generalmente pari al 50% della distanza fra l'albero e il punto di mura.",
     answer: 1,
     description:
       "Il genoa (o genova) è una particolare tipologia di vela di prua che si estende oltre l'albero verso poppa, sovrapponendosi parzialmente alla randa. La caratteristica distintiva del genoa è la lunghezza della sua base (cioè la distanza tra il punto di mura e il punto di scotta). Questa lunghezza è generalmente pari o superiore al 50% della distanza tra l'albero e il punto di mura. A differenza del fiocco, che ha una base più corta e rimane davanti o a filo dell'albero, il genoa ha una base che si prolunga oltre l'albero fino a una estensione significativa verso poppa, il che gli permette di catturare più vento, aumentando il rendimento dell'imbarcazione in termini di velocità, soprattutto in condizioni di vento leggero. Questa caratteristica strutturale permette alla vela di avere una maggiore superficie esposta, ottimizzando la potenza propulsiva. Per garantire che il genoa sia efficace, la sua dimensione deve essere tale da consentire una sovrapposizione sufficiente con la randa, senza però ostacolare eccessivamente la gestione della vela stessa o compromettere la manovrabilità dell'imbarcazione.",
@@ -18766,7 +18766,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   },
   {
     id: 127,
-    question: 'Tra le manovre fisse vi sono  drizze e scotte.',
+    question: 'Tra le manovre fisse vi sono drizze e scotte.',
     answer: 0,
     description:
       "La risposta corretta è \"falso\" perché le manovre fisse e le manovre correnti sono due categorie distinte. Le manovre fisse sono costituite da elementi immobili o semi-permanenti utilizzati per sostenere l'albero e mantenere la stabilità dell'imbarcazione. Comprendono strutture come sartie, stralli e paterazzi. Le manovre correnti, invece, sono utilizzate per regolare le vele e altre parti mobili della barca durante la navigazione. Le drizze (utilizzate per alzare e abbassare le vele) e le scotte (utilizzate per regolare l'angolo delle vele rispetto al vento) fanno parte delle manovre correnti, non delle manovre fisse.",
@@ -18806,7 +18806,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 132,
     question:
-      'Il cunningham assolve la funzione  di porre in tensione la parte prodiera bassa della randa, mediante un paranco verticale.',
+      'Il cunningham assolve la funzione di porre in tensione la parte prodiera bassa della randa, mediante un paranco verticale.',
     answer: 1,
     description:
       "Il cunningham è un punto di regolazione della vela che permette di modificare la tensione della parte inferiore della randa, vicino al bordo d'attacco. Questo sistema consiste in un paranco che si collega alla parte inferiore della randa e tira verticalmente verso il basso. Aumentando la tensione, il cunningham spiana la vela, riducendo le pieghe e migliorando l'aerodinamica, specialmente in condizioni di vento forte. Specificamente, la funzione del cunningham è di alterare la curvatura (camber) della vela, spostando il grasso più in avanti e abbassando il punto di massima profondità, ciò consente una regolazione fine della forma della vela per ottimizzare le prestazioni e la propulsione. Questo tipo di controllo è fondamentale per mantenere la barca bilanciata e per garantire che la vela lavori efficacemente in diverse condizioni di vento.",
@@ -18830,7 +18830,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 135,
     question:
-      'Le scotte devono essere avvolte intorno al tamburo  del winch sempre in senso orario, ponendo particolare attenzione per evitare la sovrapposizione dei "colli".',
+      'Le scotte devono essere avvolte intorno al tamburo del winch sempre in senso orario, ponendo particolare attenzione per evitare la sovrapposizione dei "colli".',
     answer: 1,
     description:
       'Le scotte sono cime utilizzate per regolare le vele nelle imbarcazioni a vela. Avvolgere le scotte intorno al tamburo del winch in senso orario è fondamentale per vari motivi. Innanzitutto, i winch sono generalmente progettati per operare efficacemente con una rotazione oraria, offrendo la massima leva e potenza per la trazione quando si manovra la scotta. Ciò consente di ottenere una maggiore tensione sulla vela con uno sforzo minore.\n\nEvitare la sovrapposizione dei "colli" (giri di cima) è altrettanto importante. Quando una cima si sovrappone a un\'altra, può causare un inceppamento o un blocco del winch, rendendo difficile o impossibile regolare la scotta in modo efficace. Questo non solo compromette la capacità di controllo dell\'imbarcazione, ma può anche comportare rischi per la sicurezza durante manovre critiche, specialmente in condizioni di vento forte o mare agitato.\n\nIn sintesi, avvolgere le scotte in senso orario senza sovrapposizioni assicura un funzionamento ottimale del winch, migliorando il controllo delle vele e garantendo la sicurezza delle operazioni a bordo.',
@@ -18930,7 +18930,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 148,
     question:
-      'Il set di vele standard di un catamarano è formato da  randa, fiocco e gennaker.',
+      'Il set di vele standard di un catamarano è formato da randa, fiocco e gennaker.',
     answer: 1,
     description:
       "I catamarani da diporto e da regata sono spesso dotati di un set di vele standard che include la randa, il fiocco e il gennaker. La randa è la vela principale, posizionata sull'albero principale, e fornisce gran parte della forza propulsiva. Il fiocco è la vela di prua che lavora in combinazione con la randa per ottimizzare le prestazioni complessive dell'imbarcazione, migliorando il bilanciamento e la manovrabilità, specialmente con il vento al traverso o al lasco. Il gennaker è una vela asimmetrica utilizzata prevalentemente nelle andature portanti (dal lasco alla poppa), fornendo un'ulteriore spinta grazie alla sua grande superficie e alla capacità di sfruttare meglio il vento nelle andature più ampie. La combinazione di queste tre vele permette di affrontare una vasta gamma di condizioni di vento, rendendo il set versatile ed efficiente per le diverse necessità di navigazione.",
@@ -18946,7 +18946,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 150,
     question:
-      'I garrocci sono gli specifici moschettoni che consentono di fissare il lato prodiero del genoa e del fiocco  allo strallo di prua.',
+      'I garrocci sono gli specifici moschettoni che consentono di fissare il lato prodiero del genoa e del fiocco allo strallo di prua.',
     answer: 1,
     description:
       "I garrocci sono dispositivi che vengono utilizzati per fissare il lato prodiero delle vele di prua, come il genoa e il fiocco, allo strallo di prua. Lo strallo di prua è un cavo teso tra la prua della barca e la parte superiore dell'albero per stabilizzare l'alberatura e fornire supporto per le vele di prua. I garrocci sono generalmente piccoli moschettoni o anelli metallici che scivolano lungo questo cavo, permettendo di issare e ammainare la vela facilmente. Utilizzando i garrocci, si assicura che la vela sia ben fissata allo strallo, migliorando la manovrabilità e la sicurezza durante la navigazione. Questo meccanismo permette un'adeguata distribuzione delle forze che agiscono sulla vela e contribuisce alla tenuta del rigging complessivo dell'imbarcazione.",
@@ -19045,7 +19045,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 163,
     question:
-      "Le manovre necessarie all'uso dello spinnaker sono scotta, spring, vang, borosa e  meolo del tangone.",
+      "Le manovre necessarie all'uso dello spinnaker sono scotta, spring, vang, borosa e meolo del tangone.",
     answer: 0,
     description:
       "Lo spinnaker è una vela utilizzata soprattutto per la navigazione di poppa e di traverso, in condizioni di vento favorevole. Le manovre necessarie per il corretto utilizzo dello spinnaker includono specifici cavi e attrezzature che non coincidono esattamente con quelli citati nella domanda. \n\nIn dettaglio, le vere manovre per lo spinnaker sono:\n- **Scotta dello spinnaker**: cavo utilizzato per regolare la tensione e l'angolazione della vela rispetto al vento.\n- **Drizza dello spinnaker**: cavo che serve per sollevare e abbassare lo spinnaker dall'albero.\n- **Braccio dello spinnaker**: cavo che aiuta a posizionare e stabilizzare la vela dal lato del tangone.\n- **Tangone**: asta che tiene aperto lo spinnaker, fissata all'albero e al braccio dello spinnaker.\n- **Borose**: cavi che potrebbero far parte della regolazione del tangone, ma sono più spesso associati alla regolazione della randa.\n- **Meolo del tangone**: spesso viene chiamato punto di aggancio del tangone all'albero o alla barca.\n\nSpring e vang non sono direttamente utilizzati per lo spinnaker. Lo spring è usualmente un cavo di ormeggio per compensare il tiro su vari punti della barca, mentre il vang è un cavo/macchinario utilizzato per regolare l'altezza del boma della randa, non dello spinnaker.\n\nPertanto, dire che le manovre per l'uso dello spinnaker includono scotta, spring, vang, borosa e meolo del tangone è errato perché non completa e specifica le attrezzi e cavi principali realmente coinvolti nelle operazioni con lo spinnaker.",
@@ -19244,7 +19244,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 188,
     question:
-      'Per poggiare è necessario porre la barra del timone sopravento ossia dalla parte opposta rispetto alla randa.',
+      'Con timone a barra per poggiare è necessario porre la barra del timone sopravento ossia dalla parte opposta rispetto alla randa.',
     answer: 1,
     description:
       "Per poggiare, ovvero allontanarsi dalla direzione del vento, un'azione fondamentale che induce la barca a cambiare rotta avvicinandosi alla direzione del vento, è necessario spostare la barra del timone sopravento, ossia dalla parte opposta rispetto alla randa. Questo movimento fa sì che il timone sbilanci la poppa sottovento e indirizzi la prua della barca verso il lato opposto al vento. Il concetto chiave qui è che la barra del timone dirige la poppa nella direzione opposta rispetto al movimento desiderato della prua. In sostanza, spostando la barra del timone verso sopravento, si induce la poppa verso quella stessa direzione, facendo sì che la prua si muova sopravento. Questo è coerente con i principi della meccanica del timone e con le manovre di navigazione a vela, dove il controllo della direzione è ottenuto alterando l'equilibrio della forza del vento sulle vele e sul timone.",
@@ -19252,7 +19252,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 189,
     question:
-      'Per poggiare è necessario porre la barra del timone sottovento ossia dallo stesso lato della randa.',
+      'Con timone a barra per poggiare è necessario porre la barra del timone sottovento ossia dallo stesso lato della randa.',
     answer: 0,
     description:
       "La risposta è corretta perché quando si parla di poggiare, ci si riferisce a far girare la prua della barca verso una direzione più lontana dal vento, cioè fare un angolo maggiore con la direzione del vento. In questo caso, per ottenere questo effetto, la barra del timone deve essere posta sopravento, ossia dalla parte opposta alla randa. Ponendo la barra del timone sottovento, la poppa della barca si sposterà verso sottovento, facendo girare la prua sopravento e quindi orzando, che è l'azione opposta a poggiare. Questo accade perché il movimento della barra del timone crea una variazione nella direzione della forza di idrodinamica agendo sulla pala del timone, la quale influisce sulla direzione di marcia dello scafo della barca.",
@@ -19299,7 +19299,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   },
   {
     id: 195,
-    question: 'La virata è  la manovra per evitare un ostacolo.',
+    question: 'La virata è la manovra per evitare un ostacolo.',
     answer: 0,
     description:
       "Nel contesto della navigazione, la virata è una manovra che implica cambiare la direzione dell'imbarcazione attraverso il movimento del timone o delle vele. Questa manovra viene solitamente eseguita per correggere la rotta, seguire un percorso specifico o navigare in direzioni diverse rispetto al vento. Al contrario, per evitare un ostacolo, si utilizzano manovre specifiche di evitamento, come la virata d'emergenza, che comporta un cambiamento di rotta rapido e significativo o la riduzione di velocità, piuttosto che una semplice virata. Pertanto, dire che la virata è la manovra principale per evitare un ostacolo è impreciso perché la virata è una manovra di routine utilizzata per molteplici scopi, non specificamente per l'evitamento di ostacoli.",
@@ -19354,7 +19354,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 202,
     question:
-      'Genoa (o genova) e fiocco si armano allo stesso modo perché  hanno, in generale, lo stesso punto di mura nonché risultano inferiti al medesimo strallo.',
+      'Genoa (o genova) e fiocco si armano allo stesso modo perché hanno, in generale, lo stesso punto di mura nonché risultano inferiti al medesimo strallo.',
     answer: 1,
     description:
       "Il Genoa (o genova) e il fiocco sono entrambi vele di prua che si utilizzano su una barca a vela e condividono alcune caratteristiche strutturali. Entrambe queste vele si armano, cioè si montano, sullo stesso punto di mura, che è la base anteriore della vela dove la vela viene fissata alla barca. Questo punto si trova generalmente sull'attacco dello strallo di prua, una linea tesa tra la prua e l'albero per fornire stabilità e supporto alle vele di prua. Inferire una vela significa fissarla in modo che segua un cavo o una guida, in questo caso lo strallo. Poiché sia il Genoa sia il fiocco utilizzano lo stesso punto di mura e vengono inferiti al medesimo strallo, il procedimento di armo è molto simile per entrambe le vele. La differenza principale tra il Genoa e il fiocco è la loro dimensione e forma: il Genoa è più grande e si estende oltre l'albero, mentre il fiocco è più ridotto in dimensioni. Tuttavia, queste differenze non incidono sul metodo di armo, che rimane sostanzialmente identico per entrambe le vele.",
@@ -19378,7 +19378,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 205,
     question:
-      'Il dispositivo solitamente utilizzato per agganciare la drizza alla penna è un moschettone impiombato alla sommità della drizza stessa.',
+      'Il dispositivo solitamente utilizzato per agganciare la drizza alla penna è un moschettone impiombato alla drizza stessa.',
     answer: 1,
     description:
       "La drizza è una cima utilizzata per issare vele, bandiere o altre attrezzature sull'albero di una barca a vela. La penna è l'estremità superiore della vela. Il termine \"impiombato\" si riferisce a una tecnica in cui una cima viene intrecciata o agganciata in modo sicuro per formare un occhio o un anello, consentendo un collegamento affidabile e resistente.\n\nUn moschettone è un dispositivo di chiusura con una molla, solitamente in metallo, che permette l'apertura e la chiusura rapida. È progettato per sopportare carichi notevoli, resistendo a trazioni elevate. Nella pratica nautica, questo tipo di dispositivo garantisce un aggancio rapido e sicuro tra la drizza e la penna, permettendo di issare o ammainare velocemente la vela senza il rischio che si sganci accidentalmente. Inoltre, il moschettone impiombato alla drizza facilita le operazioni rendendo meno probabile che la cima si attorcigli o si danneggi nel punto di ancoraggio.",
@@ -19450,7 +19450,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 214,
     question:
-      'La manovra denominata "mettersi alla cappa" consiste in una particolare tecnica che consente di navigare a velocità ridotta utilizzando l\'ancora galleggiante.',
+      'La manovra denominata "mettersi alla cappa" consiste in una particolare tecnica che consente di navigare a velocità ridotta utilizzando l\'ancora galleggiante filata di poppa.',
     answer: 0,
     description:
       'Mettersi alla cappa è una manovra utilizzata principalmente nelle navigazioni a vela durante condizioni meteo avverse per stabilizzare l\'imbarcazione, ridurre la deriva e permettere di affrontare il mare in modo più sicuro. In questa manovra, la barca viene fatta avanzare lentamente contro il vento con la randa ridotta (o anche solo con il fiocco) mantenendo il timone controventato. Non si usa l\'ancora galleggiante per questa manovra. L’ancora galleggiante, che è una sorta di cono di tessuto o materiale resistente che si apre in acqua, viene invece usata per rallentare l’avanzamento dell’imbarcazione in condizioni estreme, ma non è parte della tecnica di "mettersi alla cappa". La risposta corretta è quindi "falso" perché l\'ancora galleggiante non è utilizzata nella manovra di mettersi alla cappa.',
@@ -19546,7 +19546,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 226,
     question:
-      "La virata è la  manovra mediante la quale l'unità  a vela si appresta ad ammainare lo spinnaker.",
+      "La virata è la manovra mediante la quale l'unità a vela si appresta ad ammainare lo spinnaker.",
     answer: 0,
     description:
       "La virata è una manovra in cui l'imbarcazione a vela cambia direzione portando la prua attraverso il vento, passando quindi da un bordo all'altro. Lo spinnaker, d'altro canto, è una vela specificamente progettata per la navigazione con il vento proveniente da poppa (dietro l'imbarcazione). Dato che lo spinnaker è utilizzato principalmente per andature portanti (come lasco e poppa), non ha una funzione diretta in una virata, che è una manovra associata a andature più prossime al vento (bolina). Di conseguenza, la manovra per ammainare (riporre) lo spinnaker non è direttamente correlata alla virata. Per ammainare lo spinnaker, l'equipaggio esegue una serie di azioni specifiche che non implicano necessariamente di cambiare il bordo mediante una virata.",
@@ -19593,7 +19593,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 232,
     question:
-      "Se due unità navigano a vela  con mure diverse (una a sinistra e l'altra a dritta), ha la precedenza chi prende il vento a dritta.",
+      "Se due unità navigano a vela con mure diverse (una a sinistra e l'altra a dritta), ha la precedenza chi prende il vento a dritta.",
     answer: 1,
     description:
       "In regata e durante la navigazione a vela, il diritto di precedenza tra due barche che navigano con mure diverse è regolato dalla Regola 10 del Regolamento Internazionale per Prevenire gli Abbordi in Mare (COLREGs). Secondo questa regola, quando due imbarcazioni a vela convergono con mure diverse, ha la precedenza l'imbarcazione che ha il vento sulla mure a dritta. La ragione dietro questa norma è che la barca con mure a sinistra ha una migliore visibilità dell'imbarcazione con mure a dritta, quindi è più semplice per essa evitare una possibile collisione. Mure a dritta significa che il vento proviene dalla parte destra dell'imbarcazione. Questa disposizione garantisce una chiara e semplice regola di precedenza che riduce i rischi di collisione e migliora la sicurezza della navigazione a vela.",
@@ -19601,7 +19601,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 233,
     question:
-      "Se due unità navigano a vela su rotte opposte, quella che ha il vento sulla sinistra deve  lasciare libera la rotta all'altra.",
+      "Se due unità navigano a vela su rotte opposte, quella che ha il vento sulla sinistra deve lasciare libera la rotta all'altra.",
     answer: 1,
     description:
       "Il regolamento internazionale per prevenire gli abbordi in mare (COLREG) stabilisce che due imbarcazioni a vela che navigano in rotta di collisione devono prendere delle misure per evitare l'abbordo. In particolare, se le due imbarcazioni provengono da direzioni opposte e hanno il vento da parti differente, l'imbarcazione che ha il vento proveniente dalla sinistra (babordo) deve cedere il passo all'imbarcazione che ha il vento da destra (dritta). Questo principio è stabilito per evitare confusioni e collisioni, fornendo una regola chiara e semplice da seguire. Avere il vento da babordo generalmente significa che l'imbarcazione potrebbe avere meno manovrabilità rispetto a quella che ha il vento da dritta, rendendo più sicuro per la prima cedere il passo.",
@@ -19609,7 +19609,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 234,
     question:
-      "Se un'unità con il vento sulla sinistra vede un'altra unità a vela sopravento e non può stabilire con sicurezza se questa abbia il vento  sulla  sinistra o sulla dritta, deve  manovrare in modo da lasciare libera la rotta .",
+      "Se un'unità con il vento sulla sinistra vede un'altra unità a vela sopravento e non può stabilire con sicurezza se questa abbia il vento sulla sinistra o sulla dritta, deve manovrare in modo da lasciare libera la rotta.",
     answer: 1,
     description:
       "Nel navigare a vela, una delle regole fondamentali del Codice Internazionale dei Segnali è che un'unità a vela con il vento sulla sinistra deve cedere il passo a un'unità con il vento sulla destra. Questo perché l'unità con il vento sulla sinistra è considerata \"andare in mure a sinistra\" e deve dare precedenza a quella \"in mure a dritta\". Quando due imbarcazioni a vela si incrociano e una delle due non riesce a determinare con certezza se l'altra sta navigando con il vento sulla sinistra o sulla destra (ad esempio, a causa della distanza o delle condizioni di visibilità), la sicurezza e la prevenzione di collisioni impongono che l'unità con il vento sulla sinistra effettui una manovra per lasciare libera la rotta. Questa precauzione è fondamentale per evitare il rischio di collisioni e garantire la sicurezza sulla navigazione.",
@@ -19672,7 +19672,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 242,
     question:
-      'La ritenuta del boma è quella manovra che opportuno utilizzare per evitare la strambata nelle andature di granlasco e giardinetto.',
+      'La ritenuta del boma è quella manovra che si può utilizzare per evitare la strambata nelle andature di granlasco e giardinetto.',
     answer: 1,
     description:
       "Durante la navigazione a vela, evitare una strambata accidentale è cruciale per la sicurezza e il controllo dell'imbarcazione. La strambata è una manovra in cui la randa passa rapidamente da un lato all'altro dell'imbarcazione quando questa cambia rotta, attraversando il vento di poppa. Questo può essere pericoloso perché il boma (il braccio orizzontale al quale è fissata la base della randa) può spostarsi violentemente, causando danni all'imbarcazione o ferendo gli occupanti.\n\nLa ritenuta del boma è una manovra specifica che viene utilizzata per prevenire una strambata non intenzionale, tenendo il boma fermo e impedendo alla randa di spostarsi improvvisamente. Questa manovra è particolarmente importante durante le andature portanti come il granlasco e il giardinetto. Nella navigazione a vela, il granlasco è un'andatura in cui il vento soffia da dietro ma con un angolo rispetto alla poppa, mentre il giardinetto è un'andatura ancora più vicina al vento in poppa.\n\nPer eseguire la ritenuta del boma, si utilizza una cima, chiamata ritenuta, fissata all'estremità del boma e poi vincolata a un punto saldo sulla coperta della barca. In questo modo, si tiene il boma fermo in posizione, riducendo il rischio di una strambata accidentale. Utilizzare la ritenuta del boma è quindi altamente consigliato per mantenere la sicurezza e il controllo dell'imbarcazione in queste particolari andature.",
@@ -19680,10 +19680,10 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   {
     id: 243,
     question:
-      'Tendenzialmente, in caso di aumento del vento, si riduce per primo il genoa (o genova) e poi a seguire la randa.',
+      "In caso di aumento del vento, riducendo la randa si diminuisce la tendenza orziera dell'unità.",
     answer: 1,
     description:
-      "Quando si naviga a vela, la gestione delle vele è cruciale per mantenere il controllo dell'imbarcazione e garantire la sicurezza dell'equipaggio. In caso di aumento del vento, ridurre la superficie velica aiuta a evitare eccessivo sbandamento e, potenzialmente, situazioni pericolose.\n\nIl genoa, grazie alla sua grande superficie e alla sua posizione più avanzata rispetto alla randa, ha un'influenza significativa sul comportamento dell'imbarcazione. Ridurre per primo il genoa consente di abbattere la spinta propulsiva principale, contribuendo a stabilizzare l'imbarcazione in condizioni di vento crescenti. Questa azione permette di mantenere un miglior equilibrio tra la prua e la poppa ed evitare che il timone perda efficacia.\n\nLa riduzione della randa viene effettuata successivamente in quanto la randa, generalmente più piccola e posizionata più centralmente, ha un impatto minore sul bilanciamento laterale dell'imbarcazione. Ridurre prima il genoa e poi la randa consente anche di evitare il rischio di eccessivo orzamento (spostamento improvviso della prua verso il vento) o poggiare in modo incontrollato (spostamento della prua lontano dal vento).\n\nIn sintesi, la sequenza di riduzione delle vele descritta migliora la manovrabilità e la sicurezza dell'imbarcazione in caso di vento forte, rendendo questa pratica una buona norma di navigazione.",
+      "Con l'aumento del vento la randa, posta a poppavia del centro di deriva, accentua la tendenza dell'unità a orzare. Riducendo la randa (per esempio prendendo una mano di terzaroli) il centro velico si sposta verso prua e la tendenza orziera diminuisce. L'affermazione è vera.",
   },
   {
     id: 244,
@@ -19711,7 +19711,7 @@ export const VELAQUIZZES: QuizVelaInterface[] = [
   },
   {
     id: 247,
-    question: 'Strambata e abbattuta  sono la stessa cosa.',
+    question: 'Strambata e abbattuta sono la stessa cosa.',
     answer: 0,
     description:
       "Strambata e abbattuta sono due manovre distinte nella navigazione a vela. La strambata, anche nota come gybe, è un’operazione intenzionale in cui si cambia la direzione della barca facendo passare la poppa attraverso il vento. Durante la strambata, il boma e le vele devono essere controllati attentamente per evitare movimenti bruschi e potenzialmente pericolosi. \n\nL’abbattuta, invece, si verifica quando la poppa della barca attraversa il vento in modo non intenzionale e, quindi, il boma e le vele passano violentemente da un lato all'altro. L’abbattuta può essere causata da una distrazione o da una raffica improvvisa di vento e può risultare molto pericolosa perché può far perdere il controllo dell’imbarcazione e danneggiare l’attrezzatura.\n\nNel contesto nautico, è fondamentale distinguere tra queste due manovre per la sicurezza e il controllo efficiente della barca. La strambata, se eseguita correttamente, è una manovra pianificata e sicura, mentre l’abbattuta rappresenta un errore o un evento accidentale.",
@@ -20519,6 +20519,7 @@ export const QUIZZES_5D: QuizCarteggio[] = [
       "Lat. 42° 32',3 N ÷ 42°32’,9 N   Long. 011°\n07',8 E ÷ 011°08’,4 E",
   },
 ];
+
 export const QUIZZES_4D: QuizCarteggio[] = [
   {
     id: 1,
