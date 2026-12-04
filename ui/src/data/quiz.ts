@@ -16787,7 +16787,7 @@ export const QUIZZES: QuizInterface[] = [
       "sì, in questo caso sussiste l'obbligo di patente nautica.",
     ],
     description:
-      "Entro 6 miglia dalla costa la patente nautica è obbligatoria se il motore supera 30 kW (40,8 CV) di potenza oppure i limiti di cilindrata dell'art. 39 del Codice della nautica da diporto, che variano secondo il tipo di motore. Per i motori a iniezione diretta il limite è 1.000 cc: un fuoribordo a iniezione diretta da 1.299 cc lo supera, quindi la patente è obbligatoria anche se la potenza è di soli 29 kW.",
+      'Entro 6 miglia la patente nautica è obbligatoria se la potenza supera 30 kW (40,8 CV) oppure se la cilindrata supera i limiti fissati per tipo di motore: 750 cc per il due tempi a carburazione, 900 cc per il due tempi a iniezione, 1.000 cc per il quattro tempi fuoribordo e 1.300 cc per il quattro tempi entrobordo. Un fuoribordo a iniezione diretta da 1.299 cc supera il limite di cilindrata previsto, quindi la patente è obbligatoria anche se la potenza è di soli 29 kW.',
   },
   {
     id: 1395,
