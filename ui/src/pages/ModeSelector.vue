@@ -64,9 +64,9 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
-import { token } from 'src/auth/state';
-import { fetchQuizProgress, type QuizKind } from 'src/api/quizProgress';
-import { getQuiz, type QuizHistory } from 'src/utils';
+import { token } from '@/auth/state';
+import { fetchQuizProgress, type QuizKind } from '@/api/quizProgress';
+import { getQuiz, type QuizHistory } from '@/utils';
 import { useRoute } from 'vue-router';
 const r = useRoute();
 const quizKind = r.params.mode as QuizKind;

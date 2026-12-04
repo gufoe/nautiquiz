@@ -22,5 +22,5 @@ import {
   showImportDialog,
   confirmImportLocalData,
   dismissImportPrompt,
-} from 'src/auth/state';
+} from '@/auth/state';
 </script>

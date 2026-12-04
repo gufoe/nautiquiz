@@ -1,14 +1,14 @@
-import { ApiError } from 'src/api/client';
-import { pushQuizAttempts } from 'src/api/quizAttempts';
-import { putQuizLists } from 'src/api/quizLists';
-import { token, user, restoreSession, logout } from 'src/auth/state';
-import { collectFavAndIssueListsFromLocal } from 'src/lib/localStorageSync';
-import { setLocalMutationHandler } from 'src/lib/localMutationBus';
+import { ApiError } from '@/api/client';
+import { pushQuizAttempts } from '@/api/quizAttempts';
+import { putQuizLists } from '@/api/quizLists';
+import { token, user, restoreSession, logout } from '@/auth/state';
+import { collectFavAndIssueListsFromLocal } from '@/lib/localStorageSync';
+import { setLocalMutationHandler } from '@/lib/localMutationBus';
 import {
   getQueuedQuizAttempts,
   hasQueuedQuizAttempts,
   removeQueuedQuizAttempts,
-} from 'src/lib/quizAttemptQueue';
+} from '@/lib/quizAttemptQueue';
 
 let syncTimer: ReturnType<typeof setTimeout> | null = null;
 let syncInFlight: Promise<void> | null = null;

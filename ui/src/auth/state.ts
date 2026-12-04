@@ -1,20 +1,20 @@
 import { ref } from 'vue';
-import { apiFetch, ApiError } from 'src/api/client';
-import { fetchQuizLists } from 'src/api/quizLists';
-import { fetchQuizHistories } from 'src/api/quizProgress';
-import { buildImportAttemptsFromLocalStorage } from 'src/lib/buildImportAttempts';
+import { apiFetch, ApiError } from '@/api/client';
+import { fetchQuizLists } from '@/api/quizLists';
+import { fetchQuizHistories } from '@/api/quizProgress';
+import { buildImportAttemptsFromLocalStorage } from '@/lib/buildImportAttempts';
 import {
   applyServerHistoriesToLocal,
   applyServerQuizListsToLocal,
   hasLocalQuizData,
-} from 'src/lib/localStorageSync';
-import { reloadAllQuizFavsAndIssuesFromStorage } from 'src/utils';
-import { pushQuizAttempts } from 'src/api/quizAttempts';
+} from '@/lib/localStorageSync';
+import { reloadAllQuizFavsAndIssuesFromStorage } from '@/utils';
+import { pushQuizAttempts } from '@/api/quizAttempts';
 import {
   getQueuedQuizAttempts,
   removeQueuedQuizAttempts,
-} from 'src/lib/quizAttemptQueue';
-import { syncDataNow } from 'src/auth/sync';
+} from '@/lib/quizAttemptQueue';
+import { syncDataNow } from '@/auth/sync';
 
 const TOKEN_KEY = 'nautiquiz-token';
 const USER_KEY = 'nautiquiz-user';

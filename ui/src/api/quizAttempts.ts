@@ -1,5 +1,5 @@
-import { apiFetch } from 'src/api/client';
-import type { QuizKind } from 'src/api/quizProgress';
+import { apiFetch } from '@/api/client';
+import type { QuizKind } from '@/api/quizProgress';
 
 export type QuizAttemptEvent = {
   id: string;

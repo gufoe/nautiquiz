@@ -1,5 +1,5 @@
-import type { QuizAttemptEvent } from 'src/api/quizAttempts';
-import { notifyLocalMutation } from 'src/lib/localMutationBus';
+import type { QuizAttemptEvent } from '@/api/quizAttempts';
+import { notifyLocalMutation } from '@/lib/localMutationBus';
 
 const QUEUE_KEY = 'nautiquiz-quiz-attempt-queue-v1';
 

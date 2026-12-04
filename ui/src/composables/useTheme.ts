@@ -1,6 +1,6 @@
 import { ref, computed } from 'vue';
 import { useQuasar } from 'quasar';
-import { Storage } from 'src/utils';
+import { Storage } from '@/utils';
 
 /**
  * Composable to manage theme (dark / light) and persist it in localStorage.
@@ -9,7 +9,7 @@ import { Storage } from 'src/utils';
  * const { isDark, toggle, setDark, icon, btnClass } = useTheme();
  *
  * Note: The default export was removed so import using:
- *   import { useTheme } from 'src/composables/useTheme';
+ *   import { useTheme } from '@/composables/useTheme';
  */
 export function useTheme() {
   const $q = useQuasar();

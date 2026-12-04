@@ -7,6 +7,7 @@
     "dev": "bun run --watch src/index.ts",
     "start": "bun src/index.ts",
     "build": "bun build src/index.ts --outdir dist --target bun",
+    "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "bun run src/db/migrate.ts",
     "db:list-issues": "bun scripts/list-quiz-issues.ts",
@@ -16,16 +17,15 @@
   },
   "dependencies": {
     "@nautiquiz/quiz-catalog": "workspace:*",
-    "bcryptjs": "^3.0.2",
-    "drizzle-orm": "^0.45.2",
-    "hono": "^4.6.14",
-    "jose": "^6.2.2"
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "jose": "^6.2.19"
   },
   "devDependencies": {
-    "@types/bcryptjs": "^2.4.6",
-    "@types/bun": "^1.1.14",
-    "@types/node": "^20.14.0",
-    "drizzle-kit": "^0.31.10",
-    "typescript": "~5.5.3"
+    "@types/bun": "^1.4.5",
+    "@types/node": "^22.20.7",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "~6.0.3"
   }
 }

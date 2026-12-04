@@ -153,11 +153,11 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import type { LeaderboardsResponse } from 'src/api/leaderboards';
+import type { LeaderboardsResponse } from '@/api/leaderboards';
 import {
   leaderboardCorrectPercent,
   leaderboardCorrectPercentClass,
-} from 'src/lib/leaderboardUi';
+} from '@/lib/leaderboardUi';
 
 const props = withDefaults(
   defineProps<{

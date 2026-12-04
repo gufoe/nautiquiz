@@ -35,7 +35,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useQuasar } from 'quasar';
-import { useAuth } from 'src/composables/useAuth';
+import { useAuth } from '@/composables/useAuth';
 
 /** Must match API normalization: lowercase a-z, digits, underscore, 3–24 chars. */
 const USERNAME_RE = /^[a-z0-9_]{3,24}$/;

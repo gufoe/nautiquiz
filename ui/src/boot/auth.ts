@@ -1,8 +1,8 @@
-import { boot } from 'quasar/wrappers';
-import { restoreSession } from 'src/auth/state';
-import { initDataSync } from 'src/auth/sync';
+import { defineBoot } from '#q-app';
+import { restoreSession } from '@/auth/state';
+import { initDataSync } from '@/auth/sync';
 
-export default boot(async () => {
+export default defineBoot(async () => {
   await restoreSession();
   initDataSync();
 });

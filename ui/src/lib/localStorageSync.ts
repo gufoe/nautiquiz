@@ -1,6 +1,6 @@
 import { QUIZ_KINDS, type QuizKind } from '@nautiquiz/quiz-catalog';
-import type { QuizListsResponse } from 'src/api/quizLists';
-import { Storage } from 'src/utils';
+import type { QuizListsResponse } from '@/api/quizLists';
+import { Storage } from '@/utils';
 
 const META_PREFIX = 'nautiquiz-';
 

@@ -7,7 +7,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "lint": "eslint --ext .js,.ts,.vue ./",
+    "lint": "eslint .",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.vue-tsc.json",
     "format": "prettier --write \"**/*.{js,ts,vue,scss,html,md,json}\" --ignore-path .gitignore",
     "test": "echo \"No test specified\" && exit 0",
     "dev": "quasar dev",
@@ -15,30 +16,31 @@
   },
   "dependencies": {
     "@nautiquiz/quiz-catalog": "workspace:*",
-    "@quasar/extras": "^1.16.4",
-    "@types/lodash": "^4.17.7",
-    "lodash": "^4.17.21",
-    "quasar": "^2.16.0",
-    "vue": "^3.4.18",
-    "vue-router": "^4.0.12"
+    "@quasar/extras": "^2.1.0",
+    "@types/lodash": "^4.17.28",
+    "lodash": "^4.18.1",
+    "quasar": "^2.36.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@quasar/app-vite": "^2.0.0-beta.12",
-    "@types/node": "^20.5.9",
-    "@typescript-eslint/eslint-plugin": "^7.16.0",
-    "@typescript-eslint/parser": "^7.16.0",
-    "autoprefixer": "^10.4.2",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "^9.0.0",
-    "eslint-plugin-vue": "^9.0.0",
-    "prettier": "^3.0.3",
-    "typescript": "~5.5.3",
-    "vite-plugin-checker": "^0.7.2",
-    "vue-tsc": "2.0.29"
+    "@quasar/app-vite": "^3.10.4",
+    "@types/node": "^22.20.7",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vite-plugin-checker": "^1.1.0",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.3.14"
   },
   "packageManager": "bun@1.3.10",
   "engines": {
-    "node": "^24 || ^22 || ^20 || ^18",
+    "node": "^24 || ^22.22.0",
     "bun": ">=1.0.0"
   }
 }

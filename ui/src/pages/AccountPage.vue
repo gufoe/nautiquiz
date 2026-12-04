@@ -101,7 +101,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { useQuasar } from 'quasar';
-import { useAuth } from 'src/composables/useAuth';
+import { useAuth } from '@/composables/useAuth';
 
 const USERNAME_RE = /^[a-z0-9_]{3,24}$/;
 

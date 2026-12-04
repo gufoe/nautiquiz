@@ -1,4 +1,4 @@
-import { apiFetch } from 'src/api/client';
+import { apiFetch } from '@/api/client';
 
 export type LeaderboardScope = 'weekly' | 'global';
 

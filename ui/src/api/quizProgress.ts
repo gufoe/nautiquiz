@@ -1,4 +1,5 @@
-import { apiFetch } from 'src/api/client';
+import type { QuizKind } from '@nautiquiz/quiz-catalog';
+import { apiFetch } from '@/api/client';
 
 export type { QuizKind } from '@nautiquiz/quiz-catalog';
 export { QUIZ_KINDS, isQuizKind } from '@nautiquiz/quiz-catalog';

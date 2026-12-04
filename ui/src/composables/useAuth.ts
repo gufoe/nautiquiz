@@ -14,10 +14,10 @@ import {
   logout,
   confirmImportLocalData,
   dismissImportPrompt,
-} from 'src/auth/state';
-import { scheduleDataSync } from 'src/auth/sync';
+} from '@/auth/state';
+import { scheduleDataSync } from '@/auth/sync';
 
-export type { AuthUser } from 'src/auth/state';
+export type { AuthUser } from '@/auth/state';
 
 export function useAuth() {
   const $q = useQuasar();

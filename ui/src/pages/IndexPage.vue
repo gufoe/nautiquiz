@@ -80,11 +80,11 @@ import { onMounted, ref } from 'vue';
 import {
   fetchWeeklyTopPublic,
   type WeeklyTopResponse,
-} from 'src/api/leaderboards';
+} from '@/api/leaderboards';
 import {
   leaderboardCorrectPercent,
   leaderboardCorrectPercentClass,
-} from 'src/lib/leaderboardUi';
+} from '@/lib/leaderboardUi';
 
 const weeklyLoading = ref(true);
 const weeklyError = ref(false);

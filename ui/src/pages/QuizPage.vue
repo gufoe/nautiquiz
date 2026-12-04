@@ -153,15 +153,15 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import LeaderboardDialog from 'src/components/LeaderboardDialog.vue';
-import { fetchLeaderboards, type LeaderboardsResponse } from 'src/api/leaderboards';
-import { ApiError } from 'src/api/client';
-import { token } from 'src/auth/state';
-import { syncDataNow } from 'src/auth/sync';
+import LeaderboardDialog from '@/components/LeaderboardDialog.vue';
+import { fetchLeaderboards, type LeaderboardsResponse } from '@/api/leaderboards';
+import { ApiError } from '@/api/client';
+import { token } from '@/auth/state';
+import { syncDataNow } from '@/auth/sync';
 import { isAnswerCorrect } from '@nautiquiz/quiz-catalog';
-import { fetchQuizProgress, type QuizKind } from 'src/api/quizProgress';
-import { enqueueQuizAttempt } from 'src/lib/quizAttemptQueue';
-import { getQuiz, QuizBase, QuizMode, shuffle } from 'src/utils';
+import { fetchQuizProgress, type QuizKind } from '@/api/quizProgress';
+import { enqueueQuizAttempt } from '@/lib/quizAttemptQueue';
+import { getQuiz, QuizBase, QuizMode, shuffle } from '@/utils';
 
 const route = useRoute();
 const router = useRouter();

@@ -14,8 +14,8 @@
 </template>
 
 <script setup lang="ts">
-import LeaderboardView from 'src/components/LeaderboardView.vue';
-import type { LeaderboardsResponse } from 'src/api/leaderboards';
+import LeaderboardView from '@/components/LeaderboardView.vue';
+import type { LeaderboardsResponse } from '@/api/leaderboards';
 
 defineProps<{
   modelValue: boolean;

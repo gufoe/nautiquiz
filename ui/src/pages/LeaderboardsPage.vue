@@ -44,10 +44,10 @@
 
 <script setup lang="ts">
 import { onMounted, ref, watch } from 'vue';
-import { ApiError } from 'src/api/client';
-import { fetchLeaderboards, type LeaderboardsResponse } from 'src/api/leaderboards';
-import LeaderboardView from 'src/components/LeaderboardView.vue';
-import { useAuth } from 'src/composables/useAuth';
+import { ApiError } from '@/api/client';
+import { fetchLeaderboards, type LeaderboardsResponse } from '@/api/leaderboards';
+import LeaderboardView from '@/components/LeaderboardView.vue';
+import { useAuth } from '@/composables/useAuth';
 
 const emptyBoards = (): LeaderboardsResponse => ({
   weekly: { scope: 'weekly', weekStartsAt: null, rows: [] },

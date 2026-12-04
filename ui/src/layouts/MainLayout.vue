@@ -60,12 +60,12 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { useTheme } from 'src/composables/useTheme';
-import { useAuth } from 'src/composables/useAuth';
-import AuthDialog from 'src/components/AuthDialog.vue';
-import UsernameRequiredDialog from 'src/components/UsernameRequiredDialog.vue';
-import ImportLocalDialog from 'src/components/ImportLocalDialog.vue';
-import { showAuthDialog } from 'src/auth/state';
+import { useTheme } from '@/composables/useTheme';
+import { useAuth } from '@/composables/useAuth';
+import AuthDialog from '@/components/AuthDialog.vue';
+import UsernameRequiredDialog from '@/components/UsernameRequiredDialog.vue';
+import ImportLocalDialog from '@/components/ImportLocalDialog.vue';
+import { showAuthDialog } from '@/auth/state';
 
 const { isDark, toggle, icon, btnClass } = useTheme();
 const { isLoggedIn, user, logout, sessionReady, needsUsername } = useAuth();

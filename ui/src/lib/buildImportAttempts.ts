@@ -1,6 +1,6 @@
 import { isAnswerCorrect, QUIZ_KINDS } from '@nautiquiz/quiz-catalog';
-import type { QuizAttemptEvent } from 'src/api/quizAttempts';
-import { HISTORY_STORAGE_KEY_BY_KIND } from 'src/lib/localStorageSync';
+import type { QuizAttemptEvent } from '@/api/quizAttempts';
+import { HISTORY_STORAGE_KEY_BY_KIND } from '@/lib/localStorageSync';
 
 /** Builds server upload rows from localStorage history maps (one event per stored answer). */
 export function buildImportAttemptsFromLocalStorage(): QuizAttemptEvent[] {
