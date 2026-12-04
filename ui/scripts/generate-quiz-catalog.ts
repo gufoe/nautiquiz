@@ -5,7 +5,12 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { QUIZZES, QUIZZES_5D, VELAQUIZZES } from '../src/data/quiz';
+import {
+  QUIZZES,
+  QUIZZES_4D,
+  QUIZZES_5D,
+  VELAQUIZZES,
+} from '../src/data/quiz';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const outFile = join(
@@ -23,13 +28,11 @@ function toMap(
   return o;
 }
 
-const cart5d = toMap(QUIZZES_5D);
-
 const payload = {
   base: toMap(QUIZZES),
   vela: toMap(VELAQUIZZES),
-  '5d': cart5d,
-  '42d': { ...cart5d },
+  '5d': toMap(QUIZZES_5D),
+  '42d': toMap(QUIZZES_4D),
 };
 
 mkdirSync(dirname(outFile), { recursive: true });

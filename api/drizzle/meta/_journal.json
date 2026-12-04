@@ -71,6 +71,13 @@
       "when": 1777100000000,
       "tag": "0009_drop_user_client_state_followup",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1777200000000,
+      "tag": "0010_move_42d_rows_to_5d",
+      "breakpoints": true
     }
   ]
 }

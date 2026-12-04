@@ -1,7 +1,8 @@
 import { ref } from 'vue';
 import { QUIZ_KINDS, type QuizKind } from '@nautiquiz/quiz-catalog';
-import { QUIZZES, QUIZZES_5D, VELAQUIZZES } from './data/quiz';
+import { QUIZZES, QUIZZES_4D, QUIZZES_5D, VELAQUIZZES } from './data/quiz';
 import { notifyLocalMutation } from './lib/localMutationBus';
+import { migrate42dTo5d } from './lib/migrate42d';
 
 export class Storage {
   static get<T>(name: string, def: () => T): T {
@@ -117,10 +118,12 @@ export class Quiz<T extends QuizBase, Y> {
   }
 }
 
+migrate42dTo5d();
+
 const BASE_QUIZ = new Quiz('', QUIZZES);
 const VELA_QUIZ = new Quiz('vela-', VELAQUIZZES);
 const CARTEGGIO_5D_QUIZ = new Quiz('5d-', QUIZZES_5D);
-const CARTEGGIO_42D_QUIZ = new Quiz('42d-', QUIZZES_5D);
+const CARTEGGIO_42D_QUIZ = new Quiz('42d-', QUIZZES_4D);
 
 export function getQuiz(name: QuizKind) {
   return {
