@@ -4,6 +4,7 @@
   "workspaces": ["api", "ui", "packages/*"],
   "scripts": {
     "catalog:generate": "bun ui/scripts/generate-quiz-catalog.ts",
+    "catalog:topics": "uv run --quiet --with pdfplumber python3 packages/quiz-catalog/scripts/extract-mit-topics.py sources/quiz-ministeriali/allegato-a-quiz-patenti-nautiche-dd-131-2022.pdf packages/quiz-catalog/src/topics.generated.json",
     "dev:ui": "bun run --cwd ui dev",
     "dev:api": "bun run --cwd api dev",
     "build:ui": "bun run --cwd ui build",

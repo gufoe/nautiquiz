@@ -41,3 +41,5 @@ export function isAnswerCorrect(
   if (expected === undefined) return false;
   return expected === selectedAnswer;
 }
+
+export * from './topics';
