@@ -2,8 +2,8 @@
  * Lists segnalazioni (quiz_issue_reports) and preferiti (quiz_favorites) for analysis.
  *
  * Run inside the API container:
- *   bun /app/scripts/list-quiz-issues.ts
- *   bun /app/scripts/list-quiz-issues.ts --json
+ *   bun /app/api/scripts/list-quiz-issues.ts
+ *   bun /app/api/scripts/list-quiz-issues.ts --json
  *
  * Local:
  *   SQLITE_PATH=./data/nautiquiz.sqlite bun scripts/list-quiz-issues.ts

@@ -19,10 +19,8 @@ Use this skill for Nautiquiz production tasks:
 - **Repo path**: `~/pro/nautiquiz`
 - **Deploy launcher**: `/root/pro/bin/nautiquiz`
 - **Orchestration**: `docker compose -f docker-compose.prod.yml`
-- **Services**:
-  - `nautiquiz-api-1` (Bun + Hono API)
-  - `nautiquiz-ui-1` (frontend)
-  - `nautiquiz-edge-1` (Caddy reverse proxy)
+- **Services**: only `nautiquiz-api-1` (Bun + Hono API) on `127.0.0.1:5010`
+- **UI**: static files in `/srv/nautiquiz`, no container (built by the root `Dockerfile`)
 - **Host Caddy service**: system Caddy (`systemctl status caddy`) using `/etc/caddy/Caddyfile`
 - **DB**: SQLite at `/data/nautiquiz.sqlite` inside API container
 - **Persistent volume**: `nautiquiz_nautiquiz_sqlite`
@@ -50,40 +48,15 @@ Expected key values:
 
 ## Caddy Routing (Server /etc)
 
-Nautiquiz has **two Caddy layers**:
+The host Caddy is the only layer (`nautiquiz.gufoe.it` in `/etc/caddy/Caddyfile`):
 
-1. **Host Caddy (systemd)**: `/etc/caddy/Caddyfile`
-   - Terminates external traffic for `nautiquiz.gufoe.it`
-   - Proxies to `localhost:5010`
-2. **Compose edge Caddy**: `nautiquiz-edge-1`
-   - Listens on host bind `127.0.0.1:5010`
-   - Uses `~/pro/nautiquiz/deploy/Caddyfile.prod`
-   - Proxies internally to `api:3333` and `ui:8080`
+- `/api/*` and `/health` -> `127.0.0.1:5010` (API container)
+- everything else -> `file_server` on `/srv/nautiquiz`, falling back to `index.html`
 
-Quick checks:
-
-- host Caddy config
-  - `ssh gufoe "sed -n '1,260p' /etc/caddy/Caddyfile"`
-- host Caddy service health
-  - `ssh gufoe "systemctl status caddy --no-pager | sed -n '1,40p'"`
-- host Caddy route for Nautiquiz
-  - look for:
-    - `nautiquiz.gufoe.it {`
-    - `reverse_proxy localhost:5010`
-- compose edge config
-  - `ssh gufoe "sed -n '1,260p' ~/pro/nautiquiz/deploy/Caddyfile.prod"`
-
-Validate/reload host Caddy after `/etc/caddy/Caddyfile` edits:
+After editing it:
 
 ```bash
-ssh gufoe "caddy validate --config /etc/caddy/Caddyfile"
-ssh gufoe "systemctl reload caddy"
-```
-
-Validate compose edge after `deploy/Caddyfile.prod` edits:
-
-```bash
-ssh gufoe "cd ~/pro/nautiquiz && docker compose -f docker-compose.prod.yml up -d --build edge"
+ssh gufoe "caddy validate --config /etc/caddy/Caddyfile && systemctl reload caddy"
 ```
 
 ## Query SQLite Data (Inside API Container)
@@ -134,11 +107,9 @@ ssh gufoe "/root/pro/bin/nautiquiz"
 ```
 
 What it does:
-- `cd ~/pro/nautiquiz`
-- `git pull`
-- reads `.env.production` if present
-- recreates stack with:
-  - `docker compose ... up -d --build --remove-orphans`
+- `cd ~/pro/nautiquiz` and `git pull`
+- publishes the UI to `/srv/nautiquiz` with `/root/pro/bin/publish-static`
+- reads `.env.production` if present and runs `docker compose ... up -d --build --remove-orphans`
 
 Post-deploy checks:
 
@@ -158,9 +129,8 @@ Post-deploy checks:
   - verify correct volume (`nautiquiz_nautiquiz_sqlite`)
   - compare `answers` / `quiz_issue_reports` counts to API expectations (legacy `user_client_state` / `quiz_sessions` should be absent after migration `0008`)
 - **502/404 through domain**:
-  - verify `/etc/caddy/Caddyfile` still proxies `nautiquiz.gufoe.it` -> `localhost:5010`
-  - verify `nautiquiz-edge-1` is running and bound to `127.0.0.1:5010`
-  - verify edge Caddy routes `/api/*` to API and other paths to UI
+  - verify `nautiquiz-api-1` is running and bound to `127.0.0.1:5010`
+  - verify the `nautiquiz.gufoe.it` block in `/etc/caddy/Caddyfile` and that `/srv/nautiquiz/index.html` exists
 - **CORS/auth errors**:
   - check `UI_ORIGIN` in `.env.production`
   - confirm `Authorization: Bearer <token>` header

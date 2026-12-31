@@ -29,6 +29,10 @@ Apri [http://localhost:9000](http://localhost:9000). L’interfaccia è disponib
 
 Per avviare i componenti separatamente, eseguire i test o lavorare sul database, consulta le guide dedicate.
 
+## Produzione
+
+Su gufoe gira in Docker solo l’API (`127.0.0.1:5010`). La UI è una build statica pubblicata in `/srv/nautiquiz` e servita dal Caddy dell’host, che inoltra `/api/*` e `/health` all’API. Deploy: `/root/pro/bin/nautiquiz`.
+
 ## Struttura e documentazione
 
 Il repository è un monorepo Bun con interfaccia, API e un pacchetto condiviso per il catalogo delle risposte corrette.

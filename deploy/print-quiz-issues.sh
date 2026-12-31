@@ -26,4 +26,4 @@ fi
 
 # shellcheck disable=SC2086
 exec docker compose $ENV_FILE_ARGS -f "$COMPOSE_FILE" exec -T api \
-  bun /app/scripts/list-quiz-issues.ts "$@"
+  bun /app/api/scripts/list-quiz-issues.ts "$@"
